@@ -274,10 +274,10 @@ def verifier_categories(articles, noms, deja_classes, rejetes, dernier):
             articles[k]["secteur"] = deja_classes[k]
             articles[k]["ia"] = True
 
-    # 2. Faire vérifier les nouveaux, les plus récents d'abord
-    a_verifier = sorted((k for k, a in articles.items() if not a.get("ia")),
-                        key=lambda k: articles[k]["date"], reverse=True)
-    a_verifier = a_verifier[:PAR_LOT * LOTS_PAR_PASSAGE]
+    # 2. Faire vérifier les nouveaux parmi ceux qui seront affichés (les MAX plus récents) :
+    #    inutile de dépenser des appels pour des articles trop anciens pour apparaître.
+    affiches = sorted(articles, key=lambda k: articles[k]["date"], reverse=True)[:MAX]
+    a_verifier = [k for k in affiches if not articles[k].get("ia")][:PAR_LOT * LOTS_PAR_PASSAGE]
     if not a_verifier:
         print("Catégories : rien de nouveau à vérifier.")
         return dernier
