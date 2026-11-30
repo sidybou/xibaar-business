@@ -84,7 +84,21 @@ def lire_flux(contenu, secteur, articles):
 # ---------------------------------------------------------------------------
 MODELES = ["gemini-3.5-flash-lite", "gemini-flash-latest", "gemini-2.5-flash"]  # essayés dans cet ordre
 ADRESSE_IA = "https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent"
-RENOUVELER_APRES = timedelta(hours=3)   # on régénère au plus toutes les 3 heures
+RENOUVELER_APRES = timedelta(hours=6)   # l'essentiel est régénéré au plus toutes les 6 heures (4 fois par jour)
+
+# Budget d'appels à l'IA, pour rester largement dans l'offre gratuite de Google.
+# Google ne publie plus ses limites gratuites exactes : on vise bas.
+#   essentiel : 4 appels par jour au plus
+#   catégories : 1 appel toutes les 3 heures au plus, soit 8 par jour
+# Le plafond ci-dessous coupe tout appel supplémentaire, quoi qu'il arrive.
+# Sans compte de facturation chez Google, un dépassement ne coûte rien : l'IA refuse
+# simplement de répondre jusqu'au lendemain, et l'application continue sans elle.
+APPELS_PAR_JOUR = 15
+COMPTEUR = {"jour": "", "appels": 0}
+
+
+class LimiteAtteinte(Exception):
+    pass
 GARDER_AU_PLUS = timedelta(hours=36)    # au-delà, un ancien essentiel n'est plus affiché
 
 CONSIGNE = """Tu rédiges « L'essentiel en 2 minutes » de Xibaar Business, une application
@@ -106,9 +120,9 @@ Réponds uniquement en JSON, sous la forme :
 {"points": [{"id": <numéro du titre>, "fait": "...", "pourquoi": "..."}]}"""
 
 
-def appel_ia(modele, texte, cle_api):
+def appel_ia(modele, consigne, texte, cle_api):
     corps = json.dumps({
-        "systemInstruction": {"parts": [{"text": CONSIGNE}]},
+        "systemInstruction": {"parts": [{"text": consigne}]},
         "contents": [{"role": "user", "parts": [{"text": texte}]}],
         "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"},
     }).encode("utf-8")
@@ -133,19 +147,29 @@ def appel_ia(modele, texte, cle_api):
     return json.loads(contenu[debut:fin + 1])
 
 
-def demander_ia(texte):
+def demander_ia(texte, consigne=None):
+    consigne = consigne or CONSIGNE
     cle_api = os.environ.get("GEMINI_API_KEY", "").strip()
     if not cle_api:
         raise RuntimeError("pas de clé GEMINI_API_KEY dans les secrets du dépôt")
     erreurs = []
     for modele in MODELES:
+        aujourd_hui = datetime.now(timezone.utc).date().isoformat()
+        if COMPTEUR["jour"] != aujourd_hui:
+            COMPTEUR.update(jour=aujourd_hui, appels=0)
+        if COMPTEUR["appels"] >= APPELS_PAR_JOUR:
+            raise LimiteAtteinte(f"plafond de {APPELS_PAR_JOUR} appels par jour atteint")
+        COMPTEUR["appels"] += 1
         try:
-            resultat = appel_ia(modele, texte, cle_api)
-            print(f"Essentiel : réponse obtenue avec {modele}.")
+            resultat = appel_ia(modele, consigne, texte, cle_api)
+            print(f"IA : réponse obtenue avec {modele}.")
             return resultat
         except Exception as e:
-            print(f"Essentiel : {modele} a échoué ({e}).")
+            print(f"IA : {modele} a échoué ({e}).")
             erreurs.append(modele)
+            if "HTTP 429" in str(e):
+                # Limite de Google atteinte : inutile d'insister avec un autre modèle.
+                raise LimiteAtteinte("limite de l'offre gratuite atteinte chez Google")
     raise RuntimeError("aucun modèle n'a répondu : " + ", ".join(erreurs))
 
 
@@ -201,6 +225,104 @@ def essentiel(liste, noms_secteurs, precedent):
         return None
 
 
+# ---------------------------------------------------------------------------
+# Vérification des catégories par l'IA
+# Chaque nouvel article est vérifié une seule fois : l'IA confirme ou corrige son
+# secteur, ou l'écarte s'il ne parle pas d'économie sénégalaise. Le résultat est
+# gardé dans articles.json pour ne pas redemander aux passages suivants.
+# ---------------------------------------------------------------------------
+DEFINITIONS = {
+    "energie": "pétrole, gaz, mines (or, phosphates, zircon), électricité, énergies renouvelables",
+    "finance": "banques, bourse (BRVM), dette publique, FMI, assurance, microfinance, monnaie, marchés financiers",
+    "agri": "agriculture, arachide, riz, horticulture, pêche, élevage, agro-industrie, sécurité alimentaire",
+    "infra": "ports, routes, autoroutes, chemins de fer (TER), transports, aéroports, BTP, logement, urbanisme",
+    "tech": "télécoms, opérateurs mobiles, numérique, startups, fintech, paiement mobile",
+    "politique": "budget de l'État, fiscalité, impôts, croissance, inflation, emploi, réformes et politiques économiques",
+    "invest": "investissements, implantation ou expansion d'entreprises, usines, appels d'offres, partenariats commerciaux",
+}
+PAR_LOT = 100            # articles par demande à l'IA (les titres sont courts)
+LOTS_PAR_PASSAGE = 2     # le tout premier passage rattrape les ~200 articles existants
+INTERVALLE_CLASSEMENT = timedelta(hours=3)  # entre-temps, les nouveaux gardent leur secteur provisoire
+
+
+def consigne_classement(noms):
+    lignes = "\n".join(f'- "{k}" ({noms.get(k, k)}) : {v}' for k, v in DEFINITIONS.items())
+    return f"""Tu classes des articles pour Xibaar Business, une application d'actualité économique
+du Sénégal. On te donne une liste numérotée de titres d'articles (avec leur source).
+
+Pour chaque titre, choisis UNE catégorie parmi :
+{lignes}
+- "hors_sujet" : sans lien avec l'économie ou les affaires au Sénégal (sport, faits divers,
+  accidents, politique partisane ou élections, justice, culture, religion, ou actualité d'un
+  autre pays sans lien direct avec le Sénégal).
+
+Choisis la catégorie qui décrit le sujet principal du titre. En cas de doute entre deux
+secteurs économiques, prends le plus précis (par exemple, un investissement dans une mine
+va dans "energie", une nouvelle taxe sur les télécoms va dans "politique").
+
+Réponds uniquement en JSON, avec une entrée pour chaque numéro :
+{{"resultats": [{{"id": <numéro>, "categorie": "<identifiant>"}}]}}"""
+
+
+def verifier_categories(articles, noms, deja_classes, rejetes, dernier):
+    """Modifie `articles` (dictionnaire clé -> article) sur place."""
+    # 1. Appliquer ce qui a déjà été décidé lors des passages précédents
+    for k in list(articles):
+        if k in rejetes:
+            del articles[k]
+        elif k in deja_classes:
+            articles[k]["secteur"] = deja_classes[k]
+            articles[k]["ia"] = True
+
+    # 2. Faire vérifier les nouveaux, les plus récents d'abord
+    a_verifier = sorted((k for k, a in articles.items() if not a.get("ia")),
+                        key=lambda k: articles[k]["date"], reverse=True)
+    a_verifier = a_verifier[:PAR_LOT * LOTS_PAR_PASSAGE]
+    if not a_verifier:
+        print("Catégories : rien de nouveau à vérifier.")
+        return dernier
+    try:
+        attente = datetime.now(timezone.utc) - datetime.fromisoformat(dernier)
+    except Exception:
+        attente = INTERVALLE_CLASSEMENT
+    if attente < INTERVALLE_CLASSEMENT:
+        print(f"Catégories : {len(a_verifier)} en attente, prochaine vérification dans moins de 3 h.")
+        return dernier
+    consigne = consigne_classement(noms)
+    corriges = ecartes = verifies = 0
+    for n in range(0, len(a_verifier), PAR_LOT):
+        lot = a_verifier[n:n + PAR_LOT]
+        texte = "\n".join(f'{i}. {articles[k]["titre"]} ({articles[k]["source"]})' for i, k in enumerate(lot, 1))
+        try:
+            resultat = demander_ia(texte, consigne)
+        except Exception as e:
+            print(f"Catégories : IA indisponible ({e}) ; on réessaiera plus tard.")
+            break
+        verifies += len(lot)
+        for r in resultat.get("resultats", []):
+            try:
+                i = int(r["id"])
+                categorie = str(r["categorie"]).strip()
+            except Exception:
+                continue
+            if not 1 <= i <= len(lot):
+                continue
+            k = lot[i - 1]
+            if categorie == "hors_sujet":
+                rejetes.add(k)
+                del articles[k]
+                ecartes += 1
+            elif categorie in DEFINITIONS:
+                if articles[k]["secteur"] != categorie:
+                    corriges += 1
+                articles[k]["secteur"] = categorie
+                articles[k]["ia"] = True
+        time.sleep(4)  # reste sous la limite de demandes par minute de l'offre gratuite
+    print(f"Catégories : {verifies} articles vérifiés, {corriges} reclassés, {ecartes} écartés.")
+    # Même en cas d'échec, on attend 3 h avant de réessayer : cela protège le quota.
+    return datetime.now(timezone.utc).isoformat()
+
+
 def main():
     EXCLURE.extend(cle(m) for m in config.get("exclure", []))
     articles = {}
@@ -217,21 +339,33 @@ def main():
         print("Aucun article récupéré : on garde la version précédente.")
         return
 
-    liste = sorted(articles.values(), key=lambda a: a["date"], reverse=True)[:MAX]
-
-    precedent = None
+    ancien = {}
     try:
         with open("articles.json", encoding="utf-8") as f:
-            precedent = json.load(f).get("essentiel")
+            ancien = json.load(f)
     except Exception:
         pass
+    precedent = ancien.get("essentiel")
     noms = {s["id"]: s["nom"] for s in config["secteurs"]}
 
+    deja_classes = {cle(a["titre"]): a["secteur"] for a in ancien.get("articles", []) if a.get("ia")}
+    rejetes = set(ancien.get("rejetes", []))
+    cles_vues = set(articles)
+    COMPTEUR.update(ancien.get("compteur_ia") or {})
+    dernier = verifier_categories(articles, noms, deja_classes, rejetes, ancien.get("dernier_classement", ""))
+
+    liste = sorted(articles.values(), key=lambda a: a["date"], reverse=True)[:MAX]
+
+    resume = essentiel(liste, noms, precedent)
     sortie = {
         "maj": datetime.now(timezone.utc).isoformat(),
         "secteurs": [{"id": s["id"], "nom": s["nom"], "couleur": s["couleur"]} for s in config["secteurs"]],
-        "essentiel": essentiel(liste, noms, precedent),
+        "essentiel": resume,
         "articles": liste,
+        # on ne garde en mémoire que les rejets encore présents dans les flux (sinon inutiles)
+        "rejetes": sorted(k for k in rejetes if k in cles_vues),
+        "dernier_classement": dernier,
+        "compteur_ia": COMPTEUR,
     }
     with open("articles.json", "w", encoding="utf-8") as f:
         json.dump(sortie, f, ensure_ascii=False, indent=1)
