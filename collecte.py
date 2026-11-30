@@ -123,8 +123,17 @@ def demander_ia(texte):
         "Accept": "application/json",
     })
     with urllib.request.urlopen(req, timeout=60) as r:
-        reponse = json.load(r)
-    return json.loads(reponse["choices"][0]["message"]["content"])
+        brut = r.read().decode("utf-8", "replace")
+    try:
+        reponse = json.loads(brut)
+        contenu = reponse["choices"][0]["message"]["content"] or ""
+    except Exception:
+        raise ValueError(f"réponse inattendue du service : {brut[:300]!r}")
+    # Certains modèles entourent le JSON de ```json ... ``` : on garde ce qu'il y a entre les accolades.
+    debut, fin = contenu.find("{"), contenu.rfind("}")
+    if debut == -1 or fin == -1:
+        raise ValueError(f"pas de JSON dans la réponse : {contenu[:300]!r}")
+    return json.loads(contenu[debut:fin + 1])
 
 
 def essentiel(liste, noms_secteurs, precedent):

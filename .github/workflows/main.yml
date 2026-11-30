@@ -18,11 +18,9 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # 1. Collecter les nouvelles, rédiger l'essentiel et préparer le site
   mise-a-jour:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploiement.outputs.page_url }}
     steps:
       - uses: actions/checkout@v5
 
@@ -48,6 +46,14 @@ jobs:
         with:
           path: .
 
+  # 2. Mettre le site en ligne (étape séparée, comme le recommande GitHub)
+  mise-en-ligne:
+    needs: mise-a-jour
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploiement.outputs.page_url }}
+    steps:
       - name: Mettre le site en ligne
         id: deploiement
         uses: actions/deploy-pages@v4
