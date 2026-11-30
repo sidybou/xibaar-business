@@ -9,6 +9,7 @@ import os
 import re
 import time
 import unicodedata
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -80,7 +81,7 @@ def lire_flux(contenu, secteur, articles):
 # ---------------------------------------------------------------------------
 # L'essentiel en 2 minutes : rédigé par l'IA gratuite de GitHub (GitHub Models)
 # ---------------------------------------------------------------------------
-MODELE = "openai/gpt-4o-mini"
+MODELES = ["openai/gpt-4.1-mini", "openai/gpt-4o-mini"]  # essayés dans cet ordre
 ADRESSE_IA = "https://models.github.ai/inference/chat/completions"
 RENOUVELER_APRES = timedelta(hours=3)   # on régénère au plus toutes les 3 heures
 GARDER_AU_PLUS = timedelta(hours=36)    # au-delà, un ancien essentiel n'est plus affiché
@@ -104,29 +105,29 @@ Réponds uniquement en JSON, sous la forme :
 {"points": [{"id": <numéro du titre>, "fait": "...", "pourquoi": "..."}]}"""
 
 
-def demander_ia(texte):
-    jeton = os.environ.get("GITHUB_TOKEN")
-    if not jeton:
-        raise RuntimeError("pas de jeton GITHUB_TOKEN (normal hors de GitHub)")
+def appel_ia(modele, texte, jeton):
     corps = json.dumps({
-        "model": MODELE,
+        "model": modele,
         "messages": [
             {"role": "system", "content": CONSIGNE},
             {"role": "user", "content": texte},
         ],
         "temperature": 0.2,
-        "response_format": {"type": "json_object"},
+        "max_tokens": 800,
     }).encode("utf-8")
     req = urllib.request.Request(ADRESSE_IA, data=corps, method="POST", headers={
         "Authorization": f"Bearer {jeton}",
         "Content-Type": "application/json",
-        "Accept": "application/json",
+        "Accept": "application/vnd.github+json",
+        "X-GitHub-Api-Version": "2022-11-28",
     })
-    with urllib.request.urlopen(req, timeout=60) as r:
-        brut = r.read().decode("utf-8", "replace")
     try:
-        reponse = json.loads(brut)
-        contenu = reponse["choices"][0]["message"]["content"] or ""
+        with urllib.request.urlopen(req, timeout=60) as r:
+            brut = r.read().decode("utf-8", "replace")
+    except urllib.error.HTTPError as e:
+        raise ValueError(f"HTTP {e.code} : {e.read().decode('utf-8', 'replace')[:300]!r}")
+    try:
+        contenu = json.loads(brut)["choices"][0]["message"]["content"] or ""
     except Exception:
         raise ValueError(f"réponse inattendue du service : {brut[:300]!r}")
     # Certains modèles entourent le JSON de ```json ... ``` : on garde ce qu'il y a entre les accolades.
@@ -134,6 +135,22 @@ def demander_ia(texte):
     if debut == -1 or fin == -1:
         raise ValueError(f"pas de JSON dans la réponse : {contenu[:300]!r}")
     return json.loads(contenu[debut:fin + 1])
+
+
+def demander_ia(texte):
+    jeton = os.environ.get("GITHUB_TOKEN")
+    if not jeton:
+        raise RuntimeError("pas de jeton GITHUB_TOKEN (normal hors de GitHub)")
+    erreurs = []
+    for modele in MODELES:
+        try:
+            resultat = appel_ia(modele, texte, jeton)
+            print(f"Essentiel : réponse obtenue avec {modele}.")
+            return resultat
+        except Exception as e:
+            print(f"Essentiel : {modele} a échoué ({e}).")
+            erreurs.append(modele)
+    raise RuntimeError("aucun modèle n'a répondu : " + ", ".join(erreurs))
 
 
 def essentiel(liste, noms_secteurs, precedent):
