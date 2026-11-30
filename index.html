@@ -46,17 +46,7 @@ header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var
 
 .notice{font-size:13px;color:var(--muted);background:var(--surface);border:1px dashed var(--line);border-radius:10px;padding:8px 12px;margin:6px 0 18px}
 
-.brief{background:var(--sun-soft);border-radius:14px;margin-bottom:22px;position:relative;overflow:hidden}
-.brief summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px 14px 20px;cursor:pointer}
-.brief summary::-webkit-details-marker{display:none}
 .chev{flex:none;color:var(--sea);transition:transform .2s}
-.brief[open] .chev{transform:rotate(180deg)}
-.brief::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--sun)}
-.brief h2{font:700 17px/1.2 "Bricolage Grotesque",system-ui,sans-serif;margin:0}
-.brief .sub{display:block;color:var(--muted);font-size:13px;margin-top:2px}
-.brief ol{margin:0;padding:0 20px 8px 40px;font-size:15px}
-.brief li{margin:0 0 10px;padding-left:4px}
-.brief li::marker{font-weight:600;color:var(--muted)}
 
 .chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 14px;scrollbar-width:none;margin:0 -20px;padding-left:20px;padding-right:20px}
 .chips::-webkit-scrollbar{display:none}
@@ -91,6 +81,20 @@ nav button[aria-current="page"]{color:var(--sea)}
 .status{color:var(--muted);font-size:13px;margin:0 0 16px}
 a.btn{text-decoration:none;color:inherit;display:inline-block}
 a.btn.primary{color:var(--bg)}
+
+.brief{background:var(--sun-soft);border-radius:14px;margin-bottom:18px;position:relative;overflow:hidden}
+.brief::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--sun)}
+.brief summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px 14px 20px;cursor:pointer}
+.brief summary::-webkit-details-marker{display:none}
+.chev{flex:none;color:var(--sea);transition:transform .2s}
+.brief[open] .chev{transform:rotate(180deg)}
+.brief h2{font:700 17px/1.2 "Bricolage Grotesque",system-ui,sans-serif;margin:0}
+.brief .sub{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+.brief ol{margin:0;padding:0 20px 6px 40px;font-size:15px}
+.brief li{margin:0 0 12px;padding-left:4px}
+.brief li::marker{font-weight:600;color:var(--muted)}
+.brief li a{color:var(--sea);font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap}
+.brief .ia{margin:0;padding:0 20px 14px;font-size:12px;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -110,6 +114,14 @@ a.btn.primary{color:var(--bg)}
 
   <main id="feedView">
     <p class="status" id="status">Chargement des nouvelles…</p>
+    <details class="brief" id="briefBox" hidden>
+      <summary>
+        <span><h2>L’essentiel en 2 minutes</h2><span class="sub" id="briefSub">Les trois faits à retenir</span></span>
+        <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </summary>
+      <ol id="brief"></ol>
+      <p class="ia">Rédigé automatiquement par une IA à partir des titres. Vérifiez les détails dans l’article.</p>
+    </details>
     <div class="chips" id="chips" role="toolbar" aria-label="Filtrer par secteur"></div>
     <ul class="list" id="feed"></ul>
   </main>
@@ -241,6 +253,15 @@ fetch("articles.json",{cache:"no-store"})
     d.secteurs.forEach(s=>SECTORS[s.id]=s);
     ARTICLES=d.articles;
     document.getElementById("status").textContent = `${ARTICLES.length} nouvelles des 7 derniers jours • mis à jour ${ago(d.maj)}`;
+    const e = d.essentiel;
+    if(e && Array.isArray(e.points) && e.points.length){
+      document.getElementById("brief").innerHTML = e.points.map(p=>{
+        const l = /^https?:\/\//.test(p.lien) ? p.lien : "#";
+        return `<li><strong>${esc(p.fait)}</strong> ${esc(p.pourquoi)} <a href="${esc(l)}" target="_blank" rel="noopener noreferrer">Lire</a></li>`;
+      }).join("");
+      document.getElementById("briefSub").textContent = `Les trois faits à retenir • ${ago(e.date)}`;
+      document.getElementById("briefBox").hidden = false;
+    }
     buildChips(); render();
   })
   .catch(()=>{
