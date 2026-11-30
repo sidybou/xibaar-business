@@ -79,10 +79,11 @@ def lire_flux(contenu, secteur, articles):
 
 
 # ---------------------------------------------------------------------------
-# L'essentiel en 2 minutes : rédigé par l'IA gratuite de GitHub (GitHub Models)
+# L'essentiel en 2 minutes : rédigé par l'IA gratuite de Google (Gemini)
+# La clé est rangée dans les secrets du dépôt GitHub sous le nom GEMINI_API_KEY.
 # ---------------------------------------------------------------------------
-MODELES = ["openai/gpt-4.1-mini", "openai/gpt-4o-mini"]  # essayés dans cet ordre
-ADRESSE_IA = "https://models.github.ai/inference/chat/completions"
+MODELES = ["gemini-3.5-flash-lite", "gemini-flash-latest", "gemini-2.5-flash"]  # essayés dans cet ordre
+ADRESSE_IA = "https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent"
 RENOUVELER_APRES = timedelta(hours=3)   # on régénère au plus toutes les 3 heures
 GARDER_AU_PLUS = timedelta(hours=36)    # au-delà, un ancien essentiel n'est plus affiché
 
@@ -105,46 +106,27 @@ Réponds uniquement en JSON, sous la forme :
 {"points": [{"id": <numéro du titre>, "fait": "...", "pourquoi": "..."}]}"""
 
 
-class SansRedirection(urllib.request.HTTPRedirectHandler):
-    """Une redirection transformerait l'envoi (POST) en simple lecture (GET) : on la signale plutôt."""
-    def redirect_request(self, *args, **kwargs):
-        return None
-
-
-OUVREUR = urllib.request.build_opener(SansRedirection)
-
-
-def appel_ia(modele, texte, jeton):
+def appel_ia(modele, texte, cle_api):
     corps = json.dumps({
-        "model": modele,
-        "messages": [
-            {"role": "system", "content": CONSIGNE},
-            {"role": "user", "content": texte},
-        ],
-        "temperature": 0.2,
-        "max_tokens": 800,
+        "systemInstruction": {"parts": [{"text": CONSIGNE}]},
+        "contents": [{"role": "user", "parts": [{"text": texte}]}],
+        "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"},
     }).encode("utf-8")
-    req = urllib.request.Request(ADRESSE_IA, data=corps, method="POST", headers={
-        "Authorization": f"Bearer {jeton}",
+    req = urllib.request.Request(ADRESSE_IA.format(modele), data=corps, method="POST", headers={
+        "x-goog-api-key": cle_api,
         "Content-Type": "application/json",
-        "Accept": "application/vnd.github+json",
-        "X-GitHub-Api-Version": "2022-11-28",
-        "User-Agent": "xibaar-business/1.0 (+https://sidybou.github.io/xibaar-business/)",
     })
     try:
-        with OUVREUR.open(req, timeout=60) as r:
+        with urllib.request.urlopen(req, timeout=60) as r:
             brut = r.read().decode("utf-8", "replace")
-            if not brut.lstrip().startswith("{"):
-                print(f"   diagnostic : statut {r.status}, adresse {r.geturl()}, type {r.headers.get('Content-Type')}")
     except urllib.error.HTTPError as e:
-        if 300 <= e.code < 400:
-            raise ValueError(f"redirection HTTP {e.code} vers {e.headers.get('Location')}")
         raise ValueError(f"HTTP {e.code} : {e.read().decode('utf-8', 'replace')[:300]!r}")
     try:
-        contenu = json.loads(brut)["choices"][0]["message"]["content"] or ""
+        parties = json.loads(brut)["candidates"][0]["content"]["parts"]
+        contenu = "".join(x.get("text", "") for x in parties)
     except Exception:
         raise ValueError(f"réponse inattendue du service : {brut[:300]!r}")
-    # Certains modèles entourent le JSON de ```json ... ``` : on garde ce qu'il y a entre les accolades.
+    # Par sécurité, on garde ce qu'il y a entre les accolades (au cas où du texte entoure le JSON).
     debut, fin = contenu.find("{"), contenu.rfind("}")
     if debut == -1 or fin == -1:
         raise ValueError(f"pas de JSON dans la réponse : {contenu[:300]!r}")
@@ -152,13 +134,13 @@ def appel_ia(modele, texte, jeton):
 
 
 def demander_ia(texte):
-    jeton = os.environ.get("GITHUB_TOKEN")
-    if not jeton:
-        raise RuntimeError("pas de jeton GITHUB_TOKEN (normal hors de GitHub)")
+    cle_api = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not cle_api:
+        raise RuntimeError("pas de clé GEMINI_API_KEY dans les secrets du dépôt")
     erreurs = []
     for modele in MODELES:
         try:
-            resultat = appel_ia(modele, texte, jeton)
+            resultat = appel_ia(modele, texte, cle_api)
             print(f"Essentiel : réponse obtenue avec {modele}.")
             return resultat
         except Exception as e:
