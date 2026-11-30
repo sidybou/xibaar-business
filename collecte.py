@@ -105,6 +105,15 @@ Réponds uniquement en JSON, sous la forme :
 {"points": [{"id": <numéro du titre>, "fait": "...", "pourquoi": "..."}]}"""
 
 
+class SansRedirection(urllib.request.HTTPRedirectHandler):
+    """Une redirection transformerait l'envoi (POST) en simple lecture (GET) : on la signale plutôt."""
+    def redirect_request(self, *args, **kwargs):
+        return None
+
+
+OUVREUR = urllib.request.build_opener(SansRedirection)
+
+
 def appel_ia(modele, texte, jeton):
     corps = json.dumps({
         "model": modele,
@@ -120,11 +129,16 @@ def appel_ia(modele, texte, jeton):
         "Content-Type": "application/json",
         "Accept": "application/vnd.github+json",
         "X-GitHub-Api-Version": "2022-11-28",
+        "User-Agent": "xibaar-business/1.0 (+https://sidybou.github.io/xibaar-business/)",
     })
     try:
-        with urllib.request.urlopen(req, timeout=60) as r:
+        with OUVREUR.open(req, timeout=60) as r:
             brut = r.read().decode("utf-8", "replace")
+            if not brut.lstrip().startswith("{"):
+                print(f"   diagnostic : statut {r.status}, adresse {r.geturl()}, type {r.headers.get('Content-Type')}")
     except urllib.error.HTTPError as e:
+        if 300 <= e.code < 400:
+            raise ValueError(f"redirection HTTP {e.code} vers {e.headers.get('Location')}")
         raise ValueError(f"HTTP {e.code} : {e.read().decode('utf-8', 'replace')[:300]!r}")
     try:
         contenu = json.loads(brut)["choices"][0]["message"]["content"] or ""
