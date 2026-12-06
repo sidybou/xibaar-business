@@ -258,9 +258,20 @@ Pour chaque titre, choisis UNE catégorie parmi :
 {lignes}
 - "hors_sujet" : sans lien avec l'économie ou les affaires au Sénégal (faits divers,
   accidents, politique partisane ou élections, justice, culture, religion, ou actualité d'un
-  autre pays sans lien direct avec le Sénégal). Le sport purement sportif est aussi hors sujet :
-  résultats, scores, sélections, blessures, performances. Un article de sport ne va dans "sport"
-  que s'il parle d'argent ou d'affaires (contrat, transfert, sponsor, cachet, rachat, budget...).
+  autre pays sans lien direct avec le Sénégal).
+
+Règle stricte pour "sport" : le titre doit à la fois
+  (1) mentionner explicitement de l'argent ou une affaire (montant, contrat, sponsor, partenariat
+      commercial, transfert conclu avec un club, rachat ou vente d'un club, cachet, droits TV,
+      billetterie, budget, investissement dans un stade ou une académie) ;
+  (2) concerner le Sénégal (club, fédération, entreprise, lutteur ou joueur sénégalais, ou
+      compétition organisée au Sénégal).
+Sinon, c'est "hors_sujet". En cas de doute, choisis "hors_sujet".
+Exemples "sport" : « Wave devient sponsor maillot de la Ligue 1 sénégalaise », « Le cachet du
+combat X contre Y fixé à 150 millions FCFA », « Un investisseur rachète le club de Génération Foot ».
+Exemples "hors_sujet" : annonce, préparation ou déclaration avant un combat de lutte sans montant ;
+séance photo ; résultat d'un match ; rumeur de mercato ou avenir d'un joueur ; vente ou mercato
+d'un club étranger sans joueur ni acteur sénégalais.
 
 Choisis la catégorie qui décrit le sujet principal du titre. En cas de doute entre deux
 secteurs économiques, prends le plus précis (par exemple, un investissement dans une mine
