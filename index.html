@@ -251,7 +251,8 @@ fetch("articles.json",{cache:"no-store"})
   .then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); })
   .then(d=>{
     d.secteurs.forEach(s=>SECTORS[s.id]=s);
-    ARTICLES=d.articles;
+    // le sport n'apparaît qu'après vérification par l'IA (sinon des résultats de matchs passeraient)
+    ARTICLES=d.articles.filter(a=>a.secteur!=="sport" || a.ia);
     document.getElementById("status").textContent = `${ARTICLES.length} nouvelles des 7 derniers jours • mis à jour ${ago(d.maj)}`;
     const e = d.essentiel;
     if(e && Array.isArray(e.points) && e.points.length){

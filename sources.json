@@ -27,13 +27,6 @@
     "garde à vue",
     "cambriolage",
     "drame",
-    "football",
-    "match",
-    "Lions",
-    "CAN",
-    "lutte",
-    "lutteur",
-    "basket",
     "législatives",
     "présidentielle",
     "meeting",
@@ -106,6 +99,17 @@
       "recherches": [
         "Sénégal (APIX OR investissement OR investisseurs)",
         "Sénégal (\"appel d'offres\" OR usine OR implantation)"
+      ]
+    },
+    {
+      "id": "sport",
+      "nom": "Sport",
+      "couleur": "#C2185B",
+      "recherches": [
+        "Sénégal (sponsoring OR sponsor OR \"partenariat\" OR équipementier) (football OR lutte OR basket OR sport)",
+        "lutte sénégalaise (promoteur OR cachet OR sponsor OR millions OR \"droits TV\" OR combat)",
+        "Sénégal (transfert OR rachat OR \"vente du club\" OR actionnaire OR investisseur) (club OR football OR académie)",
+        "Sénégal (\"droits TV\" OR billetterie OR stade OR \"industrie du sport\" OR \"économie du sport\" OR JOJ)"
       ]
     }
   ]

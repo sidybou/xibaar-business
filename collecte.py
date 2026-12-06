@@ -239,6 +239,10 @@ DEFINITIONS = {
     "tech": "télécoms, opérateurs mobiles, numérique, startups, fintech, paiement mobile",
     "politique": "budget de l'État, fiscalité, impôts, croissance, inflation, emploi, réformes et politiques économiques",
     "invest": "investissements, implantation ou expansion d'entreprises, usines, appels d'offres, partenariats commerciaux",
+    "sport": "l'argent et les affaires du sport : sponsoring, contrats d'équipementier, transferts et salaires de "
+             "joueurs, rachat ou vente de clubs, académies, droits TV, billetterie, stades et infrastructures sportives, "
+             "budgets et retombées économiques des compétitions, économie de la lutte (promoteurs, cachets, combats "
+             "à gros enjeux financiers)",
 }
 PAR_LOT = 100            # articles par demande à l'IA (les titres sont courts)
 LOTS_PAR_PASSAGE = 2     # le tout premier passage rattrape les ~200 articles existants
@@ -252,9 +256,11 @@ du Sénégal. On te donne une liste numérotée de titres d'articles (avec leur 
 
 Pour chaque titre, choisis UNE catégorie parmi :
 {lignes}
-- "hors_sujet" : sans lien avec l'économie ou les affaires au Sénégal (sport, faits divers,
+- "hors_sujet" : sans lien avec l'économie ou les affaires au Sénégal (faits divers,
   accidents, politique partisane ou élections, justice, culture, religion, ou actualité d'un
-  autre pays sans lien direct avec le Sénégal).
+  autre pays sans lien direct avec le Sénégal). Le sport purement sportif est aussi hors sujet :
+  résultats, scores, sélections, blessures, performances. Un article de sport ne va dans "sport"
+  que s'il parle d'argent ou d'affaires (contrat, transfert, sponsor, cachet, rachat, budget...).
 
 Choisis la catégorie qui décrit le sujet principal du titre. En cas de doute entre deux
 secteurs économiques, prends le plus précis (par exemple, un investissement dans une mine
