@@ -56,7 +56,7 @@ header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var
 .list{list-style:none;margin:0;padding:0}
 .item{border-bottom:1px solid var(--line)}
 .item>button{display:block;width:100%;text-align:left;padding:16px 0}
-.meta{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted)}
+.meta{display:flex;align-items:center;flex-wrap:wrap;gap:4px 8px;font-size:13px;color:var(--muted)}
 .dot{width:8px;height:8px;border-radius:50%;flex:none}
 .title{font:600 17px/1.35 "Public Sans",system-ui,sans-serif;margin:6px 0 0}
 .item.read .title{color:var(--muted);font-weight:500}
@@ -65,8 +65,8 @@ header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var
 .detail p{margin:0 0 12px}
 .why{background:var(--sea-soft);border-radius:12px;padding:12px 14px;font-size:15px}
 .why strong{display:block;font-size:13px;color:var(--sea);margin-bottom:2px}
-.actions{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
-.btn{padding:9px 14px;border-radius:10px;border:1px solid var(--line);font-size:14px;font-weight:500;background:var(--surface)}
+.actions{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.btn{padding:9px 12px;white-space:nowrap;border-radius:10px;border:1px solid var(--line);font-size:14px;font-weight:500;background:var(--surface)}
 .btn.primary{background:var(--sea);border-color:var(--sea);color:var(--bg)}
 .btn[aria-pressed="true"]{border-color:var(--sun);background:var(--sun-soft)}
 .empty{color:var(--muted);text-align:center;padding:40px 10px}
@@ -187,13 +187,14 @@ function itemHTML(a){
   const safeLink = /^https?:\/\//.test(a.lien) ? a.lien : "#";
   return `<li class="item ${read.has(a.lien)?"read":""}" data-link="${esc(a.lien)}">
     <button class="toggle" aria-expanded="false">
-      <div class="meta"><span class="dot" style="background:${esc(sec.couleur)}"></span>${esc(sec.nom)}<span>•</span>${ago(a.date)}</div>
+      <div class="meta"><span class="dot" style="background:${esc(sec.couleur)}"></span>${esc(sec.nom)}<span>•</span>${esc(a.source)}<span>•</span>${ago(a.date)}</div>
       <p class="title">${esc(a.titre)}</p>
     </button>
     <div class="detail">
       <div class="actions">
-        <a class="btn primary" href="${esc(safeLink)}" target="_blank" rel="noopener noreferrer">Lire sur ${esc(a.source)}</a>
+        <a class="btn primary" href="${esc(safeLink)}" target="_blank" rel="noopener noreferrer">Lire l’article</a>
         <button class="btn" type="button" data-act="save" aria-pressed="${isSaved}">${isSaved?"Enregistré":"Enregistrer"}</button>
+        <button class="btn" type="button" data-act="share">Partager</button>
       </div>
     </div>
   </li>`;
@@ -207,6 +208,29 @@ function render(){
   const sv=Object.values(saved).sort((a,b)=>b.date.localeCompare(a.date));
   document.getElementById("saved").innerHTML = sv.length ? sv.map(itemHTML).join("")
     : `<li class="empty">Aucun article enregistré. Touchez « Enregistrer » sous un article pour le retrouver ici.</li>`;
+}
+
+const APP_URL = "https://sidybou.github.io/xibaar-business/";
+async function partager(a, btn){
+  if(!a) return;
+  const texte = `${a.titre} (${a.source})\n\nVu sur Xibaar Business, l’actu économique du Sénégal : ${APP_URL}`;
+  // Sur téléphone : ouvre le menu de partage (WhatsApp, SMS, courriel…)
+  if(navigator.share){
+    try{ await navigator.share({title:a.titre, text:texte, url:a.lien}); return; }
+    catch(err){ if(err && err.name==="AbortError") return; }
+  }
+  // Sur ordinateur : copie le message et le lien, prêts à coller
+  const message = `${texte}\n\nLire l’article : ${a.lien}`;
+  let ok = false;
+  try{ await navigator.clipboard.writeText(message); ok = true; }catch(e){}
+  if(!ok){
+    const t=document.createElement("textarea"); t.value=message; t.setAttribute("readonly","");
+    t.style.position="fixed"; t.style.opacity="0"; document.body.appendChild(t); t.select();
+    try{ ok=document.execCommand("copy"); }catch(e){}
+    t.remove();
+  }
+  btn.textContent = ok ? "Lien copié" : "Copie impossible";
+  setTimeout(()=>{ btn.textContent="Partager"; }, 2000);
 }
 
 function find(link){ return ARTICLES.find(a=>a.lien===link) || saved[link]; }
@@ -223,6 +247,8 @@ document.addEventListener("click",e=>{
     read.add(link); store.set("xb-read",[...read].slice(-500)); li.classList.add("read");
     return;
   }
+  const share=e.target.closest("[data-act=share]");
+  if(share){ partager(find(link), share); return; }
   const act=e.target.closest("[data-act=save]");
   if(!act) return;
   if(saved[link]) delete saved[link]; else { const a=find(link); if(a) saved[link]=a; }
