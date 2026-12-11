@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10T09:41:30.738891+00:00",
+ "maj": "2026-12-11T03:32:35.667831+00:00",
  "secteurs": [
   {
    "id": "energie",
@@ -43,35 +43,680 @@
   }
  ],
  "essentiel": {
-  "date": "2026-12-10T09:41:29.673065+00:00",
+  "date": "2026-12-11T03:32:34.438440+00:00",
   "points": [
    {
-    "fait": "100 milliards de FCFA ont été mobilisés au Sénégal pour l'achat de 250 000 tonnes d'arachide.",
-    "pourquoi": "Cette enveloppe majeure soutient directement la campagne agricole et les revenus des producteurs locaux.",
-    "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTllOY1VTVGRfWU1vUGtzczlvTWZVSGllNUt5QjVjMXE5V0FBcnVpUXNhZlBvWjFVU0UtcG96ZHdlYVZNbnJFeHRoeTY0aGNpS0lLMnV4akpUVXRFOS1oMEMwQlUtYlB4Qjl1UU8xd0lrb3RBWTVlV05ZVEJTbVJ4RTBJcERkR2VWbUxiVGY3NmFDTUhvRTFuTkdjT2lKcV9MNWpaQnllMGdXdmlQZ2ZTWkFrVDM4VVhOanc?oc=5",
-    "source": "Sika Finance"
+    "fait": "Un nouveau Code général des impôts a été adopté en Conseil des ministres au Sénégal.",
+    "pourquoi": "Cette réforme fiscale majeure redéfinit le cadre de la politique économique et des contributions dans le pays.",
+    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLWNJVFhsdVNQUGVNUzNERDd2UXA0ZjR2bXpKbVhGUF9OZWtEQkMtVFdZUEs5TG9Cd1lyNlUyR2xNdy1lSTE1VVRZS0MzcGVsMFJyUlQweFgxbjhwTEZwUnVxZDlIb3FTODNIcXZJb1liN0Y2WUtwLS1pZ0pLcE5uSXRpaGhXa25HR1RzQWJXVTV0RU9COG9GRg?oc=5",
+    "source": "beninwebtv.com"
    },
    {
-    "fait": "La Sonatel prépare son entrée sur le marché gambien à travers un partenariat avec Comium.",
-    "pourquoi": "Cette expansion régionale renforce le positionnement du géant des télécoms sénégalais en dehors de ses frontières nationales.",
-    "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQakF2ZFVFQ0RqUXUyRjEtNlllRndiQm1teDMwM0kyRXp5OGJZeTBvenJwMkFrMDZfMXVoLVppMmx6TlNMbWJxUnlmbmZFckVBRU9lcFBtSlRfV0NKX1BqcXI1WVNrUi1SZy1CX2JGc2k2ZXcxcnI4WnRzV3VHaFNRWlBNV3lvbkFFcEVybw?oc=5",
-    "source": "Forbes Afrique"
+    "fait": "La Sonacos mobilise 40 milliards de FCFA pour collecter 70 000 tonnes d'arachide à Kaolack.",
+    "pourquoi": "C'est une opération financière et logistique essentielle pour soutenir la campagne agricole et le secteur commercial local.",
+    "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdmFaSjlQalJHWUdjRUdsV2pMRU5pOXhnTDU4UUE0LWVmbW94NEtHdkx5MUU0bTZpRk5SQjdUYXdZbkpEdTZwWDhFTl9wU3JGTmxkWjNxMkJ5ejBGM0lLZVdDaGo3aEs2cTNjOG5OMVowNFF5VnFMeUNubHJGc0ZvV3k2bjZSOUV1LXdTREVxV19adF9nRFd5LXNtZVgzUVNRQ24zY0kwclhVRXhIUlpENVdRRUp6SWRoYjdoVVpFX0c4NHdYSmk1THFyWTFVOFQ3TG9yN3FBSko5QUtnQ0FQNTBtLTg?oc=5",
+    "source": "DAKARACTU.COM"
    },
    {
-    "fait": "Le président Bassirou Diomaye Faye a inauguré Boto, le troisième site aurifère industriel du Sénégal.",
-    "pourquoi": "Cela stimule le secteur minier et contribue de manière significative aux recettes d'exportation du pays.",
-    "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSmhfNlRvSFEtTllmeXk0RUl0SFNUUXdybHQzVHFpU1BuS2t2RUluVm44aXppeFZoMmhEb0JIZHJ3YW1FZ1lKdjN1anVSRTJvQzRUU1RqSEdRNHlDYnpYbmNkOERjSjhyRVFROG1pRXFzVWluZjBNWjVsOWNsOV9QWm5GRHpIbXRudXNKR1VRZ1A3TnNSaVN0V3JJaDVVU1k1X2dDd2xvZDQ?oc=5",
-    "source": "Xibaaru"
+    "fait": "Endeavour Mining a dévoilé une découverte majeure de plus de 69 tonnes d'or à Kédougou.",
+    "pourquoi": "Cette découverte renforce significativement le secteur minier et le potentiel d'exportation de l'économie sénégalaise.",
+    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSzBCTDczVVowakl0bU9XbWg3bmpUYzhDbzdUS2VSQ0xkakRwRnV6Qm5KSWNjaDFzeEdaWkZJZHRScG9aNVdWNk1PTDZEQUQ1QUVtektlNjBSbjdZREV4aHMxb0JKZWtuNGtZZlBBNlZNelhJVGxpelJ2SEJqUC11WHRzNWdjZVpPSUF4MldJR3B4MC1qbEo1VnZraC1oUHpoanlBN3lFZU5ROFpBMjlpN29pbUI?oc=5",
+    "source": "Socialnetlink"
    }
   ]
  },
  "articles": [
+  {
+   "titre": "Sénégal : un nouveau Code général des impôts adopté en Conseil des ministres",
+   "source": "beninwebtv.com",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLWNJVFhsdVNQUGVNUzNERDd2UXA0ZjR2bXpKbVhGUF9OZWtEQkMtVFdZUEs5TG9Cd1lyNlUyR2xNdy1lSTE1VVRZS0MzcGVsMFJyUlQweFgxbjhwTEZwUnVxZDlIb3FTODNIcXZJb1liN0Y2WUtwLS1pZ0pLcE5uSXRpaGhXa25HR1RzQWJXVTV0RU9COG9GRg?oc=5",
+   "date": "2026-12-11T03:01:47+00:00",
+   "secteur": "politique",
+   "ia": true
+  },
+  {
+   "titre": "Sénégal : vaste réaménagement à la tête des Impôts et des Domaines, plusieurs nominations actées",
+   "source": "Pressafrik",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZ0QwY1dhYW44eXpsVTI5SXMzSkVyNktqSTJPT2dzaGJhcnFlNEVRREUzVTRPZmkzS3IzanU5MDB5aDN6bzVYazVvWDg3OUFLc2RwcGFqZWl3TjF1bFJxa1VLQ1BPbW1ackNVNWVHMmZLYWozNmU2aEZ1RHI0NzBuTWQ0bWlZVHItSjFrNjZ6WFp6U2w5YmlCOVpjUVJUbjhHdDFpTm9PMkxxV0xBZWxTY09naTZsT1lQMHdVTkNzblJmc2hVcnFvSjdGQVhMZw?oc=5",
+   "date": "2026-12-11T00:18:00+00:00",
+   "secteur": "politique",
+   "ia": true
+  },
+  {
+   "titre": "Système fiscal sénégalais : ce qu’il faut retenir du projet de nouveau Code général des impôts",
+   "source": "DAKARACTU.COM",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYWhPNHVOaGZSUzFyYkFKd1JKWGNSUXBIT2NXVjVHZWtnd3dHZXRqN2ZPQ2Y3d1FRVnBsUzNhTENwNnJvU2l0dHNqdHNxQ3FDYk83ZzJ0U05NM1lJRTRQNUw3Y1VEeEtpcktmQWJxalIxQWR3YmY1TVd1OGtQekpVQVJ0UEI0SV9TRF81WllhaXlGWXFleV8tZUNMN1Q3dkttbEthQTJSQjdrcnFKbVp0V3VBNmxrVjhNcXQzSlA4QWJKaWxOajRMZkJLRQ?oc=5",
+   "date": "2026-12-11T00:09:00+00:00",
+   "secteur": "politique",
+   "ia": true
+  },
+  {
+   "titre": "Voici les Nominations lors du Conseil des ministres de ce jeudi 10 décembre 2026",
+   "source": "La Vie Senegalaise",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPakNaeUotdjNydk5KdW5ReWxVRGxEcmQwa3JPWmNxNmFGaHp4a0xNTnhjZmNnZWNLdWF6SzNIb0lkRWZBbHcyeXM0T2JaNnUybXVlNlV1N3Z1ZHpMMWh2cW9naXItdnZiZDY0SVRRd1kzUS0yNmFlN2RDc1lfb01fWXk1WkVieGI0N3ZOZkd0a3hkUWhkUzZYWWFXeDdzSHZPZm1La3FoN2tua2w1Rkgw?oc=5",
+   "date": "2026-12-10T23:59:44+00:00",
+   "secteur": "politique",
+   "ia": true
+  },
+  {
+   "titre": "Mise en œuvre de l’accord technique avec le Sénégal : les trois conditions sine qua non du FMI pour valider le programme",
+   "source": "DAKARACTU.COM",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWGpqYkxjTmZNMld1LWxDWndKd2MyclRva3VHQk85NWljMWVWdXN3VWtqMFBOWmdoN3lBM1BqdVlzUmZhQXhEbEVhbllQSlFRVVYzTmh4aDRsNmtGcGxiTTdDUVBJNlpxaEFkN19xV24ydlpyWUtWRHliR3V2Z0haVkpEUGhYXzFpZU9QUDBjMmVjQS1lZHl2ZHBLYWxyVkFUQXU3S2pfNVRiYW94SGhvWmRrajFsb0FJVUc2MEZRRlY5OVMxNEpnMk9xc3dzVkc2RFg0QzJnUGtNSjg1YzJwZFcwb3U1NDRkVVZyaWF5UQ?oc=5",
+   "date": "2026-12-10T23:42:00+00:00",
+   "secteur": "finance",
+   "ia": true
+  },
+  {
+   "titre": "La BRVM lance son Académie à l’approche de ses 30 ans",
+   "source": "Financial Afrik",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbHo5VGZMX0l2cERqVXQ5a1VUU1h1T2RyZWNodl9fbWRUV1JKVEp2VXV4eHhhUWtVYW40enUwM211MXZwU1JnSlRRVTRseEFMUlBnSEFGdHBFbGRiSFVranNndlRLZTZYLWV2Zmc1WjgyYjgtYXF3dWlxeVc0UEtlZ0pXRDRxR19rVDM4NHA0MXg4R1p4aTFNT28wdw?oc=5",
+   "date": "2026-12-10T23:26:50+00:00",
+   "secteur": "finance",
+   "ia": true
+  },
+  {
+   "titre": "Après les JOJ 2026, Diomaye Faye lance les grands chantiers du sport jusqu’aux Jeux de la Francophonie 2031",
+   "source": "Seneweb",
+   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQelJXSGtHLXZrUTVPTUJ1cjRGaVlsNXZmOEdLNG5KbGMxdFlYdWJjY3dwTEN6Z3FXMnh1SXlPQXZ5Mi1ZRTk3NWpGYnpuR1hUemhXdGNuSVJWT0JqLS1yQXNUQUl4NDd3em40bWdfZGlUcjhqU21Da2p0bGJKRldYSjU1OGRNckJqaWp6NWg5RGo3eTVoa1ltZDMtOEhsUF8tZUY3STdZM3h0UGx4cHBuaFRSY2ptdkwxbDFEUkc4b1NuMXVwczZLZ2tqVUJXYm9VQlZSOUJuYU9meUJVZm9iU05YTkVKWXFpVjRDNVJ1ZzRYZw?oc=5",
+   "date": "2026-12-10T23:23:49+00:00",
+   "secteur": "sport",
+   "ia": true
+  },
+  {
+   "titre": "Réforme fiscale : le Sénégal franchit une étape avec l’adoption du nouveau Code général des Impôts",
+   "source": "Leral.net",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRDFVWUpYRXpXVVh6LVZSMVpaa0M5WkFqb19HMFBQWjExR0hSaXdvTEFCdUFWdWhmaFZaeWp1UkhqUnNCeEhMSDBRMkpqV0RXM2d6RUZZeVNQWnNydXMwakZibWVvNGNvUVh5MXY5X0o4dFBDdFBrU0kyQUFxejlEUE1XYUJyWFFZN1FHQndXWmt2VHJnelhFQ0hFUFlXYVAzblBsOC1Fb2hNNVkxX2tudWNwQ0tfODhIMGZIMVJqOVprMUVNeUVJdFVXNA?oc=5",
+   "date": "2026-12-10T22:28:00+00:00",
+   "secteur": "politique",
+   "ia": true
+  },
+  {
+   "titre": "Lutte sénégalaise : la Fédération impose des amendes pour mettre fin aux débordements lors des face-à-face",
+   "source": "Leral.net",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNY2ljMG9EVkJ2Vmp3dExzOHl2cTN0ZFo2LUV2UzlGTHBxNDBnTUJ5WkxIWlk0ODZzRThaOW5nSE50RGZ4MkJETXJUOFhkMGtPWWpVendxQkstcFNRNVBRUFFxcU0xYnJPZXZvTDhGalU1cVM3VXhrT1pJVnBfZ1ZvTm9CYUdUTWlBZkVJN1laSjVDc210SmF4cEZSSWxoZzJuaDBZZ1otZFU3TDVRWmVoN3Y5TmlGSGs0amkySnRBNjVmZjQ2a3VEWWl0aXd2X3hwdUZMcTB3?oc=5",
+   "date": "2026-12-10T22:24:00+00:00",
+   "secteur": "sport",
+   "ia": true
+  },
+  {
+   "titre": "Développement du Sénégal oriental : Diomaye Faye exige un suivi renforcé des projets à Kédougou et Tambacounda",
+   "source": "Leral.net",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdzhkNEpEdVdZM3g5STNIUEd6bHVLcU4tWVYweVBLM3Vlb2Y1cFdRZVdCY2pnYmRJOUZuNi1VdmlDNUk4WnpKUTFzQ3R0dE04YlJsb2NMSWw0Q2ZRczhiYlhYd3I0d2NGVTdsRWpNMGdteHRLWUh3b0RTV25VR0k5WUpWUUV6OERhX2NLb29yUlRlcnV1TjJyTGVBVkpYTjlZUmFoUkMwcHhlZ0JNVjdmc2VYX1lkbkJtY09paXZ1eVZIV09EVkMyZzNSa20zYUVzdDl3YmQwbnY2OW8?oc=5",
+   "date": "2026-12-10T22:22:00+00:00",
+   "secteur": "politique",
+   "ia": true
+  },
+  {
+   "titre": "Commercialisation de l'arachide : la Sonacos mobilise 40 milliards de FCFA pour collecter 70 000 tonnes à Kaolack",
+   "source": "DAKARACTU.COM",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdmFaSjlQalJHWUdjRUdsV2pMRU5pOXhnTDU4UUE0LWVmbW94NEtHdkx5MUU0bTZpRk5SQjdUYXdZbkpEdTZwWDhFTl9wU3JGTmxkWjNxMkJ5ejBGM0lLZVdDaGo3aEs2cTNjOG5OMVowNFF5VnFMeUNubHJGc0ZvV3k2bjZSOUV1LXdTREVxV19adF9nRFd5LXNtZVgzUVNRQ24zY0kwclhVRXhIUlpENVdRRUp6SWRoYjdoVVpFX0c4NHdYSmk1THFyWTFVOFQ3TG9yN3FBSko5QUtnQ0FQNTBtLTg?oc=5",
+   "date": "2026-12-10T22:19:00+00:00",
+   "secteur": "agri",
+   "ia": true
+  },
+  {
+   "titre": "Les nouvelles sanctions adoptées par la Fédération Sénégalaise de Lutte",
+   "source": "SeneNews",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQczVXSVZ4ckZkMmtxaEo5aTBfZFYxUjVob0JfNVd3S1lHM0NRWWc3aFI1YlhoSndHdUQ3RV96UGtpSmluYTZyYmRUT3Y5MGVJQk0yMVRmQkUyckFpQmZXNkZUcmQzV2h0TTExWWstRHdEUE1INlZqdGpKRVlpTFBaZ1VVV2QyNnlBR3g3aFFhdnliaHN4amRnNVE4a0RNYVJ4YmUxSW9EaUdOaXdrQm1uRENSM0t3ZXZFdXk5VVNNVWhaSUJuUThWOTlObjdsMFpodXc?oc=5",
+   "date": "2026-12-10T22:14:30+00:00",
+   "secteur": "sport",
+   "ia": true
+  },
+  {
+   "titre": "Assainissement des finances publiques et crédit international : le FMI salue le franchissement d’un cap décisif par le Sénégal, sacre de la méthode rigoureuse de Cheikh Diba",
+   "source": "Dakarposte.com",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOa180Mld3NmphYUFaWEctYm1PanVVU2VtVWsxTFdoVXRZeTJGMld5MGFrOE16clZPSUJ1LW1OX05MSl9iZjg2Tzd1dlJkc3IzUlN3SDVvVDhUN3NyczVwZ3hfYnRNVE85OFBWeS1keVc5REtTNGFvclkwY3c5LVg2cmhTek8zZlI4Q09yQ3ZKNVd0a2RLMGFLazNxZk9NMl9sSENzTUdCSlI3MTc3VEo2cnpUQlNMTHhORE10NDRJbkIyOTJIU0hTWUdHQnpsY2VxQlptLWdCb1hQU1EtVGE2ZUJCeGhMWlAzNnQw?oc=5",
+   "date": "2026-12-10T22:12:00+00:00",
+   "secteur": "finance",
+   "ia": true
+  },
+  {
+   "titre": "Sport sénégalais : Diomaye Faye fixe le cap après les JOJ Dakar 2026",
+   "source": "Leral.net",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbnVzQ1Z2M3hHbVJ4UEdEZzRvS0toR3NxTDBPYzBUYm41OW53akZuZXFCRzZfUS0tODVyalJCM051NC1ZZG03bGlpcVNzVXlmOWhOQjNrQWwyNGlwRGZWaXRkSTdFOG1sRkFMWW9xYW9JMGVXRnhGc0xnQkYyVWRnaVBrczUxTHg4dE12Rmh6MWs2bEloZVBkUkZEdVVkS0VIenI0?oc=5",
+   "date": "2026-12-10T22:06:00+00:00",
+   "secteur": "sport",
+   "ia": true
+  },
+  {
+   "titre": "Kédougou : Endeavour Mining dévoile une découverte majeure de plus de 69 tonnes d’or",
+   "source": "Socialnetlink",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSzBCTDczVVowakl0bU9XbWg3bmpUYzhDbzdUS2VSQ0xkakRwRnV6Qm5KSWNjaDFzeEdaWkZJZHRScG9aNVdWNk1PTDZEQUQ1QUVtektlNjBSbjdZREV4aHMxb0JKZWtuNGtZZlBBNlZNelhJVGxpelJ2SEJqUC11WHRzNWdjZVpPSUF4MldJR3B4MC1qbEo1VnZraC1oUHpoanlBN3lFZU5ROFpBMjlpN29pbUI?oc=5",
+   "date": "2026-12-10T21:55:35+00:00",
+   "secteur": "energie",
+   "ia": true
+  },
+  {
+   "titre": "Le Conseil des ministres adopte le projet de Code général des impôts",
+   "source": "Senego.com",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSUhiZVRSaHVOLTd4WW5iMTd4ajZncEtMUHZEMEZ1bTFBMGlocGRIVzRpaWpaOHcyUmg5MEM5eS00aVQ3cmhHVFpOMk52Qlo3SWNwTDY1YnRjZGIxTHR2ZUczUzNQYXl6T1RVNDFMUW1IODgzM3RzVjdLV1VfQlZTcjBndXpyb3pkM012cVAyeXY5MkhKa2MxU0dQVWlfMnN1b3c?oc=5",
+   "date": "2026-12-10T21:55:03+00:00",
+   "secteur": "politique",
+   "ia": true
+  },
+  {
+   "titre": "Face-à-face de lutte : La fédération durcit le ton et instaure de lourdes sanctions financières",
+   "source": "Seneweb",
+   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOelRaNnJZWGdub0lrbi1NRWhOdkdtLXR0eVlqSFFxWjdvdVVBdkloM0dSTUxkQnhzZWhrelNBQndnNXltUEN2QVFtT0NqR0pSamtnWC1CdHNKWjdnb0VOd0pIMHRubXFaNDd4aE9wcGNtNWdkb0JlODA2OWxDMDc3Z20xSS1Hc2VGbFhUYjlOOEpaaEplSmcxSFNNSVVfV2VCMUpOQ3JFS09YSjdXSWY1MmdWcG0xZEZhRGY1UzZidXZOaldFZGdiRFdYU0VnWEU4Z2VMdDY1a3ZoenhlUElzaVh3?oc=5",
+   "date": "2026-12-10T21:52:13+00:00",
+   "secteur": "sport",
+   "ia": true
+  },
+  {
+   "titre": "SPORT : LE CHEF DE L’ÉTAT VEUT CONSOLIDER LES ACQUIS DES JOJ DAKAR 2026 ET RENFORCER LES INVESTISSEMENTS",
+   "source": "RADIO TELEVISION SENEGALAISE",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPa0ZLQ3ZVcUFQeGhpYnMwTFJCeFFOQy1OamdtdnBnOFc2eUN5ajNDQ19DUU9ERGFqcktsOU01U01BZ3BwNUpNd1N6R0FaTllFQ0FTcWd2Mi0xUnNlYlFqZHEtRWhraXNtN0xOMWQ4ZmpIWktpcmpRRldEb2tiWkFtY25CR1VzdlZlenQySkZRQkxjOW5nQzNnblZ1UjVCcTNYLUdLZXlvQ0l0R21IUF9HTEJJbTdwVjRtNWlhaEdKdkFxSHUySzFjZzNoNndDY3p2cjgtSUNSdWVYWUhscnlN?oc=5",
+   "date": "2026-12-10T21:45:52+00:00",
+   "secteur": "sport",
+   "ia": true
+  },
+  {
+   "titre": "Hydro-diplomatie et secteur de l’eau : le Sénégal consolide son leadership international et prépare son autorité de régulation",
+   "source": "Pressafrik",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPT084RHg5X1gtaUxpMjhVcHR3dk84SFM0SWcwR1JqQURyZlk0b2p3N0F5MmthZlJjQTJERE1ibU9DeDBXWjQwQ2pnZjdMTzlNQnVFR3NCeVNnbjNHcUVMY25qeXdKN0c5ZkRIdXlkNXAyT3Z1UjVwdEJGc09lOUVITEl6d3N5aHQ3V0QwUDcxMDFINzloQ1B3TDRHV25zLTZKeHY4b3I5SnNFSDk2VTBkSExHUC1xNzFKUU90QjNDX1NGOG9nZ3FXQ2ZPd0pndWg0R1N6VTRkY0pHal9GblNEVGdIVkxmY19Q?oc=5",
+   "date": "2026-12-10T21:39:00+00:00",
+   "secteur": "infra",
+   "ia": true
+  },
+  {
+   "titre": "FMI : Julie Kozack souligne l’entrée en vigueur du budget rectificatif 2026",
+   "source": "Senego.com",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRmNqSkdjYjM1UjZfdmpreFVCNkdqLVV0QTJObEU1V3ltMXh6UWhQOWNvOVI1MlV1cW1TRE9fQm13aTZITjNpbU5hZlFpZ2kyWUgzZEVkaTZ3eWVXbUlXMDBwM2dGem9yQk1ZUFJNdGUxY2RIQW9mR090SXhwTHZad1JYYVRtUUcyOTEwNi1kVmFJNnNVSUdQM0hsdERZYUlYOE5YUXhRdw?oc=5",
+   "date": "2026-12-10T21:35:31+00:00",
+   "secteur": "finance",
+   "ia": true
+  },
+  {
+   "titre": "Sénégal : Voici le communiqué du Conseil des ministres de ce jeudi 10 décembre 2026",
+   "source": "SeneNews",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQXJ0WnhtWmI5TmlKc1dGejJ5V3NyN2FabEF1S2FYMC11ejR4d0J6bVdfbUVPYmRIUnJlejJxNlpGNl9WUG1sYlV4ODNzc2k5VElQX0V1ZU1fN2NhMDl3ZVdySGljZnVaS09wcFViOFMxT2hOS1l4WlhTWENkQzlnVGhQdjFkS0pMZDM2VU1hU1liRkszZHdvZWlOeWotd2xDXzJyaWI4SGRQS1FURmJQMHEzeF9YV3JBMlZ4ZlFubC02eEMyd2pmcA?oc=5",
+   "date": "2026-12-10T21:03:22+00:00",
+   "secteur": "politique",
+   "ia": true
+  },
+  {
+   "titre": "FMI : Le Sénégal peut retrouver le sourire après des mois d'échanges",
+   "source": "SeneNews",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOc2kwYkV0TEpaN0gtZlQ4VFMtSVozcjlTSlJab00wOWl6R05CLV9ZY3p0TVZidVR1SzkwOVNKbDB3WVRWeWZVQjBKaHpRZlVhbXdqYTVwcDU5cUZtdlk0dVExQkhtNG90TWFDcFlMQ0w1U21CWnJtRk1JQmk3R3ljQzlZUWxRWEZ2SUZGb2N5V1lpSTJHSXVoX1VLRkZlSkpQbjdPbkJQZHpfc3FLbUlOeXMxTlFuMGVSc3pxOHZwOTAtRjJRcW1TRk1R?oc=5",
+   "date": "2026-12-10T20:30:43+00:00",
+   "secteur": "finance",
+   "ia": true
+  },
+  {
+   "titre": "Le FMI attend que le Sénégal ait un budget pour 2027 avant de débloquer une aide de 2,2 mds USD",
+   "source": "TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1sX1ktTVR6b3NrYjFPVW45dEtRYVM1M085ZElfTHJ4dTJGdVJ1cC1iaUNaVkFCSHZidGhCaTBsRFVOM1BLTzVNbHJJaE5ZWkxSZ1pIeldodU1FTWZDOS10U0xR?oc=5",
+   "date": "2026-12-10T20:08:43+00:00",
+   "secteur": "finance",
+   "ia": true
+  },
+  {
+   "titre": "‘’Le Sénégal s’est doté de moyens lui permettant de faire face à la pollution marine’’, assure le capitaine de vaisseau Mamadou Ndiaye",
+   "source": "APS - Agence de Presse Sénégalaise",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcjBNRDRDNC1sRzJRcEdxWkp5b1c1aUd4MjRqYkh2X3RGSE03RGJPUmtJb2NzaGloNHpMTDdtX2NJaTVIZnB2ajNzbG5jaGpDNHlPYUh3YzgwcGdFMmtZaWg3S1NiVkpkSU0zSFg5R3pGeGR3WkNzZGdPYXo5UzNOTmh2WmVjbC0zRWh5b0pCUG5GT0JJSWJ0X3NxUG5BZFlXUVk3Wk1DaDNNUlFQajhTbjl4WkgtQ1RWYTRHcEMyLVM5bzEzMzVrbzVIMWhPMlFicWF6aW04NWJNc1Vh?oc=5",
+   "date": "2026-12-10T20:02:00+00:00",
+   "secteur": "infra",
+   "ia": true
+  },
+  {
+   "titre": "Du nouveau dans la relation entre le Fmi et le Sénégal",
+   "source": "La Vie Senegalaise",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdHZHTHo2YWcxZmh2RG53Y3RrRjdiTmZiNHFWUm5hcldvWlFLTmlucFhodG5FSEpPZkMwa2t2bjY2MVZwNHRRQ2ZNS2ltaXpMRFNqVlQtcldQMUFCa1lJZWlLWFpBUktTeTBOZzRjNVVnSXRzLTFsSW15cWNicklnU3ZfWTVZZm4wSlVvdA?oc=5",
+   "date": "2026-12-10T19:54:10+00:00",
+   "secteur": "finance",
+   "ia": true
+  },
+  {
+   "titre": "Le FMI attend que le Sénégal ait un budget pour 2027 avant de débloquer une aide de 2,2 milliards de dollars",
+   "source": "tv5monde",
+   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdFVaZmJ1YmlIZ0xaOXdtWDR0Tk5CQ3N6MjFXcFlaemd5TFA0a2RRU2J1cG1GcFA3Rmk3RDlubzEyM3Jwd1FyR2c1NTRfaHk4bHU3UW5SUXZScExNNmN1NklYQ2twTXl1SUI2bkVTbDh6MjJtTTFlZ285TW9nYjdRd1JsemtjRjBRejRFUW1zdGF0ZmlhTDZsX0ZOYnNKMHZIcnJWNFBoX1I2ck9fbklJTDVyN3ZHdGZPQ3VqVXZDOWtJVDVJWm9yajJoQUdXc0dmdDF4ZDVfaWFhbGtnWUhNOFkxT3ZiR3BxOE1yYg?oc=5",
+   "date": "2026-12-10T19:41:00+00:00",
+   "secteur": "finance",
+   "ia": true
+  },
+  {
+   "titre": "Mines industrielles : Diomaye inaugure le troisième site aurifère du Sénégal à Boto",
+   "source": "Xibaaru",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSmhfNlRvSFEtTllmeXk0RUl0SFNUUXdybHQzVHFpU1BuS2t2RUluVm44aXppeFZoMmhEb0JIZHJ3YW1FZ1lKdjN1anVSRTJvQzRUU1RqSEdRNHlDYnpYbmNkOERjSjhyRVFROG1pRXFzVWluZjBNWjVsOWNsOV9QWm5GRHpIbXRudXNKR1VRZ1A3TnNSaVN0V3JJaDVVU1k1X2dDd2xvZDQ?oc=5",
+   "date": "2026-12-10T19:34:03+00:00",
+   "secteur": "energie",
+   "ia": true
+  },
+  {
+   "titre": "Bargny : les Premières Dames présentent leurs condoléances et remettent 50 millions FCFA aux familles endeuillées",
+   "source": "Pressafrik",
+   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSUlYcTBjTmRNcWRfOFlsOVc0R0NuRURFRXUxV0NxV09XamhYOFc2M3ZGbW14cFZ5T2MtbGcyVjdWRE15b2t0MWQyWHl5bWR2TmQwZmV4cVBXYkJranNfRm91UXlybS1BTG1CN2ZlankxYWpLLTVvM0dXREMxR1pBdDc0elBnZm5DNHlkanFxV2xZeGJ5Wkw0aGdoTGJfX1ktcm4zNm9WMUhXbEJ3R21jR3ppd2lNTF9ETzVJSHFwcEp2cUZ4RE5ya3hENzVtM01VZXd0bTVkTEJmazd3LVcxTk1xX3RVZw?oc=5",
+   "date": "2026-12-10T18:47:00+00:00",
+   "secteur": "invest",
+   "ia": true
+  },
+  {
+   "titre": "\"Une étape particulièrement importante...\" : Une responsable du FMI fait le point sur le dossier sénégalais avant le rendez-vous crucial",
+   "source": "Seneweb",
+   "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQaUYzUFVuNVpKbEJUbDh2VlRIZFI2dlJuSFhzOXEzOGFzZ1ExRFo1elUxZzQyZkZ1Q3RpSEV1YlJrTDFzckpaMmRON2N0Ui1VcmhaSlZCaTY0WGNKZFk0Q1dsVnRkUThBSE9nc0QzMzdwSFlOUm1kVTNMSl9hVjFVckp2M0docXFiYk4zUDdjLVQtNXQwQmVNOHAySlJ1Z2Naa3FMS29nWjk5NUIxWkc0ZEJWU1dTcEdJV0N3SXFsZGV6ZlJGdTlDX1h4cV95RUNnanUxTTh5Q2JKeHkycDEzNG53UzRHYUdocE5GSkhqMWkzUjR6R0ljeDBxczFpRVBMUTZZZ1U2aXhmRDJmc1ZOTFZPZFlQZw?oc=5",
+   "date": "2026-12-10T18:39:05+00:00",
+   "secteur": "finance",
+   "ia": true
+  },
+  {
+   "titre": "Bargny : les premières dames remettent 50 millions de FCFA aux familles des victimes du naufrage",
+   "source": "Ndarinfo",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVFBQajNDVy1aR3dhWjQ4TVVFOEhPWEoxd1E4YU9VeTFCVWhyaEJ6eUNwRk9rdUZfMC1xNHZtNTRsZDJXd096bUFUNVdsdXRMV0RFR1FDdW1oQ3h6RUdNS24zb3JLRWhVOThRNTlwcXd1RVFBekRfSVNXcUo3TFIyay1uLXRIT0pPb2RleFZrWjFKeGZBakJEQWlfNlpIdjNTZ0ZuR3BMLTNWUXBkRG5oX3VEX0Q2bkZXcG9nVkxlaGcxZVVfaVdDbzNzVQ?oc=5",
+   "date": "2026-12-10T18:39:00+00:00",
+   "secteur": "invest",
+   "ia": true
+  },
+  {
+   "titre": "Exportations : le « Made in Algeria » débarque dans les hypermarchés du Sénégal",
+   "source": "Just-InfoDZ",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQkJodzZHelFuNkR1bVZQLXZRWmZiMkhQTmJQb0pGcVFPUk0xQzRkakFmb3VMenFMX25vYlVreElGWnhPb0t5WmREazdxNmhRV19TWE1scnQyLW54MXlGTUZqMnVvckdJeWE3MGNQdFJxQm45ejZ3QjF3UjFUMFppR2F1LWZnTmc?oc=5",
+   "date": "2026-12-10T18:30:22+00:00",
+   "secteur": "invest",
+   "ia": true
+  },
+  {
+   "titre": "Tunisie/ Sénégal : Signature d'un plan d'action pour 2027 afin de dynamiser les échanges commerciaux",
+   "source": "Espacemanager",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc0hBMkZTcFhNZ3FUdGdnX0RtcWIwYTN3NnJhdGc0VzNQMnBkZTZ5Y292NDBneW5Zb2ZUM1pyM09vT29VT1U3Rnl1TXR3WTZkWXBKQWI2cFowSktHRlAtRGxsRFAyVnNKRUQtdHFRNGE5WkhMRnlkMUx0UHdhRG9waG1ZLV9naUw5aFEwQVZqa2JpRjYyVTlfOW5wY2NwQ3pLNGprQzIzY3Jrc2d2TFVUZ1VWSTJWSUljRHVld19QQQ?oc=5",
+   "date": "2026-12-10T17:46:22+00:00",
+   "secteur": "invest",
+   "ia": true
+  },
+  {
+   "titre": "Sénégal : les industries extractives pèsent 2 919 milliards de FCFA dans les exportations",
+   "source": "LSi Africa",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdHJJNXhLaXM0T1dwcVBvOHVVQUhXZWN1QnBqcDJLSjBWaEVSS081U3JqeVRCWDltRmtVcElvRkVyZzZwdlBKd0JWZ05pM05lSnpyc3puWWRfMWVnYjJ0SWg2c2pxaE5FQkJhMC1HdjVZUHZjTGxXN3E3amNKMF9xeGRtRnZ0dWlRMVVuOHFOalZWTzdaZWFKZG1aU2tUQ3M?oc=5",
+   "date": "2026-12-10T17:44:22+00:00",
+   "secteur": "energie",
+   "ia": true
+  },
+  {
+   "titre": "Inclusion numérique :plus de 1 400 personnes ciblées à Dakar, Thiès et Diourbel",
+   "source": "Senego.com",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOF9Ib0VzcHR5X0ZQTzdlLUszQUJCbnhQaGFpbWpUOVJjQXpONWhSQTJVZktoWWlxNFhHQXVJVkpsRTVOMzNQaUFUX3ZqSVBvOGNVRWRpX1BCY05Yc2t6dUVOVlhDb2NSNzREVmpIbl9nVlNtQl9yUGNKOGs2RlNRZVlrLUpoVnVYWTBqejFuR2oyc1djVWF3cThwSXNLOFI0VW11RFdKdllqYTJNdnc?oc=5",
+   "date": "2026-12-10T16:54:08+00:00",
+   "secteur": "tech",
+   "ia": true
+  },
+  {
+   "titre": "Comptage électrique : après Dakar, le sino-sénégalais Amco affiche des ambitions sous-régionales",
+   "source": "La Tribune",
+   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOcXc0b1NIMHNDWkY4dWlOeHZJWHFnbHdxOGsxYnNOOE5oV1NFcEVaYkQ5SnZiUkJqdjBlN1hFZFF3c0RoTlN1OHVIQi1wMkdwbnd2WlV4MENBZERoRU16blJDbC1TRkxncVVpN2JiT3NmNHp6Y2g1NUp1M0ZEVFE3VU1CTU01d1BmOTdhdVhLcTRWTE1peVIwb0FoWHZTMzRKWmctX0RPRWpDcnpLSEN1Q0o3QlNYQjN0dlhrdEFRZnJEb2YwTjNfbmRadm9ybGpTRXZLVFAwMjlLWmhhVEpCZ0RmX3JjZw?oc=5",
+   "date": "2026-12-10T16:31:31+00:00",
+   "secteur": "invest",
+   "ia": true
+  },
+  {
+   "titre": "Le FMI prévoit d’annoncer prochainement la date de sa réunion sur le Sénégal, des étapes restent nécessaires",
+   "source": "Zonebourse",
+   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQ2RUdmJjbFlhUEQ2Ri1ZREJyaVAtWVBQbnFtd2xzeVZvcGdMSG95V00xUU80NGZOZGl5ZVRFVXM4djdqSkhQNGVmN1dSM0tMOHJJclVJNDIwR0xSczMwQ0lpVzdfSEZpTUdLQkUwdms3OWNrLXp4V3dOOEM3cktvc3AwLU1ic2FHRzhTWk00SHc2YklPM1pTcVAtekVaYjRVS1RpTUw1bWxhUm9xMjk1TXVaV2VFbXczY05sRmRSOXV3dE1RZl9qVUNYVnZ3M0NIVVNLN3phUHk3am5jQXprTGE4LUNPeFJhQkdiSWE4SGI?oc=5",
+   "date": "2026-12-10T16:15:24+00:00",
+   "secteur": "finance",
+   "ia": true
+  },
+  {
+   "titre": "Pêche et biodiversité marine : Ce que la ratification du traité sur la haute mer change pour le Sénégal",
+   "source": "Senego.com",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPODliMENtaFZ1SkdCME9OX0xISmF2dWFHZWI0TXVzMXRQTFVwQ1FJXzRpVXlzUXY0VFhXbndkaWJSSE9HUFNZN1M2V2Q3M1JfYXYtUS1VNTdkNlNYV0hsN1VPSVM2eDdIRkxCQTN2OXFSR3AxSC1qYTB4WEtUWndscUFsY05iMndVUHpDSjg2NmRXaW91Y3Y0TkI2ZTdMYnVfVzhLS29FblBqeW1qMU9rQUlBdFAxb1JvUUlXUmpXWUlaQ3M5Wmk2Mzg5X3ppdw?oc=5",
+   "date": "2026-12-10T16:10:53+00:00",
+   "secteur": "agri",
+   "ia": true
+  },
+  {
+   "titre": "BRVM : Sonatel pèse sur les indices, Coris Bank BF concentre près de la moitié des échanges",
+   "source": "Sika Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMFU5TEVLNktxUGFERm5zOWJIS1JTNGRSUVRUSmFxY0U4eDNLalIzY2JzaS1GSXhQYmptMzFyM2xNSXM4dHdTN2JiVWRVSUxKYTI0eHREYUN6VHBrMWltMkgzanFXU0lHeEFlZV9yakJ3QVhIX0tKU2RCR1gwbHhocWRxUTRERDVXazZickRxZERfeHRUcU5aOGdMMkU2MnBNQTBIMjFMZlJJb3VNU0JQZDNUc1BlbHlzemFQOXBvWUxxQmUtbjNUZzJn?oc=5",
+   "date": "2026-12-10T15:49:24+00:00",
+   "secteur": "finance",
+   "ia": true
+  },
+  {
+   "titre": "​Menaces sur le financement de l'élevage: la Maison des éleveurs interpelle l'État sénégalais",
+   "source": "Pressafrik",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZW5CTXVOSDd0cDFCN0JlM2hBUjV5bDNhcW1hNUlnbWxib2tURl8xSGRXcWVmakJ2NzNnN3NaODFhc2ZBaXJCbTA2akpMU2ZtVzJTeGxVU3lWUjdEb0xuU01NX3V6WEc2eDNPTW56dkp2ejVtT09kVngzLVRmYUpOQkN1dmM2MUt5ZnJsa3hlbEFJMFQ4eTFBYk1Na1BtZHhMTVc5MXVmbXNUdy1EMWhPU0ZuTlhWZFI4TC1MSU9vQTMxNnFPWEdBOVE0OWt0VUNpNU1veEtyTQ?oc=5",
+   "date": "2026-12-10T15:39:00+00:00",
+   "secteur": "agri",
+   "ia": true
+  },
+  {
+   "titre": "CEPEX : la Côte d’Ivoire et le Sénégal en tête des débouchés africains de la Tunisie",
+   "source": "Espacemanager",
+   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ1E3LUx0THdwNm1TZkJ5OGp5di1Sa19BTXd6Y3dId01xUDM4Q2NvZnhkR2FUTUhfVUdBOElOZGh6VWRuWm1EbVVnZHlpMlFTS2R5TDRZV1JBZHdZVFVMdzY5WEJNOGRYY1hjNDU2dHh5cXJNNThIVjJNWi00ZUM0MjAzcWRjVVNLNG84?oc=5",
+   "date": "2026-12-10T15:31:15+00:00",
+   "secteur": "invest",
+   "ia": true
+  },
+  {
+   "titre": "Claudia Senghor pointe trois freins à la croissance des petites entreprises",
+   "source": "Senego.com",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQzBCSmZmX0JsQUszMXhlZThUSkJFRXhQaU1va3cyR1dRelRzTWxwNVlod01Ic3BnY0dTVGttckVub2ZmTkpKU0VCbXFIWTBOT3M3eGZuOHd0dEFmNmsyVHpfWlhqSzd4TDlPWHpmdkJ5d3JMcWV1NGlhRWhUT0dDU1ktak11ZHdxT2hwb3AzTTZVN0dNdW1ZYTY0WjNuMnZpUFhHNHU2LXlxX0E?oc=5",
+   "date": "2026-12-10T15:08:43+00:00",
+   "secteur": "invest",
+   "ia": true
+  },
+  {
+   "titre": "Investissements, commerce, industrie : TURKCHAM se positionne en pont entre le Sénégal et la Türkiye",
+   "source": "Lepetitjournal.com",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaXZnWHJTNV9TVm5CUktPNVB4UC1LRF9JZzdWVXRta0lSb2t2clpqS1JRZFBDRTc0cmJla3ljSG9ZX0ZhQzI5LUhfV0lwcUxMb0FHVG1RNTVNOXFrMW5Qak0zN2psNWVVMnpCVUxMM3d3Rmo3dVNKWTdhakxPMERxRlUzWldFY1k5S3ZRdmVURlN1QkpEc2dSdTdsMjc2NmlzSzJ4Y0l1UXFSQmpWOU1wNEJKWlgzc2JLSkFwV2pVSW1iRVdSYmFhYQ?oc=5",
+   "date": "2026-12-10T15:08:09+00:00",
+   "secteur": "invest",
+   "ia": true
+  },
+  {
+   "titre": "Afrique francophone : 32 % des entreprises utilisent l’IA, le manque de compétences freine l’adoption",
+   "source": "Socialnetlink",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaHZ3YnRmWURtWWJRQnNUVnNTVUlXZm9OZVo1YjdHWmZfME0yMi1IakJvUWtkT3V1QXZzWlBURzlyaktxNmFMdXY1dm5mY2p3OUdZeHN4RFNnWmQ1eTdPaHdlZUFlWGliSUNydmR2TG1CNjE4MGZuUXdHS1pRZ1dwYU5RSjZESC1mS1JBcg?oc=5",
+   "date": "2026-12-10T14:59:58+00:00",
+   "secteur": "tech",
+   "ia": true
+  },
+  {
+   "titre": "3 milliards FCFA pour propulser les entreprises : le Luxembourg mise gros sur le secteur privé sénégalais",
+   "source": "DAKARACTU.COM",
+   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcEM2aDVuLWNBUUpYMEk1dlQ5NkFobnZ6WHYzQ3BLRDVDdl9peWdWenowQ2RxUkU2M3FUMm1IVjA1TjlBMS0tTFVONHo4NnA1T05qNnpwczk5WVY2eV94MURvTjFLYUFnVlNrYTh1aUVVWEktLThYaHhhZU9rUFVUWDNLV2FPc21nSlVObGV6NVRtdVV3NGtVeU9oNkg0Y1NhY3NiQlRQQWRyUkFLbXBCUDlNanhPNmVYWGY5dlpoMlFlZG9FaVc2aVZSckMxSTM0WU9lOS1OenVsQQ?oc=5",
+   "date": "2026-12-10T14:52:00+00:00",
+   "secteur": "invest",
+   "ia": true
+  },
+  {
+   "titre": "GTA, Yakaar-Teranga, contenu local : les députés interpellent Kosmos Energy sur les enjeux du gaz sénégalais.",
+   "source": "Leral.net",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTUQ4Ul84UXVKTUNMSUFiV2dPazlEazNPQzRDZWRBd0NEajNtaWVEUWtySDJ4LU9UNjFFU09lQnJ5S3BSYm5sX3hoRWhOS0JxdnhGWDkzb1gzY2JMM3JVVHFZVFZtYmVFTzcycDhybmNBbWVTU0NxbllOZS1Vam95TUxUbDJHd0I5eGxqNnoxMDZHbzVzbTMzbFJsQXlZX21WbFluenBmOU1qdDl6cDJ3SllJYVk2TkJxSmR0blJ5cnZTU19kSTZrcXl0elFHOS04Z1d0MzFn?oc=5",
+   "date": "2026-12-10T14:48:00+00:00",
+   "secteur": "energie",
+   "ia": true
+  },
+  {
+   "titre": "TRAITÉ SUR LA HAUTE MER : LE SÉNÉGAL REJOINT LES 25 PAYS AFRICAINS ENGAGÉS DANS LA PROTECTION DES OCÉANS",
+   "source": "RADIO TELEVISION SENEGALAISE",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTEdzQXo4UC03cHAtNVc3c2pQc2dOWGVPMEJ6dXhhV1dfM0xNM1EwMjJLOGVjSDduYjhlcTkwOHk2WGxKQnRmSmtvSTRvTTYtR1FyMWpVSHRRZ0FYZDdrdDhmMWNYelZMOXVpbFhHWVdZLUptaTNwbHNhOXVZNEpaNjBPU0JCZF9jM29VbERZWDhQMEdpSzl0a3BkRkFYdWtPUWYxZGtxY2xYTmJlY2pDRlRhcU5BOHJHTDB0a2dQVTRjaFpXd0RjUnlvcFl2QU41eUZOYVBrVkptV3dnbnViSA?oc=5",
+   "date": "2026-12-10T14:45:51+00:00",
+   "secteur": "agri",
+   "ia": true
+  },
+  {
+   "titre": "Hydrocarbures: les députés échangent avec les dirigeants de Kosmos Energy sur les projets GTA et Yakaar-Teranga",
+   "source": "Pressafrik",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNGlKT0hmckdTTkg0UDBYQ01hRWNhamkxRGpDTXdrMnNEX1Rqb2lNaXFtenFyUlh1YnluX09taFZHbFd1QkNsamkycW0wdmpsVzRBbnpFNXdEMmw2OERRa01IOXQ3ZHpvTnVKZXp1Q1pkTVJSblhxOHpYdTFpeWpIZ2tIdXk2QVpaajdWMEM3RUxvV0pmN2VmZnlXMkE0ZjR4cW1lYXRyLVVLRjZvY1pIQ1B3bkdGNE9EMDE1X1FBRFU1eDhHb19ydFllTlZQQkxkdEJjcDVvVl8tbXZUY3FNb3YxT1M?oc=5",
+   "date": "2026-12-10T14:44:00+00:00",
+   "secteur": "energie",
+   "ia": true
+  },
+  {
+   "titre": "UEMOA : Grâce à l'accompagnement de CGF Bourse, Baobab Côte d'Ivoire et Sénégal",
+   "source": "Sika Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOUFZxcHpZZ0JUR29iUF9KUGt0SmZQbWRnN09GQmF2UlpmVWV2dFF1bEo5aHY3em92RjVxa3Y4T0phNlZVcExZNU9wUEhiYVFTUGFMT09aYkpoTUxQX0Z3bExvQnpKSDNXRGVOQXFGa2Q0eDFSZzVmZ3dwRHNCbXYxc0gwVUtQbUUxLThlV2hLbmo3U1BxTEloTkdZWHJLRk9kaDh0Y1lqVmR1aldJVzlRZFdBNUozdDRaZXJxNXlpNEI5aHQzSDlHV2pFMEticUFBaHNzMHdmUTJETTZOdWEzT0p2ZDgxYUlYX1NwVGFwQnZsRERWOFBZMkpORzBWcFA4R2VINHFGSE83dw?oc=5",
+   "date": "2026-12-10T14:16:06+00:00",
+   "secteur": "finance",
+   "ia": true
+  },
+  {
+   "titre": "Lutte sénégalaise : Pokola Baldé suspendu pour un an ferme",
+   "source": "Africa Top Sports",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORS1yWVRTTmFwb0VWcmo1X3Btb1A0cFdtTXJDNHFNNWRqZkxUbjkxcVJZajkzdkxtYTQtaDZfRDFYaHlvZDBQdVJTdXg3MnNDWVdmMWxEQVJ2R2tIYk5vbXF0VUx6WWdvMHFucnZ3Y2dnQU4zOEdXMEgwU3RheC1qREw4NnJjTGlyUWJyNjduS1BQVnZLTlVSZVRR?oc=5",
+   "date": "2026-12-10T14:15:10+00:00",
+   "secteur": "sport",
+   "ia": true
+  },
+  {
+   "titre": "Fiscalité et genre : l’ONG 3D réunit les acteurs autour des inégalités fiscales subies par les femmes",
+   "source": "Pressafrik",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSzBqLUlmYnNPcVgzQU9wblk2dUpiS29uT2dGZ2h0b1RoYTFuN0xYSU5pZUhyZ09WaVB5LXdhUXR3Q3JMZmJVQ2Q5TFdURzV2SE5iR18teUV0bkttM2VmM0FYcTN1QndjdFc2VWRBaVVzazh6aTJZRHpjYlJUaTd2Q0wwcGNaY1R2WkhIcGRoU2x3a3hSV3F4c1RJbmNDLVVQR2Vpc2JrS0R0QzdsbGRqYmU4MGs2Z2JnVm9vWGdyYWhkYkczN184aHJEaGwxUkhveVVYMElB?oc=5",
+   "date": "2026-12-10T14:11:00+00:00",
+   "secteur": "politique",
+   "ia": true
+  },
+  {
+   "titre": "« Une source de fierté pour l’Afrique » : La CAF célèbre le Sénégal",
+   "source": "SeneNews",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMmMwaC1aQWxpYTNtbzdBUUpzamtPcy1JeTJTMjFleFMwS0dyVjg1dVM3V3ZZdW9GY0JjMkxfdkVaRm1ndkZWUm9pbjBHU25WbTd0WUJxY2lHc0ljZ21KNHdrc3NBbTg4Y1djVTdBUmNlb1RrNS1xUzFLeXRzQU93WFZRQV93ODIwQlllVndhM1oyRmw3VXZXZ0w5aFU2TzU2TGlFTDcwODZLTlVh?oc=5",
+   "date": "2026-12-10T14:08:24+00:00",
+   "secteur": "sport",
+   "ia": true
+  },
+  {
+   "titre": "Rencontres d’affaires tuniso-africaines : signature d’un plan d’action",
+   "source": "Nessma TV",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcEpKdTRORTJmLVlfNWJkTlItM0V2cVNIcnA0Z0JqdGNyR2Zra0pwQl9GTTFzUkVkOERKVUlJN2lNYVNMYVMwNGRRYzhiY1Yyb1FTQWYxaGNPMVlhMXBoT1ZxMHJ5UV9nazhDN0xHMzZ0REh1LWRFR2taS0VqdmJTNmdSU1F0ZnlyYVBkRm1NaFY0VnVZWVFxVFFjeTQ4UG42UlpuRkpyV0IyU0RNNmlsWkhR0gG3AUFVX3lxTE5ZSlNGTHNaUG5mNzEtZmRGenlsdUYxUE5yX3hRMFpMMXdRNmNPWlNOUUhVSS1jbmtqbjFmUEc0ZW83YjAzUzctZnZaRUVVYVluRE9UbWlxTFR6R2p2aXFvN2pIaVEtdHVoa2tSRjQzX0Q4ZmpodDRmdjRrbmdGSU9vZ1hHSlNhYVZDRGI4MGt1ZWNkZnczWU16cC1FQjdDRXRxVWFVNEd1UzM5QkR6TmNoUWpVQTFYYw?oc=5",
+   "date": "2026-12-10T14:04:00+00:00",
+   "secteur": "invest",
+   "ia": true
+  },
+  {
+   "titre": "Tunisie-Sénégal : Des échanges commerciaux à la coproduction industrielle et numérique",
+   "source": "La Presse de Tunisie",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQXFRLWJOVDlPTTlKT19aUjFiVm9RSVpQQ0NwblZjODBaY1VxemNOUzNiWlMySWxmUERzUnZLZzlwLW1UdE5TYWJ6dUl1RDBXTmViMEhwSHF5QlBoa2pnUHp5cTk0eXdCaHRJMmplaXRUVWZPbXVaT0lTTERlYUxTN01Qb1J0XzFWMWJiLVVvTHFUV1lWQzB4ekFCRWhTYlpKX19MODZNWjZDSDJuYXc4T2lXWnFDYmpqNk9ZaEVxSQ?oc=5",
+   "date": "2026-12-10T13:59:00+00:00",
+   "secteur": "invest",
+   "ia": true
+  },
+  {
+   "titre": "7 postes vacants : l’Agence nationale de la Statistique et de la Démographie (ANSD) recrute, 10 décembre2026",
+   "source": "YOP L-FRII",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT2dxOFRVRHU4VkNBV3N2YzRQZmVkZUxsRXc4Y2ptRWhYQzBadmhjczZCRllUUl8zY0VSWnlneWJRbXl0ckJnakVfT0FhU1hkX2l3bGVySGJfOW9SbzlQTlRxRk5qWTg3SGo5eVl3dXQxZW5mODRrWmx4ODFyd3BWNDVWSTFUSExOdEd0RUxMZS1yVllwT3ItQTNNSHhNMkQ0dm8zM19INXFtMUVuamF2Vkc4dnpnU2hGYzRPN2JnLXcyUndG?oc=5",
+   "date": "2026-12-10T13:40:24+00:00",
+   "secteur": "politique",
+   "ia": true
+  },
+  {
+   "titre": "Élevage : le collectif interpelle Diomaye Faye sur l’annulation du PNDIES-1",
+   "source": "Senego.com",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU1VWUDR5Uk40WXU0WWYzVURzMG5yc0laVElOOXczZUkweU5PMlhqZWlxTUdmX3U4dHh3Sjl3bE1DSVNnclNySmpUTjEwN09CY3hkMHlfT3liWWY5MV9acjhMSmhQNDNOM3N0dlVrcVdpMGtqR2ZKZTlCYlFZTlNoRkpuMDJ6TnBham41VzVjeHN0NFktUkM1aFBJa3lJSUctZGlNT1NCaw?oc=5",
+   "date": "2026-12-10T13:33:21+00:00",
+   "secteur": "agri",
+   "ia": true
+  },
+  {
+   "titre": "Annulation du PNDIES-1 : les professionnels de l’élevage interpellent directement Diomaye Faye.",
+   "source": "LACTUACHO.COM",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNzhtbjFrY0ktWkE2RzEzckJFQ25GVm43UEVqa2hWeXNaRHI4LWxLUkJlS3NuVlR6Q3FMelZEY1hIRzBsUDRaeThQUTNYWWNNRlZJVGxuRlFLS1R5bHhFUlliV1JzMndJX1A3N0JOWHNzcHVwQnFLTlowZXYzU0JvZVhEM3BxWVJMOERiQnVCcDh2amZoS25mZENGTWZxTWRwRWlBZDBlTUZQd05Jb1BwU2wzMXpsY0VxQmc?oc=5",
+   "date": "2026-12-10T13:24:51+00:00",
+   "secteur": "agri",
+   "ia": true
+  },
+  {
+   "titre": "​Réduction de la fracture numérique : un programme de 144,8 millions de FCFA lancé pour la jeunesse",
+   "source": "Pressafrik",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYlNmNk5qblVPMmlEc1VtOHlna0tnYnp6QU9MS3JwLUNRSHUtWHpfS2x6azVuSW1pelBYV2JFSEFXM0NpLW1tNFJvM2lWOEhNS3pTTkt1cHJoc0lOY2Z3SEJnYkhua2M5cFFxRDM4NjZMOGdFS2wxdjNWVmZneGp0TjFLSlkybG5vbHBDSVpRNGQ1RmFDaTVjRHZDTXpYQm44SFUyRXpVYi1Nc3MtMERWU3djUzlvM0dxUW93U1JSNDduV01nT3RuMlVoZ05oc0Y3TTV6TDJaQWpwcjZZ?oc=5",
+   "date": "2026-12-10T13:19:00+00:00",
+   "secteur": "tech",
+   "ia": true
+  },
+  {
+   "titre": "Nigeria : Comment l’État de Kaduna a facilité l’implantation des entreprises",
+   "source": "Journal du Mali",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ1JtQTZNaXg1Uk1UREFUaFRYRWEtYV9KYUhwc2Z5TEFORExRWjU1VUxzSjJCSlV3Rk42Q3ZsWFpsR280ZnB5d1FwRDZzRnRJU1d5RWN5Rkt2a1YzbEVrWWJxYXFlR2RnaXRNQ05qcTc3TEVRRVlaYTgwekV5elFEcmpFMko4bmdiQ19zaXprcno1OGN5VjAwdWEtTk5fd20x?oc=5",
+   "date": "2026-12-10T12:27:06+00:00",
+   "secteur": "invest",
+   "ia": true
+  },
+  {
+   "titre": "Kédougou : Fortuna Mining confirme la richesse aurifère de Bambadji et prépare ses premières estimations pour 2027",
+   "source": "Pressafrik",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNXdWRlQ0MWNqV2l2SmpOTHdoeVhLNlRaYUJZcVJZcFk1ajBtVnhVdTdaUHZWcWFXLVRxc3FSakNhZklnbGRKdzRvM1J5NWJfOGZCVXVmYjNxZnlDTkJmV0RXUFNfOGpVWUFtNTUwNUpxbE41WTVXTE5Udk1kR3podER6T1EzUHBWaU1fX3RkWXA4MmQzVzVCOUdlcFEzeUpoeUVpLWlfRXQtbGt1MlhvQ0dzQWJLUmJZVXZobE8yNWJqMmxDdWNYbEVFY1RNdkFRLUtEMHJROHpYMUotNE45eVRPcXRLUHc?oc=5",
+   "date": "2026-12-10T12:23:00+00:00",
+   "secteur": "energie",
+   "ia": true
+  },
+  {
+   "titre": "Saint-Louis : Petrosen et le FONGIP présentent un fonds de 5 milliards pour les communautés impactées par le gaz",
+   "source": "Ndarinfo",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVUZnM3B4U0xWVFNWRzVfZ2dmbnh2U0ExV1pxd2Z3eTlaY18yWFc5R2x5Mzd3RnR5dDdtZ2t1TGVKbi15ci1KLTUtanoxRWlLRmNOT203R2dWal93cFd5a2lTT3ljYXMtY1RBLWxiaXZJNUdmT09PYlYwZjB1YXFSMHEwWTJNZ0FsczRRdk5ac2NXdVFjSnU1X1owTThKSmE3VTVSSUhTblE4VzVuYTFrV3hmeTltLS1pM01oejBDTElRX2YzNVR6Q3R4bDVnRktMRFBCVE5qYS1NX1FxMXphRg?oc=5",
+   "date": "2026-12-10T12:00:00+00:00",
+   "secteur": "energie",
+   "ia": true
+  },
+  {
+   "titre": "Le Sénégal affrontera les Barbarians suisses en match amical le 19 décembre",
+   "source": "Média sportif",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc0tkWTBUY1FCVEdtZDU0dFJ0RHJsWjdrQ1BDUmlhd1ZfdURjaVA5T3ZqVXhlTXJ4bGdXYlVFOGp1bGV2U3BmSU9SY3RfSEV0ZVVyYmRpMnB6ajRxdVI0SXZqLUMzcU9HWHpSRmZpVVJpdmktcjk1M3BvZFVnd3ZodFFJY2hPbmZvNHhEeTEyeG9rNFl3b2FJYXlVUWFYaXpoSVF1bDEtUjVRZw?oc=5",
+   "date": "2026-12-10T11:40:46+00:00",
+   "secteur": "sport",
+   "ia": true
+  },
+  {
+   "titre": "Budget 2027 : « Le Parlement a voté, le décret ne peut pas l’effacer », un cadre de TAS met en garde Diomaye",
+   "source": "Senego.com",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWmZfQlc5SFY3NFFWUTlFeUtoTnVJY0lDaGpQNHJkazNUcV8tbDZ3RDJJZnZPdmI3Yks0UzNSSVo0S3NEWXFWVHdlVDAyZy10czc5b1BZQkZ3bDJqRTJWNUVIOFJua0V1NENGQW1NYUJkYTZNNE9jM1BKWjF6R1ctSllNUGxXaUdxQ0p6dzYtMmM2X3A0dldqRndiSGlBZUJXQkpoUFRFZWtEOVhYbk8zQzFYYUxOU1QxaWp3VDNzckZvUUZNQWc3aXp0OA?oc=5",
+   "date": "2026-12-10T11:36:42+00:00",
+   "secteur": "politique",
+   "ia": true
+  },
+  {
+   "titre": "Budget 2027 : 30 % consacrés à l’investissement et un déficit ramené à 2,4 % du PIB",
+   "source": "Mali 24",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORFNmZm1pUU5XSEdkbTZIaVlBaTFIVk9wd2RBR1podU93aFo2VWEtU1U2VXoxYkxJR0NYcU1DQU8xQ0pab1pEQk5xV0FRWmdBSm11YksxYnBheGRmTzVucW5SWlNEVEd2WHExOEpjZlhSQ1hUNUVsNFlTRHN5OXNNTFRydkd4SlA5ZXhZTDM1S3gtWTQwQlNxcjZOSkU?oc=5",
+   "date": "2026-12-10T11:24:04+00:00",
+   "secteur": "politique",
+   "ia": true
+  },
+  {
+   "titre": "Développement du marché financier régional : La Brvm annonce de nouveaux chantiers",
+   "source": "LeQuotidien.sn",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaEs5TC1DRDZLdEZXZmlDNDZqdE5hTDVlZURqTzFsdi1pWXI0Um9uNzRadjJIV0F5RTlwQW1ydXVXeVZGTnJqZ2JITHF4V3JFRFBSOEFjZVRCc0xGenNCd2o4cnlVY2pJMWI4Mk5yXy05cFNxSmFnWERhYjkxZHAwWUdzOEhrbGhIR0dmdTQxT0owa0FsOGh2TE9PTE9zZ2VsMTRwdGw5Yw?oc=5",
+   "date": "2026-12-10T11:22:05+00:00",
+   "secteur": "finance",
+   "ia": true
+  },
+  {
+   "titre": "En lice pour le Soulier d’or, Sega Mbodji veut entrer dans l’histoire",
+   "source": "Galsenfoot",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWnFac3V0ZXhsRmd6SF91b0h4ZEVKUjNmeDVscFFsMHdEYjY5amlXRm83WTZ4MG5yOHpiSGZxS1g1NnZmbFJyOXcxaW5pRi1Hc0d5WWZodkxvVEZIQUtyandhdjAyVTkyZ2s1TENXSWJwQnJaQXhvOHN1NUJaenpUYlotVEFZX0F6aVUxZzBKamNwaDg?oc=5",
+   "date": "2026-12-10T11:15:53+00:00",
+   "secteur": "energie"
+  },
+  {
+   "titre": "Dette UMOA : le Trésor malien manque son objectif de 40 milliards",
+   "source": "Africtelegraph",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOGdkYU8zcFZuSVNpSTJ2OXBDVy1aVFZkQ1FhZ1IycUlqR2VNeU1qYTRWWVhTTkxfZVNjYnBONEFPRC1ZNHZaOFRRdDJyUkVndEVtTWM5STVoaS1qYmlfTkhMM2FLS2FhZHFodGpENjdYTXhCbFZIMWNvNDhmNHlCQkxiQVJOU2ZLcXAySF9CMXVzZUdhcEpja1Zqd2I?oc=5",
+   "date": "2026-12-10T11:14:00+00:00",
+   "secteur": "finance"
+  },
+  {
+   "titre": "Mondial U17 : les Lionceaux à 90 minutes de l'histoire, DAFCON2026 : Les Lions sourds mode patron !",
+   "source": "wiwsport",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZmNKZ1o0UGdEWU9pNmsxd3B6S3ozM2tOc0FYallQRndiMFN3XzVOdGhVWWpkX09NVXZKNzhNcldha2t0cDZGZ2RrMkhHaXp4b1p2ZTVkdVhKLUZzMV9GelNDVFI1MkxNT2JRQTZWd0t4RXhJYTJJYmxzajZka0FiVWY3dGx1U2d6aXV0cGJNNFNsZlppNlVvSTZwZzNwRjVuR3pYM1QzVUdrZ2pPM2h6Z1pYQVdKb0o2a2Y0bjdDZWFOZw?oc=5",
+   "date": "2026-12-10T10:59:00+00:00",
+   "secteur": "sport"
+  },
+  {
+   "titre": "Arachide : la SONACOS détaille ses financements, des blocages signalés",
+   "source": "Thiesinfo",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeXkyb19hRXgyVmo4aUE4WmNzekpEVi05akFVekFPRUFzNDNVc0R5TEotU0tmNmd4VTlyMjlGT0xqUXNvb3ZmbVAyVGFHb2o5cnZKNUtDOWExbTlqc29hQnVyeHRFaTBGZkthRklxOGZSSG5CWnNMVHZHVHVRNDIyMUJtYmc2NWFhblZ4YXNvaGFRdWdHT09sUUhaUkIyUjNxM2p3YWFJX2U?oc=5",
+   "date": "2026-12-10T10:52:00+00:00",
+   "secteur": "agri"
+  },
+  {
+   "titre": "Investissement : le CIS présente 16 projets de 1 200 milliards",
+   "source": "Thiesinfo",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbjYtb1B5ZXRmR21TNEZBMi1raXp3aDkwWmNubElyYUZSM0NBSW1MMkR2cnRwUDU5VzRlWUYxLW9UV2lSNy1OS1VOd2V3MTc3VnBJWEZSenVHb0k2Qm51YXRPT09MVEJ1c3EtS2hfLW81XzY3ZW9oQTBQdW1pa2pqS3g4MXZ3MWc1XzRtMEFKOVA0NFRhN05yTmxtWE1TMlE?oc=5",
+   "date": "2026-12-10T10:51:00+00:00",
+   "secteur": "invest"
+  },
+  {
+   "titre": "Médina Yoro Foula : 6 personnes, dont un agent de la Senelec, arrêtées pour vol d’électricité",
+   "source": "Setal.net",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbXBGdjJYZVYzeU12bmpCYUhkRkVtd0c1NVpSOWw1MUptdXVfSlAzTC1wbjBFRFBkRXVjMjRSN0dLN3ZSR3o1M2FCbVlJd0x0S0lOYWF4MlNJaVAzYVUyTWtBdmhHYi14cktIMEp0dFRyVlppaU1uSE9UTkhreGZ4VjdHRTRYV05nZzhZWVE1Y3pucTQ0WDNuOVBuYm5DUUpaUHkycV9PMFN1UVdJbmUzTmhWY0pEc0VMNDN3MHlvd2tmZw?oc=5",
+   "date": "2026-12-10T10:50:00+00:00",
+   "secteur": "energie"
+  },
+  {
+   "titre": "Mercato – Lamine Camara : Liverpool négocie avec l’AS Monaco",
+   "source": "Galsenfoot",
+   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON0t1UkRHeTdGWENiTVRPeUQ2d3pxcHJER281Znp3Y0RFZGdNMlpCWGdoVnMzeklobzVsUU5NdExyMjYtOENVUjRnVFpMZUUxbXRIaFk0Y0JVSUp2bkk4TmhucHduMnVRUTZObXViWU92QUFWc0ZWZnN0eUdmSzVaTl9wMlk?oc=5",
+   "date": "2026-12-10T10:49:41+00:00",
+   "secteur": "sport"
+  },
+  {
+   "titre": "Un ouvrage explore les défis de la création et de l’industrie du cinéma africain",
+   "source": "SenePlus",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT3hPdlNqaFBZVDVjdDNubGhTbDNtXzVNcy0tNTROMEl1MzVKdUZJbEtHelpwQzJ0V2VBVnhrbVNTeFBsajg4SzlSTkJuMlFNbW02MC1RWUxOY3BiVERTcGtMd0JpSkRleDdGVGJlQm41MTJEdXVaUmlSaFZmY2ozR3J6bkNzbGI3b19rZG1DTFg1OGdmV2l2TGtSU2tfcGVpTmxMZmFlOTN2aXh0MzJUZFVB?oc=5",
+   "date": "2026-12-10T10:49:34+00:00",
+   "secteur": "infra"
+  },
+  {
+   "titre": "Accès à l’eau : Blue Access mise sur les petits prêts pour mobiliser 10 milliards de dollars",
+   "source": "BENIN WEB TV",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR2tRbG1Cc2NpeUNockY3d1UxamNEb0lyTVprSXdtX1drTWFVLWRUR1BqU0FoM0tvSlZtWmlvdlUwYkZrOHM3ekEtUWhlSmdDakJMbTZWNDVMX3h2Y2Z6Wl9LcktyZ1REOXpqZzM4MzNzRFQ2d2F0eXdTZGlHclZOXzFSUTRyZHpla0hxa2d3?oc=5",
+   "date": "2026-12-10T10:38:33+00:00",
+   "secteur": "invest"
+  },
+  {
+   "titre": "Frein à la croissance des petites entreprises",
+   "source": "Enqueteplus",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNclR5QmlleXZxTmFkZUdja29CcWtFcGtHdkhSUkx4RnpNYlVqMHJzMlgzRkpfeDVLRFBWLXFQdWRNaXV0ZE5qX3UwTFFvcEtJNlB4ZmpyRWhqT0V2LXhUNG5iVWRLQWl5UFRlLXZCZkRKNE5FdkJZSnVYbUNaVEtoRkE0UkxQVDFkcGdDQ1lBSQ?oc=5",
+   "date": "2026-12-10T10:38:00+00:00",
+   "secteur": "politique"
+  },
+  {
+   "titre": "Taekwondo : Mansour Lo décroche la médaille d’or à la WT President’s Cup Africa",
+   "source": "Senego.com",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeHYxMEV0ZzVKWE91SThkRG50eVpJU1Q5c0ZTN3NBQ1hVeHEzVHdnY1J2aUhJcG1ZbFlOa1NKbmZreGpsbjFtM2cyeENHbHBtb3kxZHpsWmlta1lzRnoyVG5icEYtb1YtVXdVazdFU2xLSkdwaGQxWHBsamR6R1R4RExpZFoyX3hUbXlCMTJqaXNIWWJvS25EVzU5UnhoYmQtM2VOOTJtODZRTFE?oc=5",
+   "date": "2026-12-10T10:03:23+00:00",
+   "secteur": "energie"
+  },
+  {
+   "titre": "SONACOS impose le criblage des graines sur tous les sites de collecte",
+   "source": "Senego.com",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSFhwZmVLMzY5a3NlVnhXNWs4N1NpSFhJR3Jtck1oamJPZlcwdTBub1hsYllUTXFTNE9QRmdrQS0yeFo3M3lhWUlTZlY0TTRRU3gyUkk3eGMxcmVQY3liLU13UmZ4dVNRa3l5RU9uTmc5Sk9ObGlZWWdRaVN4Zko3OGlMRXRqVnZuWUFZLWNOVG5vWjZDb0FCWUFjVG9XRGhnbFpN?oc=5",
+   "date": "2026-12-10T10:00:16+00:00",
+   "secteur": "agri"
+  },
+  {
+   "titre": "Journée nationale de la Diaspora sénégalaise : le Programme spécial entre premières avancées et engagements à concrétiser",
+   "source": "Seneweb",
+   "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNLXFvQXV5ZVlrVEljaTljdG5ORzg1QUNlT0Y4ZmM5VmMtdGw5X0xqczdxSTdUUlFEek9BSFNwck5QZGdwaUZSNEVYcmNRbUdKcHo5VXhIYkVCT1IwN29TUDBoVVBlZjNHRmdfVHpFd05CaGQ5NVRYbDYyOU1fNlNGX2ZFRGJ3cEdKWDNLSWYtQmtUTzlnV1pMTXZ0ellqWUFyYjhveE1YNmdMQVFWQ3d1Umplc1A4TXZyVUJRZGQxQ0Q1U3FLMU9OSEZpLVUzMmFCNEVMTllCNERqY19qQktnM0tGdW5BSXpLS2VXZGJ2NDBMSFI5bVA4dmRadndQeGptVWE0M3RXYw?oc=5",
+   "date": "2026-12-10T09:59:49+00:00",
+   "secteur": "invest"
+  },
+  {
+   "titre": "Sénégal-Tunisie : l’économie au cœur des échanges à Carthage",
+   "source": "APAnews - Agence de Presse Africaine",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVkVfRldXRlhZUG5BaVJ3T1dReHhLYkNiZ0F6NllGYk8xZDYwWmFWaXdZb19hZ3pfVS14MUllRHpVaDVTckpYcTFxeDdsMFRUeFZDVklEX0lFa2RhZU5ITkNJMjJ0U3h1YU8yUVQ1cElOc2J5UGh6aEthdXdYTmJIbW1qTnRXcVZYT3YyQ0ZMdGRZRzZDTUlr?oc=5",
+   "date": "2026-12-10T09:52:17+00:00",
+   "secteur": "invest"
+  },
+  {
+   "titre": "OM-Celta : Bruno Genesio remanie son milieu, la compo",
+   "source": "Foot Sur 7",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQzZIV1FJYUFuLUs1THFscHZXXzN3M2xXOWtXcThYRUJvQS1KU0NOMlJFNHFheEhHQk1rY0E0bzdqVlQyYURjSGh3RWpSRE0yMGdhTWd1YWF0M3FvZUVEeGNOY0tkWjgzMVZTc3NGSFF6Vl9CWkdLRUlLTnhYSWVYcTM5ak14TmF6MVE?oc=5",
+   "date": "2026-12-10T09:48:09+00:00",
+   "secteur": "sport"
+  },
+  {
+   "titre": "Médina Yoro Foula : six personnes, dont un agent de la Senelec, arrêtées pour vol présumé d’électricité",
+   "source": "Pressafrik",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcE1tdS1URFdqQjBNT29YZ2hLUmxsN055SHJqODZYT2tvM1Z5c3NCNjF1dHgzMGxxRHc4RXhqbW1QSTBaWlY2OGcwRWZ6QUVENzZKdFJkci1LNXJJclJQS0t0eHNsejNUR1RXZGZrTUg5S0FhRFF6bks1UVJvSWEya2tfTE1YV1pkR2E1RGRWcjEtZVRTWTNQcUx0NzhubndKX1oxUEN3d1VpV2E5NkpkeVBhRmFKb0RmUG1NbHRlbW4yWnhaWXR4V3FFeW1xeThLZlRCTjJB?oc=5",
+   "date": "2026-12-10T09:38:00+00:00",
+   "secteur": "energie"
+  },
+  {
+   "titre": "Détention au Sénégal: la CNDH alerte sur des conditions «préoccupantes» et propose quatre axes de réforme",
+   "source": "Pressafrik",
+   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZVo2T0lqcy1TdHZqYXVRUE81NnBOdDlhN00zRWtCZ3ZHNDVHNkN3eGE4UjJXM0hxSW9qV1c3Vzl1bkU3OE1XUGRacEsyTXNRbGdDb1g5QWtPeHltTUN6aUZOc01UdHM0OTRUZ01HNkh1WkxVUnNET0lUQjBPcG1ObzZxVmVMaTdNMUtlZldtQ2FqSEdDLXZXMVhsVDVFZmg0VDU1d1RzUEY4MnBTTDNreXQtbFhROVJzSmJJcXdRTkhhdV9HTVJZVDJyb3hTTldzSFI0LXJMcnhGUQ?oc=5",
+   "date": "2026-12-10T09:24:00+00:00",
+   "secteur": "finance"
+  },
   {
    "titre": "Lutte : Après son audition face à la FSL, « Pardon à tous, sauf à Siteu » : Sa Thiès choisit la provocation",
    "source": "SeneNews",
    "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNRXkzeFdHSmhIWmNoYTdZZFNnSjNZOU9CZHZnQW9NUU5aMFB5bHNzbjg4WmEwSHA5X1ZqLVItSnNDcmE5cV9KLUhCRVpqRHllZGxGaVJXNXBnWHNuajNma3A4ZUhTUzk4ZFQ0R2hJX0prRXZKODlja3QxbGpDclVKRktocjdaRFpub3FDeUt0SXcwOVVBODM0a0l0MjE4bW5EY0hVSTVqcXFsckQ4WDg4b0JEMTVMTUttb1QtVl9lVS0zREVIUWdoNjJ4a0M5WkpHRnVxS3hzVHI2dzZSZmdHbWhtSkFPcVFKNDZ4NHRBUWpfSHds?oc=5",
    "date": "2026-12-10T09:14:28+00:00",
    "secteur": "sport"
+  },
+  {
+   "titre": "Radar actus Africafoot : Fil actus du 09 décembre 2026",
+   "source": "AfricaFoot",
+   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZjVVSzVmSXpsckJSbmZta0JmamlfZkx4WGhsalMxZDNLMlp1aGlIX3RVYVp4YnR1dU43dGsxb21tc1FXVUpDbGsxWVJfajZwWGlfbGpYajNjMW9vaFJ1aThvS2YxcnEzU0Q4QkhldkZyb2RtWnRUY2JrdDhIRnhKN3d3?oc=5",
+   "date": "2026-12-10T09:03:48+00:00",
+   "secteur": "sport"
+  },
+  {
+   "titre": "Visite éclair de Diomaye Faye à Tunis : renforcement de la coopération entre le Sénégal et la Tunisie",
+   "source": "Pressafrik",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdzN0ck9uZ2RkSVowb2lna0lVS0RnazM3OEhuSWlnLU1xdnFqWGxRSnJ3bEpidm8yblY1LXhJaFNtdHZwQnRHclBRM1lTTnFZX0M2a0VRTHpRNDM4VV9pRXZfTGNYWE1qUUNVa0RSY216SkNfOXdEY0tMMkttbnVnVVUwaEFEZEpPOVU2SUg5dTk5YkQ3bmhMSVFmS09fU3NzVllmYWd6VXFKWVJqN1NlR0dLMmNtX3ZnUF9NNzhMZ1RaRmlHaWNTYzZWa3NKU0tBcmJiNGhB?oc=5",
+   "date": "2026-12-10T09:03:00+00:00",
+   "secteur": "invest"
   },
   {
    "titre": "Mondial U17 : les Lionceaux à la conquête d’une place en finale face à l’Espagne",
@@ -88,11 +733,39 @@
    "secteur": "sport"
   },
   {
+   "titre": "Mobilisation des ressources et justice fiscale : un projet présenté aux collectivités territoriales de Bignona",
+   "source": "APS.sn",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTnZ3cFo4UW1qQTBQRUV3SjVNOW11NGZ6UGVSMmxidGJ5djNFRnc4Z3c2aElLNzQ5R3R0RUp6RjZkemwyX2NET2lvYjhROFBIWUZlcS1rYmUtY08xd0NNWVcwaGk1aXJFaUJ0QlZvZklNYzJaRmloRkZCYlZOMHFVRWxfcTR2QkpXNGxOYVQyVUhLaEdlZ3pCb0JYbk9PbXdxZC1sb1ZNXzlhNjE2REFHdjY4MldrQXJxRTB3YW5RUmpBOTB1?oc=5",
+   "date": "2026-12-10T08:41:00+00:00",
+   "secteur": "politique"
+  },
+  {
    "titre": "Ce que la Fédération Sénégalaise de Lutte a décidé pour le combat Sa Thiès – Siteu",
    "source": "SeneNews",
    "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY1Atdl80Y01rdWRIYWZhaHlndFIteFA4TnhfckxEYjMzRmU2ekdscmR5dVViQTBPSUV6VWFPWXdlSEJMX2FLR1h1NVViUVRuVnQ2cmExLU9oSk91Z3dOWmQ0T2F3MGx5VWktMWZvQi1BZng2SlFqZmtVUm5SMFhWUmZoYzNhdV9wcmw1SWtZcGpWcW5zQ1FFZU5HZ0YyUm02akNIZ1doa3c4WEJZQm1jVjdEdGVyVTduLWdjNEZJbFZzNFNiczIwT0hYeWl6NXhVSS11cmZEYWg1LXhMU1E?oc=5",
    "date": "2026-12-10T08:30:49+00:00",
    "secteur": "sport"
+  },
+  {
+   "titre": "L’élevage sacrifié : Le sabordage du Pndies, symbole d’un désintérêt profond pour le secteur",
+   "source": "LeQuotidien.sn",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa2dOR194Sk1iYkxqTHF4UGQ1TGNldkt2WkJSd0ROZzFoUF90Uk8tZTRXUG9tS0xRT1N4bTNJLVhlMEtUXzRrRzBBbklQNEJCbEJoa2htdUhKOWZEa3NQX1NVUEdwZGVlOER1dDNPTVE1Z3JFZWVva3FCNXpYOXRCRnFnaVpTMUZxRE5xZkh1R3hkQVFKblJMclRuUklfRE9UclBfSzU4SXUwd1N1OUdOSA?oc=5",
+   "date": "2026-12-10T08:20:25+00:00",
+   "secteur": "agri"
+  },
+  {
+   "titre": "Onatel Burkina Faso (ONTBF) — BRVM",
+   "source": "Dabafinance",
+   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
+   "date": "2026-12-10T08:05:41+00:00",
+   "secteur": "finance"
+  },
+  {
+   "titre": "Le renforcement de la coopération bilatérale au menu d’échanges entre les présidents Faye et Saïd à Tunis",
+   "source": "APS - Agence de Presse Sénégalaise",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNM2pVLVowUnZWZ0JXTVV3ek9vM005OUtYbUZrMFVrSmZBZVVic1A1WWluWUVxSEVYUTNmOVJlcnpnX2c1eXpUZnNiS2tNZ0wzdnRxNVFETWx3a1RTam1RWXdqWmZqYWpfekxBUW50LVo0dEgzRTRDenpkeFRwR09FSXA3cDZ2NTNXSlo5bnlrd1NGNVFVRjVMR3kzZ0J3ZDNCTGVMYXVRcUczVF9neXNnN0VMMEw4eHdTbk1mZQ?oc=5",
+   "date": "2026-12-10T07:58:00+00:00",
+   "secteur": "invest"
   },
   {
    "titre": "Kaïs Saïed au président sénégalais : « L’or est entre leurs mains, le sang coule à leurs pieds",
@@ -102,6 +775,13 @@
    "secteur": "energie"
   },
   {
+   "titre": "Investissements privés : le CIS annonce 1 200 milliards de FCFA pour 16 projets",
+   "source": "SANSLIMITESN.COM",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa0RWMDUxR3ZCUUZyNGU1dFpkeEFhXzVTQzRWQW4yWXMxcThDaEkxSklHS2JENnRDSnlCOXhFU2NXTjNfVVFfTEFlZENXOU1ZZVBobmxuZHhLSXJGbXZ0VVZ5a3A2MUtsYTRUYXdBLXpEakt3N1hKTmZtNjhNbnl3dEFLbVdFTnlnMnZqQS0xYjFQY2RQTl90OG8zTDRVWmFPd001aXF3?oc=5",
+   "date": "2026-12-10T07:39:29+00:00",
+   "secteur": "invest"
+  },
+  {
    "titre": "Après deux tentatives vers l’Europe, Cheikh Niang cultive un hectare à Keur Madiabel",
    "source": "Senego.com",
    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQl9rQXpQUzlFaDdJb3ZJVHRtdVRkOWwzWU1DX3RPU0FTcjJQUDRITkpQdEhOYlJfQndwTGJiaFJKVmU3ajlSckNabEFiYzhuQ2JVaWdvTHRfdlpVUjJFcGxnbnRqbkJoeXAxUklRZjBYdWNtMUZMeGZZaWVmRkVVQ3FuMC01UV9yZ3NodWhGYUNPVEkzaWxFa2FZS0hsTUstcFFpVUYxWnhEbmtRU0RER0tpVXM?oc=5",
@@ -109,18 +789,18 @@
    "secteur": "agri"
   },
   {
-   "titre": "KAAY ÑU TECH : Paps, LAfricaMobile et Socium lancent leur B2B",
-   "source": "Socialnetlink",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZXZRa1c0OEVCSTg0ejctdEFaMXJoaHZWRmVIN0I5dEViZkwzQjZtcHhQVGptMzkyYUx1UUFBRHpTTGVoTzVpZzEzbFlPbHV1SjJNM3A4Z0NhUFNYN3Rlc2hZeWtRZTFyTjY2YjJLeGxGLVVpbnhLbmhVQ2w5MFZuY0ZQc0hDLS1oOUs4cVhJWmxwdUFu?oc=5",
-   "date": "2026-12-10T07:30:09+00:00",
-   "secteur": "tech"
-  },
-  {
-   "titre": "Coopération luxembourgeoise : 3 milliards FCFA pour l’impact",
+   "titre": "Coopération luxembourgeoise : plus de 3 milliards FCFA pour les entreprises à impact au Sénégal et au Sahel",
    "source": "Socialnetlink",
    "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRTRSSXN5cC1XNEVfWXZuclRKM0xhM1lPemFxT2w2RmpfLWY3TzJEdk9kXzJUS3NHQW1SUU1YTFpyVl8zOHJZWFBKRXZzWXBBWTRVZGlMajBuMzdOYnZMSmYyV0NqMWZ4SHFuOEVJb09LSXFrV25Ba2tJWWYzeGJRYjViOTBSSXlEVWlHbGQtN3otYkZDODktazlMRWczcFJsQVk1cUt1Y3F1QmhUbGZQR1Nfa0xtUndNWW5z?oc=5",
    "date": "2026-12-10T07:29:51+00:00",
    "secteur": "agri"
+  },
+  {
+   "titre": "KAAY ÑU TECH : Paps, LAfricaMobile et Socium lancent un rendez-vous B2B pour l’écosystème tech",
+   "source": "Socialnetlink",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZXZRa1c0OEVCSTg0ejctdEFaMXJoaHZWRmVIN0I5dEViZkwzQjZtcHhQVGptMzkyYUx1UUFBRHpTTGVoTzVpZzEzbFlPbHV1SjJNM3A4Z0NhUFNYN3Rlc2hZeWtRZTFyTjY2YjJLeGxGLVVpbnhLbmhVQ2w5MFZuY0ZQc0hDLS1oOUs4cVhJWmxwdUFu?oc=5",
+   "date": "2026-12-10T07:29:51+00:00",
+   "secteur": "tech"
   },
   {
    "titre": "Sénégal : 100 milliards FCFA mobilisés pour l’achat de 250 000 tonnes d’arachide",
@@ -147,15 +827,8 @@
    "titre": "Conférence de l'ONU sur l'eau : Diomaye Faye à Abou Dhabi",
    "source": "Socialnetlink",
    "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYzVrWWhEQS1vaWF5MzNyV0xRVVZmandiM3pkZkJYcGZrTHdCckpyTnd1Y1ZFZzJ4b3docmNmYWI4YmxXQmNCTDhOWkNiTk9XNmhFYUNLMjJOYXlZNXJ0RnVBSFA5TXRrTDl4NWxsRVdIak5LUE16d0Y2QUNnTmVYeTkta01aNGRuMHdJZ3pZUjJDdw?oc=5",
-   "date": "2026-12-10T07:15:24+00:00",
+   "date": "2026-12-10T07:14:51+00:00",
    "secteur": "tech"
-  },
-  {
-   "titre": "Agriculture ivoirienne : le soja gagne du terrain dans le Nord",
-   "source": "Pressecotedivoire",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNckFCTzd5NXRObEw2cEVmZUo4dmw0Wlc1LW5vWEtmRFdncFFBaEdvQ3pQMHFMTnBtaXZKR2dPTllmV0xJbVA5WUhZTE1JUzRvMzlTZzU1bmlGVUV4bExsTEFoUTNNV3ROY3RUdk1KbldSNjFISWxIWWQwbWJuY3BqRk9UTDJ4Wmk3NWY2bXFRYV9NVXRuazFPTF9ZbWJMSEgt?oc=5",
-   "date": "2026-12-10T07:08:21+00:00",
-   "secteur": "agri"
   },
   {
    "titre": "Sénégal : deux députés proches de Bassirou Diomaye Faye déchus de leur mandat",
@@ -186,6 +859,13 @@
    "secteur": "sport"
   },
   {
+   "titre": "Saint-Louis : un fonds de 5 milliards de FCFA pour les communautés touchées par l’exploitation gazière",
+   "source": "Thiesinfo",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdUxnVXZLWkhpM0ltYzVYcXRxTnVKZDBJQzB6TUMwc1diYnVUcjBWeVNuak5jYTFza0RYYzdfQ3VWdUc2b0x4MGsxc3otVVZlbE1vT3BrZXZULWJydGViNDY4d0RURFF3X29LU214T2hvT0xmdHAybUFiT2hMWUlRbzJiQlFwYVpnOG1lRmtaemRldHY3d2l1ejRqY21iWEREM2p1bGJRZXg0MGlLQU56aW9VV2VTNGZXVnhEMWpyVDcybHdmTVlqMlktY0lnMjRTVkJudw?oc=5",
+   "date": "2026-12-10T04:58:00+00:00",
+   "secteur": "agri"
+  },
+  {
    "titre": "Du bitume à la salle: Mamadou Sow, l’espoir de la gymnastique sénégalaise visant l’or olympique",
    "source": "Dakar92",
    "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaVNPQjBSTXNCSVRQbG92Q2dHMG0xekZhcFJkNmdVZm5lT0RVODJicjBrLUZpZGNCbzc1V0hramtpajI0eC1IaDJTY2RZaDZZYnRnNGxiOE9RLWt4YllYNmt2bW9LWjB3VGplSE5JNDhDQWpmTThLUTRLVWJaVVhVRXpMQXA1VmJVQjhKdUszMUlER1Q1cVhjcnd3ekRHbldnb3A1OFdaZGp3cl9ybFI0aWRR?oc=5",
@@ -207,18 +887,18 @@
    "secteur": "energie"
   },
   {
-   "titre": "Télécoms : Sonatel prépare son entrée en Gambie avec Comium",
-   "source": "Forbes Afrique",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQakF2ZFVFQ0RqUXUyRjEtNlllRndiQm1teDMwM0kyRXp5OGJZeTBvenJwMkFrMDZfMXVoLVppMmx6TlNMbWJxUnlmbmZFckVBRU9lcFBtSlRfV0NKX1BqcXI1WVNrUi1SZy1CX2JGc2k2ZXcxcnI4WnRzV3VHaFNRWlBNV3lvbkFFcEVybw?oc=5",
-   "date": "2026-12-10T03:30:00+00:00",
-   "secteur": "tech"
+   "titre": "Comment Bassirou Diomaye Faye va-t-il gouverner le Sénégal ?",
+   "source": "DW.com",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRURGdS1JdnhLc2VpVVpZZFNOX1k2WldxYl9TVUJ2YmRaYmF1TkJpUS1iUkc0U3g4YWNsQjBkUExuVVFTczltUjdkOWhMX0lxUkNKaVJmN0tSRklWS1JJaW9qa1RvdG5Xc3l0dmxMdnJhYzNjMEFhUWlXT0xqVzNITVlMYTBBZmVlRlFZcHR1TkhsbXJo?oc=5",
+   "date": "2026-12-10T02:45:24+00:00",
+   "secteur": "finance"
   },
   {
-   "titre": "DP World Dakar signe en octobre son meilleur mois de trafic conteneurs depuis le début de la concession",
-   "source": "Capmad",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPR1M4bkwzSHVwOXpZaWRqUXJDckljdEpZU0h5Z29vRjVjRXV2a1g3dEFvRjYtNkYwbkI4UWk2Ti1KY3pkSmg2SXdrM2EtcXprUGtodWFuRzVoUG5RNlRVV1hHQ0xwYjZRTFRxS3V5dlZOR2J2VFU2aF94N3RtNExtMmJUNGVwNnlZX2pHRXAteVY3MkU3S2FvQ1Zad2Z0WFNibkpsUzRwMlQ5QzdZRXVCMktkalhPZEZkMXV0eGdZT3lGMm9maHl6dWI4SWNQZXc?oc=5",
-   "date": "2026-12-10T01:31:00+00:00",
-   "secteur": "infra"
+   "titre": "Sénégal, 16 projets du secteur privé pour 1 200 milliards FCFA et 32 000 emplois annoncés",
+   "source": "SenePlus",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWERjMi1DMWJiTkdudXNBSlJwbGprRFNKVHVZdEtVQmZiQmUwNFdWTE9JZXB6SmVEc3o1T1E3Z1BBYTV3QjRaQVd5S0U5U2NMM0hSLXRjVEJoYndydm5qUVpOQXBvV1AwOExKNExLbXROX21MRDgwZjMyOW5VMy1xTVpRTnVYWmlKX1YzSk95d3B1M0Z5MVdJd1B4d3U0V3NYYkxWZFMtMzdPRnFndFB0SXN3anFoeTZUM3JPWVp3?oc=5",
+   "date": "2026-12-10T00:54:53+00:00",
+   "secteur": "invest"
   },
   {
    "titre": "Sénégal-Espagne, les Lionceaux à 90 minutes d’une première finale mondiale",
@@ -226,6 +906,13 @@
    "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQXk0Zk4zRGlJVnFlVUJjNi1tYW9GVnFnekQ5SFFYV0hpVVVsX1lsdnNyZlFkZjRDOW01a0ZSbmlySmpidFFFQ0ZoQnZpYmZiNDEyb3dNNVVnQnJieVZOcFVpLUxSTFRFSWRkbGloSkpaZFBmbEFGck9ZcW0tT21zSkJvY2VOVnctTG1rU2lLaldoM0tHc3NjQ1MwTjhRcFVqZWZNUTZn?oc=5",
    "date": "2026-12-10T00:50:14+00:00",
    "secteur": "sport"
+  },
+  {
+   "titre": "Sénégal : de retour du Maroc, Aziz réussit dans la culture de la fraise",
+   "source": "24heureinfo",
+   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNUpmLUh1WXY4U3U0QU9mT2tPdGJtNDlZZ3BNS3M4ZXdaRXBrUV84REhma0oxVVNmbzFVOFBDWk9kSHkxUHVHRkI0ZVphU29YOHVwSzRhTmNlRW0ybWZQMFNiODJlRS1EMTEwZ3h4NG9ZRF9RdnJ3Z2RVYndQT2RXUWlR?oc=5",
+   "date": "2026-12-10T00:31:45+00:00",
+   "secteur": "agri"
   },
   {
    "titre": "Le gouverneur de la BCT discute avec l’Unctad du financement",
@@ -242,6 +929,13 @@
    "secteur": "energie"
   },
   {
+   "titre": "Football : Liga",
+   "source": "CANAL+",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZjd4aEI4QTVDS0Z5NVpSc2Vwd0lJN21DV29mdlJ1S3RQQzFISUlsLUUtMGJMcDJrY3FBSmpldFppMkxvaHZPSENBZE41YlozaEt3WTB6OFhjLVFZeXR5Mm9oVHhZcDN6bF9UazJBWkFGX1VIWlpQLXd4NmVwQ2hlZmluMzBLN0p4?oc=5",
+   "date": "2026-12-09T22:45:56+00:00",
+   "secteur": "sport"
+  },
+  {
    "titre": "Plus de 3 milliards FCFA mobilisés par le Luxembourg pour l’innovation au Sénégal et au Sahel",
    "source": "Senego.com",
    "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVDlsTlZBMEhqbnY0Tnd3d2RLbURlaUZvaV9HQ01hblB0X2Q1TW9rY3pUbVQ4Z2drcFJSbGtIV0ZwTlJKTWxfaGtTLS1mNlV5S0JJa1BkU3VoWjB0RkUwZk5iUzRITlJWUUtTaEwwWDdvaUxDYUtHMW94anljTEQ4QXZlZ0s2VUItVXlCdXJaSmlYNEVYM0hOYTRSeDZwX19FaGIwSGJmTS1BYkdMVFpodV8zZ1VRaW81MTNSR0Q3SEF4dw?oc=5",
@@ -249,11 +943,18 @@
    "secteur": "agri"
   },
   {
-   "titre": "Sénégal-Türkiye : les droits des femmes au cœur d’une coopération entre la CNTS et HAK-İŞ",
-   "source": "DAKARACTU.COM",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUmVxS0JzeGtONnNSajNkdVMxV3lkN2E2VzNvSGRkMFp6VVlKT29NWmhiQTI3X2J1NW43SnNyMXZaVjBHQlFmczV2OUpQODh1cE1QcHRJajVhSDdhQ0xfeHZpQVo5T0Z6a3JmX2drS25uNkZFMTE1U0ZqQndIak8xV3NsUW5IVW83Q24wX3pvbWtWdTZ0R0w1Ynd1NHVLc1ZJbVZsQ3pmelRTbXUyVXlpcWViN3NMMHUtaEVDMTgyajh1WlNtTXA2RHhiVWRCdXdZWWk3UGZrQ3Itdw?oc=5",
-   "date": "2026-12-09T21:02:00+00:00",
+   "titre": "Léider Berdugo attendu à Ibagué en milieu de semaine prochaine pour finaliser son transfert à Deportes Tolima",
+   "source": "懂球帝",
+   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBjcmd5TVRBWUZCMUE2ODB5d3hXN1pFMlNvWXJvM1NmbE9XUGwyUGRyZWJTLVptVmFVWVBlUlhKcng2RWtkbjdnZVBxajBmVHN1NXhtVGpadw?oc=5",
+   "date": "2026-12-09T21:34:00+00:00",
    "secteur": "sport"
+  },
+  {
+   "titre": "La Banque Africaine de Développement (BAD) recrute pour des projets dans le cadre de l'initiative Wakanda - 09 Décembre 2026",
+   "source": "YOP L-FRII",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOamNqS1ktY1JFWlhadXRKMGs3UzZXb1NqVmdWWllPaTVYQl9waVo1UHZqQkVWczIxM2hCUldNa2ZDTV9CRDVZMzc2QUJ1SkRnWnJpVGZoS1hzWVNUR0dhd1ZzVGp4OTlPbi1aSUxYOFRNc1VYUTd1ZHFta29OX1RZc0VmSFlqd28xZWV4N1hCTVBtbndiZHdzQ1lMa3ViMjgyUnFPVlViU01HUk9lOXFvd0hRNm1za1JwLW9UU3NMQXlob2g4MUg5T0xZVlVxN21jNUdVeHZ1aFRxMW8?oc=5",
+   "date": "2026-12-09T21:10:24+00:00",
+   "secteur": "politique"
   },
   {
    "titre": "Arachide : la SONACOS dégage 15 milliards pour collecter 45 000 tonnes à Diourbel",
@@ -261,6 +962,13 @@
    "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZmZMQmRwRGhkNDhTd3k3TEdsQUtROVFBa01kWU52M21UcUhFelNtbFNpNms1aUJGck44NXFwTmRWcmNDU18xeTNUYWFyQzZ2MGV6TFpWMGtNOXVEXzQ4a2FMVDEtMHNGckxfZHZhU3lHMXdHNlZLQnV5V3hzLWtUMTZSaGpMaWFualBHd3ZxcG5BTERHQnR5bUU4Y3AtMTNURjhFQTJEZnlVS1QyZUc0UHppSUpmb2s?oc=5",
    "date": "2026-12-09T20:48:00+00:00",
    "secteur": "agri"
+  },
+  {
+   "titre": "RAPPORT ITIE 2025 : Près de 500 milliards dans les caisses de l’État",
+   "source": "Enqueteplus",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWTh0a2ZGSklaRnRVUmpMOWs3TTZxVDJVb0piRWU3UWwxWlQwM3ZsN0lIMkJlVzlhekRMbGRMTk41eXJvdWhfclNBajNxNVpoa2lxdG1kZ0E4LVdrZWwwVlFIQ3lGS1Y4dVJoQWVyQndxdHo2MnVXNlNhb1ZGTzNRZDhoVkZfYlVwMF9fdU16Tk53dTVlazU5Qk5PeEpKbmhFc0kwcGplTmxoZFowVndWS1VETjExRl9rVFBGOA?oc=5",
+   "date": "2026-12-09T20:43:00+00:00",
+   "secteur": "energie"
   },
   {
    "titre": "Pokola Baldé interpellé : Baye Ndiaye entendu comme témoin après le combat",
@@ -277,10 +985,10 @@
    "secteur": "sport"
   },
   {
-   "titre": "État civil : l’ANEC accélère la digitalisation et la sécurisation du système à Cambérène",
-   "source": "DAKARACTU.COM",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTnF2cW5jWks0Z3NabkVjaVRZR245UGQ5aE12R1BQcHdSTVFaWDRGVWUtT25wWTYxenNRMzItUVp3VzA3UTI0TVR1TXBUN0tYTFBNOGtGdkJjMkk1R0NKclNYYTFORDRoRE1xOUk0R0pWZEQ1SExUN0RHN1FSS0hSWHBYMUUzVkN0ckxKc0pjRUFSdzctc0ROR1dUd01LU0RwX01sSG5vXzRfM0ljYmpvRzJnb1l0Tlk2X19ucl9aWjZMVnc?oc=5",
-   "date": "2026-12-09T20:31:00+00:00",
+   "titre": "Parkings privés à Liberté 6 : les riverains interpellent les autorités saisies",
+   "source": "Senego.com",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbXZlamJxU0J4OUtFMEg5ZWRjM1RxekxGcTlZZ3hzYVlUSklDM1NBaHJITnNBdzI1LU91bUd4MGVXOWMwTTFSYXRSTmpPTTNxWjI2QjZ0dUt1clp0UU5RMHU5aWJpNE9rX1VVR3VZbzUzWlVWeDFGMlJheGN4RVlNVnNvTkZzX293a2Q1aWduc3V3eVJ5eHhDOHhQMlZMTzBkWmZFajFRb3pRY09t?oc=5",
+   "date": "2026-12-09T20:26:51+00:00",
    "secteur": "infra"
   },
   {
@@ -289,13 +997,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUU5BS3p5SjVtNDBEQnZZT1E2M2pkNXdHX0lLbXFoSFN4R0o4MWNCVlFEMnN0dk9tQnp0VUlsek9HQ1k3NTRiOXpfS3hUV0MtcjZxRGltMEp3ZDZaNFctX3VacU1OMm9lQkpxMkdmWHRMdWxVN2d5OFdoOEZLLWs1c1ZlM2tvVTlqY0JzY24tWWtTcDQ0M0g0MUx5aTJpZUVyY1gtRW5JSmJnMnc3S3JERjlXQTBURVV4ckdtazlaZ3VubnBUckN6ZFhaZi1RMFlYQ1pMV3Q1UW1iNUszTHVqVw?oc=5",
    "date": "2026-12-09T20:23:02+00:00",
    "secteur": "energie"
-  },
-  {
-   "titre": "Mercato : Haaland au Barça, le transfert du siècle prend forme !",
-   "source": "Sport.fr",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ000UjRFWFlpR1BsOVREUmh5NmpqQndFQWczZVdMRzUtUzlwZWVxN3RIQVQ4WGhuTXJYYmV3a3diTGl1SjVsNDV5ZGZjdVFESnBuMTVxaGZBMTFGUEZldkk2T0xaWEg4YjhzSURFbGVYM0RfdkpXWmJWWk1iNUNfVlpBbEJTenYtUXR3dzUzWlZuN1NyNUNrUlZBN3pJdjB0UzdiTg?oc=5",
-   "date": "2026-12-09T20:15:00+00:00",
-   "secteur": "sport"
   },
   {
    "titre": "Sénégal–Türkiye : TURKCHAM veut accélérer les investissements et les partenariats économiques",
@@ -347,13 +1048,6 @@
    "secteur": "politique"
   },
   {
-   "titre": "Afrique | Transport aérien : plus de passagers, mais 100 millions de dollars de pertes attendues en 2027",
-   "source": "Afrimag",
-   "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52MHNmN3Z6Q3RZdi0yM0F5emVmZF92WGZFY3FHdWZjQnowaVIxeGk2dUw3XzlzUE1ZVmM3NlhocXVMR19FNXpyeXV4c2d3SFFBVkJ6dHVXRzR6RWNRRDN4T1NKU2I2dnhZeFE?oc=5",
-   "date": "2026-12-09T19:14:11+00:00",
-   "secteur": "politique"
-  },
-  {
    "titre": "Exploitation du fer de la Falémé : Diomaye reçoit le PDG du groupe Planet One à Abu Dhabi",
    "source": "Xibaaru",
    "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUEZjYXhDQXMwcC1fSGdEX1RQV3AzM3Rxc1gwX3Z4bFVPMEdUQTJtU1Vadl9vUG50ejQ5dExWUktnMnVBQW53UVhHLWo0OVFXNWlEVTR2bm5kdlZWRVVYT3BQYzc2dkZwWkhRMXpmZjk0QXlMU29uNVFmZHZPWnJoRFVJdS1YRXRvbk42WlJTaWJYLTNid3h5dzFDaklic2cyZEFjSTBQbzZ4a3ZRbUZDSg?oc=5",
@@ -361,18 +1055,18 @@
    "secteur": "invest"
   },
   {
-   "titre": "Manchester United : un rachat XXL à 9 milliards d’euros se prépare ?",
-   "source": "Sport.fr",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSk1kaEY3MFhHLWRodUlhaVh2SDBPNUlKT3lWWTBta1lxMUp0Y0Q5YTVPMW9xN2RsQzNCdzc5VWFabUtZNzg3dWNHZDlxNmdVOTZXLTlhdHdHZUExa21obWp0Y3Z0Sl9LMks2a3BkS2w5VFJYN0h4WHpxQkN0TWNLMFpIeXgtZHZRZFJGQTVjeEp3eTItN1lYeVY0ODJ1QTJFb3pQTHl5eU9KUQ?oc=5",
-   "date": "2026-12-09T18:45:00+00:00",
-   "secteur": "sport"
+   "titre": "Émigration clandestine : Habib Vitin appelle à redonner espoir aux jeunes",
+   "source": "Thiesinfo",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaFZvdE9nY2RzT2FyZ1N5NnhzM1hVT0dtOVNLWTliWHpTVlZ6MDFKLVNzLURlWnlyNnd1TEoteE1tekkwSGFKWm5xNEU5X2JiM2tTbFlFbE50cVdNSWVOMjJBVkVSNWd0S3lHcHNQN09zLWE4a25BM1JFN0N1X2lkYVdfYTAyRVFyWTl1bGY1UjJ4cUlHVGR0Vmc5bkhPZnhNelFTd0hiSENNTHdJWEE?oc=5",
+   "date": "2026-12-09T18:44:00+00:00",
+   "secteur": "agri"
   },
   {
-   "titre": "Campagne arachidière : un syndicaliste évoque des contraintes administratives dans la collecte des graines",
-   "source": "APS.sn",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUk9QSUl3Uk92U2Rsb0FHak55ZEJtNFd2SzktUHhyak92cnVnSmh1cHhkME1rU2lOenhIaVVlTUxOVkl6NGxaY2lpUW1ZWFVCUHdlOFdVeThKTlM3a1JlUjNHRE5XRF9LZGJ4MFlDOGZHLVAtNXhocmJiWkMxTV82bXNIN0lhUFhiWlhiQXNzVjEteDIxMzF5SHU5SXZ3SU5NUTJiZjBRdkdiYXREU0czWkVSQTRSMi12dW9TZA?oc=5",
-   "date": "2026-12-09T18:40:00+00:00",
-   "secteur": "agri"
+   "titre": "Le secteur extractif a généré 893,44 milliards de francs CFA en 2025 et représente 49,2 % des exportations nationales selon le rapport de l’ITIE",
+   "source": "Cridem",
+   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DTW1VeEt2TXRsWlhmbGlmWV92dERKSmZkRWtWRGt2bWVlaVdsaVFSbWFDTGU0S0RZdTFKd01Cd0Z5SUdoaW4wbzVlQnp1RnVmUWJYTVEyZGdJcEk?oc=5",
+   "date": "2026-12-09T18:31:00+00:00",
+   "secteur": "energie"
   },
   {
    "titre": "Vacance de poste au Centre du riz pour l’Afrique (AfricaRice) – 09 décembre 2026",
@@ -389,38 +1083,10 @@
    "secteur": "invest"
   },
   {
-   "titre": "JS Kairouan - CS Redeyef au Stade Hamda Laouani",
-   "source": "Mosaique FM",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVXhJV3RoNnloUVZYbFZ1dFpWcnVTVTBhcnZTcEI3MGlGX2g4R3Z1MnZzMGw2Mzl5STQwWmx0bm8zTDRfVHFOeUtNazNjTExqNVh4VGxUcTlJTEdYbXVxYUtOVkpxS0tlWlZLbjM0aXZVcHh0bXZHUmVRMzZmQjBDakJhbkd0elZ1R1loV3BvWS1taHdGM0JvUmg0a2g?oc=5",
-   "date": "2026-12-09T17:52:00+00:00",
-   "secteur": "sport"
-  },
-  {
-   "titre": "Mines industrielles : Diomaye inaugure le troisième site aurifère du Sénégal à Boto",
-   "source": "Xibaaru",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSmhfNlRvSFEtTllmeXk0RUl0SFNUUXdybHQzVHFpU1BuS2t2RUluVm44aXppeFZoMmhEb0JIZHJ3YW1FZ1lKdjN1anVSRTJvQzRUU1RqSEdRNHlDYnpYbmNkOERjSjhyRVFROG1pRXFzVWluZjBNWjVsOWNsOV9QWm5GRHpIbXRudXNKR1VRZ1A3TnNSaVN0V3JJaDVVU1k1X2dDd2xvZDQ?oc=5",
-   "date": "2026-12-09T17:50:03+00:00",
-   "secteur": "energie"
-  },
-  {
-   "titre": "Radar actus Africafoot : Fil actus du 09 décembre 2026",
-   "source": "AfricaFoot",
-   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZjVVSzVmSXpsckJSbmZta0JmamlfZkx4WGhsalMxZDNLMlp1aGlIX3RVYVp4YnR1dU43dGsxb21tc1FXVUpDbGsxWVJfajZwWGlfbGpYajNjMW9vaFJ1aThvS2YxcnEzU0Q4QkhldkZyb2RtWnRUY2JrdDhIRnhKN3d3?oc=5",
-   "date": "2026-12-09T17:49:08+00:00",
-   "secteur": "sport"
-  },
-  {
    "titre": "Mercato PSG : Chevalier vers un transfert surprise à Liverpool",
    "source": "Foot Sur 7",
    "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTnQyMTU0SHYwNnZySTFob2pDUXQ4UnZ1Z203S3NhT1lvRWltMDVCd3c3U3YybHhwNGFDWTQxVkc0RVpTLU9HSXllWmUwU1JObUpGS0lvVFozQmVScWZjWTdpNXpaYTNYSDlfR3lrT3BMWU5OVjNwSmo0V1ZSYkFIZTI3UlJlZEZWS3JvMEtPZ3NXRTRMc3pj?oc=5",
    "date": "2026-12-09T17:28:00+00:00",
-   "secteur": "sport"
-  },
-  {
-   "titre": "JOJ Dakar 2026 : le FBI félicite le Sénégal pour la réussite du dispositif sécuritaire",
-   "source": "Xibaaru",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTW9GSUFrX3c0cWMtaERjb2NCa0poWG5KUW1jWWx3SU5GMVBwbGNJZW9HcVlralpjZlFpckdWV3p4aWJzYXZpSkN3TVRPWGExYndtZThfVFFTakZEZFhCUG04ZmhhbHBzVURDeWstTXR2TFNRYWpncEpzY3YxV001RFJxLXFJTV9zd2dkTE0xNG1vY2JaODBlS3BuQ2RPLXBTOGx0SEozZXJydVln?oc=5",
-   "date": "2026-12-09T17:21:53+00:00",
    "secteur": "sport"
   },
   {
@@ -445,6 +1111,13 @@
    "secteur": "sport"
   },
   {
+   "titre": "Rapport ITIE 2025 : les industries extractives génèrent 893 milliards FCFA de paiements",
+   "source": "Xibaaru",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV2FZUWF3MmFLN2MwdEZGY3RfNzYxTTJHNTZfU29FTlZ0VGFuLTBhUlBMZTRiQWlySmo2X2VwNGhzd3BUb1I0MnA3S2FZcEpLMlhhNFFaVkVFTFQ5Z2ZDRE9fSHc2MXVkLUlrNUtlbHlhRm5UMG8zeVI4SVBwdk92N0JqbG1XclJKc1FMclFIZDV4MDVTZE5ZOVJHb24ybkFVMWw2UDEzTDN1bWpjSHc?oc=5",
+   "date": "2026-12-09T16:43:07+00:00",
+   "secteur": "energie"
+  },
+  {
    "titre": "Lamb : Après l’annulation de son combat contre Gris 2, Doudou Sané réclame Balla Gaye 2",
    "source": "wiwsport",
    "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ2RTbW1EQXNKQWlzS0FDemFKZ2R5bVNINXpFcGpLSzRVSlU2cmVrNzhPWkFPd3dDTXBtY215ZmJZYTNSMUtvTEExaE1ISFNoV19qdUY5eDNkSjhUeUVlam90NkMtNEFVVUl2eXFmWjBnSE5lVXN4bjh0bkY3Qjc1bUV5a3pqZ0RYSjJnWHkwTk83NWh5Zzk0enFxRFozOHRtb29WTmg2MlhER3VFYy1ySUN4NDNPZkk?oc=5",
@@ -464,6 +1137,13 @@
    "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQXlHMWtGeUZUcGpfaXNLZjlPYkc1bVBRYndjaWNJVkl5ZVZDaUtIWnN1OTVRbnpKS0QtQzBZZWgzbVVFV2lndmRLeFBjUWpmSDBXM3JiUktzX3ByOVhfOGhMZlZ2dml0WW1MR0tMSndCQ3h4TmllQ2k5ei1ObmtqRlVHeHh2Wi1GVkh4QWNMU2FmNTZxY2psbHVqU3g3S2UybDJ5OVdwVTZTU3o4YXhFU2Vxcjczd3B5dllKMEpIOGc0RU8yUnhfSW5RNzMxaHc?oc=5",
    "date": "2026-12-09T16:26:04+00:00",
    "secteur": "sport"
+  },
+  {
+   "titre": "UEMOA : 1% d’inflation en moyenne, et pourtant tout augmente",
+   "source": "Financial Afrik",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTUFza1ZmempxMzE1OENFNDhsMTU1aTNrX2t5T2V5YkF6WkZaM194aVd2dDlISG0wbGxtRlppUktYWTFJRkVGbkgwRVFFX2ZMYW56eHpWWk5QcFhqdmtyQ1FzWmpyQ0xGMzhJNXlpNGVqbjZLa09LQXBoSUVxOE5USWN3TUVPelNCTEdaUWEyS3R1N1VXakM1cXNXX2gteUk?oc=5",
+   "date": "2026-12-09T16:22:28+00:00",
+   "secteur": "politique"
   },
   {
    "titre": "Insertion professionnelle : 3FPT et le CUDIS s’associent pour accompagner 1 000 bénéficiaires",
@@ -498,21 +1178,14 @@
    "source": "Financial Afrik",
    "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUEQxalBkS1NsaEpBcTZRNU9IX0FQN1lQS0R2Z0x2dGw1SkxSbkphejVYd3ZTcjZVTWtRZy1VTDM5Mm5QRlg2VjBjR21sZnBWSTdIek1PbHluTjMwMWJHaTY5azRUdFRyakNtT2dzLUEyUzBVZXF1cHJta3d5XzNIT1BjY3VhOGJqY3JxZjRJc1c3TUo1eVgxMzFnNFJhdm5NdzgxV2FHYkVTSlV2cTVEcEVGUzJfUQ?oc=5",
    "date": "2026-12-09T15:54:21+00:00",
-   "secteur": "agri"
+   "secteur": "finance"
   },
   {
-   "titre": "​Cession de 35 % de Comium à Sonatel : Banjul dément toute finalisation",
-   "source": "Pressafrik",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMDRHLUx0aUZBMWU4YTV3WmRxeFZCMkx2NDB0blN3Y3dPajBkeTVmVXRTYm91SWVqclJuOFkzTlBBR0ZCVUEtSmRaVFUzYVNnWUVxUm84Q0pNZEEzRVVBZXA0TW9rQ3NXX3VLTzFGbXBBWlRkRktjajJJdjlVaFpjQ3pQTHJnWEFLVWViRFhOcnZYRzVGY2gzQzhFcllJTHVnWkhJZ0pPZFRiUWVDRVNYTmpUMnBOQQ?oc=5",
-   "date": "2026-12-09T15:17:00+00:00",
-   "secteur": "tech"
-  },
-  {
-   "titre": "SIPEN 2026 | Agenda",
-   "source": "techafrika",
-   "lien": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nSUE1Y1FJcGRJUlVLcUo1Nnk0U1ZQUHJkTlZKS1lDYV9rRkx2QTY5V1hid1VzOUc0Yi1EX1BPM1VoN3ZjcWREcXdXbHpXUThOa1ppLUhqRDdpbXpSRHU1MUVfTV9GSlhhMWc4?oc=5",
-   "date": "2026-12-09T15:09:24+00:00",
-   "secteur": "tech"
+   "titre": "Métro et trains électriques : Sur 54 pays africains, la Côte d’Ivoire bientôt le 10ᵉ pays à se lancer ?",
+   "source": "Linfodrome",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTlhScUJCVmE2aGJDWWJCc3lfNGs2UndLckRoZWJEclVLUlA5anZ2dk5TalJ6aXdrWjZmTUM5TUxZcktwQldrRHhWc1FFTG5ycENOY0NnN0F1R29zOUNKSXJld0IwWDVfdldJam1ESEk2bWdaV1hkcVVodFdBeUVtX0J2ekhCbUdzbFN4SmV4WE9zY2JxUk9yYzVLT2U2cnUydDk3R0VyeE9WV0d0ZDBXd0FMMWxGazFLY2J5NVNzanlMckhpTDhPc0Rxb0NHaHBYWC0ySEF3?oc=5",
+   "date": "2026-12-09T15:36:45+00:00",
+   "secteur": "infra"
   },
   {
    "titre": "Roi des arènes : Sa Thiès appelé à suivre l’exemple de Modou Lô",
@@ -520,13 +1193,6 @@
    "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQzNkUjJRelpLQzRTRmNFOEkxOWlTVlRVQ0YyUUtaVExzUjgzMkZDMUVtQXRaMkJHeTkzTmJYZjYxd05Wc3NyWGlJWjRGMTBlbUtDVzJXVFRUbGJzZFVBNjF1Smo2YVNfLV9lWlJxSEFySHhtZFQwNXRlX3Jqa2JxbzhDcFNrSndJaEFhaG5CUEk?oc=5",
    "date": "2026-12-09T15:07:20+00:00",
    "secteur": "sport"
-  },
-  {
-   "titre": "Afrique du Sud : l’Icasa lance une enquête sur WhatsApp, Netflix et les services OTT",
-   "source": "Socialnetlink",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdGdOdkd0Zl90S2dvVEhXQ0tsVWtlMVRuVXVmenEzTFBnakxrZ0F6UnREeUJPVE5vRzZlSEhRWE81VWNkQ0FkT253eWE5cWVEeU9sSjBkbzc2d1ZrTDA5YXhuVThkc0tyS3JzWHBiSTBDdFYxQ3libDVCdWs1cjdfQk5TSTFBS1c5QTl5THd3?oc=5",
-   "date": "2026-12-09T15:05:05+00:00",
-   "secteur": "tech"
   },
   {
    "titre": "L’État du Sénégal encaisse 499 milliards de FCFA pour son budget",
@@ -543,13 +1209,6 @@
    "secteur": "politique"
   },
   {
-   "titre": "Campagne arachidière : la SONACOS dispose de fonds nécessaires pour financer la collecte des graines (directeur)",
-   "source": "APS.sn",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOTdWUEdudjl5b2ttbWh3a3MyU01YcFc2eWNuSWNfWHdkbGw2bnhBQUJ1VXVPem51aGJZdUhwZnpRSUh6blU2UlJURlNWN0dsSkRIR1Y3ZndBUjFmYTg4UUU0ZEl2akZWX3hlRUVLS3ZZejlvblludXFMQTNLcFkyZ3I5ZU1CZjhORGhyUXQ2eUFSdWlQNlRrY3Y5MmUyNzhFWVhrenR1NDNSZENBQ2k1RkluRG5vWVlURnVzVkFmWHMwQQ?oc=5",
-   "date": "2026-12-09T14:53:00+00:00",
-   "secteur": "agri"
-  },
-  {
    "titre": "500 M$ pour moderniser le réseau électrique",
    "source": "Afrimag",
    "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOURlMHhWcTlBaXFZZG5yOFdQY3E3VnVzY19ocnkyV2h0RnV5a1ljV2lNMjFsUDFITlNBeG9jTWg0Q3lYQnAyS0xGcnVTRVVCa1hEdlhGYnAtU1djQ2I4S3VQRE5WWHdlb00wQnVyaWRPMUM4X2hpTUlrSEJuT2F6VU40TUV1b1ZZSDh3aQ?oc=5",
@@ -557,16 +1216,16 @@
    "secteur": "politique"
   },
   {
-   "titre": "SALTIS 2026: Maram Kairé pitches geospatial AI platform",
+   "titre": "SALTIS 2026 : Maram Kairé veut une plateforme IA géospatiale",
    "source": "Socialnetlink",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTV9DZ21vQWhfdHJjZ291T19vT09OZTk3bWZmeWsyUW1GVVVabXB3RElOYjVNMk92RGh3YjdOcDNVT0hUZzlPaUxtSVFvSzIxVzhOVktnY1czU1ZUZk50bE9EVXBlTUVGMVhkYXVVQ2JqcFV2elQ0dnU3TmZ0SHBGNjF3WndpUF82aE1JUWVSUzhmVWlkZXhtMzNrdXBWbXpiY1JCZQ?oc=5",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb0RfNWhzZy1IR2dGNnJDcVJvSHktcEhaN1ZKcTdhU1JWSndVV3ZCdndTeW5WQUdydkJhTVVmQkgtekVnVkNxb2otbmRVU1UyN2dMa2tMMlRUeHpIeVRMUmZ3TmQtTUNtakU2Q1FCWm5TbUE0a2lueG5FSThVelJlTURHbGozbm56QTh6aFhuWVBZUXgzWHlVVzA1dVg3eFp5Qk5ueWNCY2kydmZt?oc=5",
    "date": "2026-12-09T14:45:04+00:00",
    "secteur": "tech"
   },
   {
-   "titre": "SALTIS 2026 : Maram Kairé veut une plateforme IA géospatiale",
+   "titre": "SALTIS 2026: Maram Kairé pitches geospatial AI platform",
    "source": "Socialnetlink",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb0RfNWhzZy1IR2dGNnJDcVJvSHktcEhaN1ZKcTdhU1JWSndVV3ZCdndTeW5WQUdydkJhTVVmQkgtekVnVkNxb2otbmRVU1UyN2dMa2tMMlRUeHpIeVRMUmZ3TmQtTUNtakU2Q1FCWm5TbUE0a2lueG5FSThVelJlTURHbGozbm56QTh6aFhuWVBZUXgzWHlVVzA1dVg3eFp5Qk5ueWNCY2kydmZt?oc=5",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTV9DZ21vQWhfdHJjZ291T19vT09OZTk3bWZmeWsyUW1GVVVabXB3RElOYjVNMk92RGh3YjdOcDNVT0hUZzlPaUxtSVFvSzIxVzhOVktnY1czU1ZUZk50bE9EVXBlTUVGMVhkYXVVQ2JqcFV2elQ0dnU3TmZ0SHBGNjF3WndpUF82aE1JUWVSUzhmVWlkZXhtMzNrdXBWbXpiY1JCZQ?oc=5",
    "date": "2026-12-09T14:45:04+00:00",
    "secteur": "tech"
   },
@@ -599,18 +1258,11 @@
    "secteur": "energie"
   },
   {
-   "titre": "Basket – Tanzanie : Mamadou « Pabi » Guèye élu meilleur entraîneur de la NBL 2026",
-   "source": "wiwsport",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmJRMW5temtQaHEyQ0l5LXlDekR1WkVQR2JlVVVWc0hMbW1rR2FOVF9LNzJFbUEtTUFBd1ZXVDdMTDRMUnJvVm56RXc5anBXWmIza1JMTVRjRkFSeno0d1ZpUEl3OEFjWlpYMG9ILWJjY2xiSDVOT3ROQ3l3Q1pKTFZXRVViNWVvQXpldFFxTG9XOVlacGUtb0Rsek1Nc2wyU19zRmRjWVlVUQ?oc=5",
-   "date": "2026-12-09T14:06:00+00:00",
-   "secteur": "sport"
-  },
-  {
-   "titre": "Burkina Faso | Industrie : 25,73 milliards de FCFA pour produire compteurs d’eau et tuyaux",
-   "source": "Afrimag",
-   "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zcWFDdUIzcXUxTW1nWndEQW52cEE2djQ4UTA2WmprQXFPQjV3cldHTUpDbUhKT1ZTY01CM3VMcXdNX0JXRXZoQmt4Y0UtUnJLSVZQc250aWo4TGJsV0VaZU1HbmFjeTVFQ0dRLTRpVQ?oc=5",
-   "date": "2026-12-09T13:51:09+00:00",
-   "secteur": "politique"
+   "titre": "BCEAO : les candidatures ouvertes pour un programme de stages rémunérés destinés aux étudiants de l’UMOA (toutes les conditions)",
+   "source": "Banouto.bj",
+   "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOM3E3ME1Renpia3p6Nm1oQlVUcTRQRUdObHZrNkl0Ym83TXhVbWczVkFUQjE2dTV0NTI0bjhMbmI3VS03bjNVdTFZdElZZjRRd0dyWjBIdUU5NnFBakw1M3VCcUxUMk1jeV9qbXBWWUREVk5VZ2NFVTk1eUlnN1lsUExyWUJtM2F4UlZzdTE3Y01vTHdUY0pzRUNVR2RiYVJDcy1HRGFxX2ZneV9FekluemxyWEFCVXBYUllyR0pkWEV0Y1B4cktFTElfaVN3cXptS29WUl93RklTQUZVWjlxdFFkUGtVVTFBS3FzSGowWkd1VHBjdlZVTlpVY3F4RWtoVVE?oc=5",
+   "date": "2026-12-09T14:00:00+00:00",
+   "secteur": "finance"
   },
   {
    "titre": "Ballon d’Or africain : Pape Gueye fait taire les sceptiques",
@@ -632,13 +1284,6 @@
    "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSTBPZlNIVC01Z1F3eERLOVQ0R0QtNTlDb2t4eFRWWVBCUVlCRFJyWEtoa3JMUGVfZWhOR1pTNWEtdERhdmctdVZ1NVpIaUUteHVTTjN0WWVPR19jQVAzZnNPeExNWXIydDMwd21tV05welJ4UVZ2anhZNzVfcnhaZzMzYWg4VjhWNVhuVUNOUQ?oc=5",
    "date": "2026-12-09T13:39:00+00:00",
    "secteur": "sport"
-  },
-  {
-   "titre": "Water, Rago : « Félicitations pour l'accord de coopération sur le bassin Sénégal-Mauritanie. »",
-   "source": "Agenzia Nova",
-   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaVRHV25VZVNLd0ZXX0xhWGpwWVFSZDRhaXFGdWhiV0VQTkpYdFRlT2xOUXc2RlhJT3VtUXVYdlJ5UnBnY19GMUliTVFsbmVzM3NuQXpMRjhPZWIxV0h6c0Fyc0tXVVBuUmlURUdzNUl0OVNUbElrUnFWNjFJUzZJR25VS2hxV0U1N0VDODNHc2k2VzFlMF9GRE9paUo5NU5xUnVHb015N25EWS1oQlBBMlVUSjFneWRlTW4xYVZJcm1LRVBRNFNiN2w4U1NZaml6eUI0Z051TlM4aFZS?oc=5",
-   "date": "2026-12-09T13:38:22+00:00",
-   "secteur": "agri"
   },
   {
    "titre": "Mercato OM : Aubameyang vers un retour inattendu en Ligue 1",
@@ -684,25 +1329,25 @@
    "secteur": "agri"
   },
   {
-   "titre": "Une conférence internationale sur les nanomatériaux et la physique informatique ouverte à l’UGB",
-   "source": "APS.sn",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd29OUnZ4ajJVc3dPZHhyTmRySXQxcndXdGpFRXByR0s1VWFBd3BWa0d4cVNVQnFaUFEyMGhvRHN1c1BwMmZmNVhUTFZKaVRQckVCWU40cXlMMGpJTElmYm9lQ2FTVFNVN19paXdieU9fdFVST1ltZTF4VUtyeEsyTjE1aEE4am9PXzAxOWlaTTdsMTBKMUI0V2ZVZGRVcDkweXF1cGFzQU1GaEJQa09J?oc=5",
-   "date": "2026-12-09T13:10:00+00:00",
-   "secteur": "agri"
-  },
-  {
    "titre": "SALTIS 2026 : Dakar accueille la 5ᵉ édition consacrée à l’économie numérique et à l’intelligence artificielle",
-   "source": "Senegal Direct",
+   "source": "SENEGALDIRECT.COM",
    "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTFZuVmpDNW4zUXR1dFZKM3dNaGtBUmZSeklETjJ2STVJTkhhdTFrTGxzYmR3MTJEcDctMkJ3R2p1UUtrckNWQzFiMVpLRzMxZWxkTFl3ZVdzaXUwS19EcTNrVi14OEpRUUJiQ0V3NkZvaThwNWlSdFJrT0tuZkIzSjdNeUxNcUpsekFyS2FOZWY2NFJ4R0hLM3Jwd2syLTNPa2RKNGVfeGFVT2JuX1FWYjQxUTBSYkNqNDE4ems2NGI5R1UyTGRhc1lIMjBudkJkQ0VxdHNXbw?oc=5",
    "date": "2026-12-09T12:40:45+00:00",
    "secteur": "tech"
   },
   {
-   "titre": "Arnaque « SeneCapital » : 300 000 FCFA « en 24 heures », le piège qui usurpe SeneNews et l'image du chef de l'État",
-   "source": "SeneNews",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQajZvdXBTbl96ZVZjTlowV3dXSlhDUkd6SlVkcGd6ZVloY2FtV3JpUkUtNk5ZLWFfUlA1cFhJWmFTS3QyVkpxbWoxWVpPOTJuYjZ0MTA3UmxsOFJkMmp0MTVyZ3BjRGtBdDl2SG8wMmhoeWpNZ2dpQ1dFMzhkTjBKOC1wRkE3VERuOFJNTVhIQXNsWERSQkpjVzhBX3lkWXhoSjF6b3h0azkxOW5Xd3dVakJzbmFRRVNEZzlSRGdlaEV0aFJBejFYNUphM3J4cWFURk5iQzFqeHRSQmk4WFVLWm5pTQ?oc=5",
-   "date": "2026-12-09T12:33:49+00:00",
-   "secteur": "politique"
+   "titre": "Le coût caché de la suspension des travaux routiers",
+   "source": "SenePlus",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRjd0MURtSUN0ZTNuaFFRVzVWdnQxRGViUnp3a05JREgzTDF1cS1GUjZtWFpJTWI4TTlhbHAtVGt5TlZubHM1SzdZLXBVWmk3OE53SkIxQXR6am9jN1VNbDkyNWVpZmpPYnQzVEViN3FlSnJEdEt0VFdwNzJ6UHBzX21UbzJFSUZqVHRMbQ?oc=5",
+   "date": "2026-12-09T12:39:49+00:00",
+   "secteur": "infra"
+  },
+  {
+   "titre": "Du Sénégal à la Somalie, la Turquie d'Erdogan s'impose comme partenaire de l'Afrique",
+   "source": "SenePlus",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSFhuSkdWQnptNWpxTW9JNHVUNE95dGRwTWhHaDI2NXFrZlVMTFNOTS1LUDNwRU9TajV0Y1NtNjYxWGtJa3ozTVVYY3V3ZEhCMVItNTBXb01jTExrbE5Ybjl1a0wxX3RwdGEyYzkteDgxRklHMnBIN1JCWmo2WnVBM0kxYWhhaU4tZzE4MDJMNWVwUG9Mb21sNExGaG5aYXpTM3BzVmJTN0FWRk9EUGRCbg?oc=5",
+   "date": "2026-12-09T12:36:34+00:00",
+   "secteur": "infra"
   },
   {
    "titre": "SALTIS 2026 : Samba Diouf veut faire des jeunes des concepteurs de technologies, pas de simples utilisateurs",
@@ -740,24 +1385,17 @@
    "secteur": "invest"
   },
   {
-   "titre": "Promotion des investissements : des acteurs plaident pour une administration plus efficace",
-   "source": "APS.sn",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPenBYdUU2ZjNTdjFmQk50aGJ2UDFlZDZYYTAtSmxFcVZpTEIxWlA5bm5ncGZIMUtUcUppNGVvajctRXE5T29kS1pvbUxpZFBqWEw5eWZ0aTIwOENSUzJCUE9XNWtwbkVLWVl5V3JyQ0w0M0ZUbUlKdW1ISnd4MXpuY2dwNDlJMjVrZnJPQ2prWWtCZVQzaWJxQlJnQlljV2RwQnBnRHZ0cw?oc=5",
-   "date": "2026-12-09T12:08:00+00:00",
-   "secteur": "invest"
-  },
-  {
-   "titre": "Golf : les amateurs sénégalais se distinguent lors du 16e Open du Sénégal",
-   "source": "wiwsport",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNN0Itb3N2dWgtUUZKSEdUV3V5STRjdXlVMXJVUGlOWnlCVlBWNEVSakVRR0p0d2Vtc0Y0eUN3UzlmVFd0N0JkNXQ5Z3VBeVJZS1NUS0FEb21SWk5HTm9ZS2pJQVhscUJFbS1DQVZkOEF6aTNhYm5OSDNod2Z0a2pOYk4tVFNtM2RLdklWeTNjcE1tNW9lTTUybWJGM3JlZkJGeEJMTERGdw?oc=5",
-   "date": "2026-12-09T12:05:00+00:00",
-   "secteur": "sport"
-  },
-  {
    "titre": "Assurance automobile au Sénégal : Adama Ndiaye appelle les assureurs à accélérer l’indemnisation des sinistres",
    "source": "Financial Afrik",
    "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZTUybFVXQTBLcXgtcDJEYnJFRFB0ZjhseFEyNmVWTkt2Y0NmZDFkSUs4eU83X29ZVndEdmJvd0NlY2VITDNaSEhBZjUzbDNBUkozYmNoa3Z0eW5XcDlsZ2VmNlFOVmppcW05ZWl4ZUJ6RkVOaEE4Tl80YzUyNnRsdzE0eDI5OVN3RXZ1Z1F6ajVmRllpSXNzTGRDMlZoWThNem9wc3Zpb3U4QVpIYVgzazlIaEVsSFJPTHNFY0NLSXgwcHMxRXBBRFBocF93T2J2U21KNU9VdGpoaElVbW9FdFVtYUI?oc=5",
    "date": "2026-12-09T12:04:46+00:00",
+   "secteur": "finance"
+  },
+  {
+   "titre": "Banques togolaises : le taux de créances en souffrance grimpe à 10,7 % en octobre",
+   "source": "Togo First",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdVNiTmNkazh1U3IxQmhkS05rR1VDYk1LVzBnTWhFT1dXbHdDaVhsNExWdEN4aExNLWY3Q2UxNnNVZ01MRXh1VFBhQ19Rdnc0S3NXc2c5YXpVVzZjbE8wR0NVenNsaHZIWWtuNTJYQXpnb3AxMWJUTV81b0Y5ZmdueGNqcEo3NTZjVjUyZW05X1RVT2FrMndiYmF4aENpellWeTdYQ1V1dl90TzEzVnUyaERlR2o1aXR1U0s2Nmh6RFZXdw?oc=5",
+   "date": "2026-12-09T12:01:00+00:00",
    "secteur": "finance"
   },
   {
@@ -838,25 +1476,11 @@
    "secteur": "energie"
   },
   {
-   "titre": "Agroécologie : un programme fait le bilan de sa contribution dans les régions de Thiès, Tambacounda et Fatick",
-   "source": "APS.sn",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQa0w5S3dhUjB5UzMtU1hkRXB3QWw5clRFZGNnVzBiV24xNUo2S1dKUHJfM3NHQVRObG9Tc2FQclRNcGlHTWU3ZmZTaW01SDd6bHJWcFlMdUFkbE5BYXU0ZUs3MFhPcy1YNklQeWh2Rjc4LVVJdEtUR0ZGQ2VEQzYtLWNkdXVQdVJyZk5FM1hzbExiMEFJWXNkd1RpVTlySWRrVVF2NC0xazNNQUYzU1Vja3lHa1FFdkNjNkkySEMyNA?oc=5",
-   "date": "2026-12-09T11:26:00+00:00",
-   "secteur": "agri"
-  },
-  {
    "titre": "Sénégal : 21,04 milliards FCFA de recettes extractives hors budget",
    "source": "Africtelegraph",
    "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeHhVQm42MG5QYVE2LXdBSmZLTnBVNEpHWWRnMmwyeVhvNFdPRldCVnVKVmpmR2NQLVM5VW8xaXVNbmMwZ2RGQTN5VmZUUnFJRW5ackR2WkxPTDF1bk9IZ1hPZGFzR19aVE1Bd2NkdGVOVWE1OEhFY3IzUGpUVThXT3pYWEZ2b1lMT2JoXzFaWTNUXzBoeGw1cjVHMEI?oc=5",
    "date": "2026-12-09T11:15:37+00:00",
    "secteur": "energie"
-  },
-  {
-   "titre": "AC Milan : Abdou Samath Seye signe son premier contrat professionnel",
-   "source": "wiwsport",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT0Q1Ymt6c0c1QzYtWlR0bFg5VGVGbk4ybHhCdmhkWm5oV0t0eEJMbTJmQlU2dllCbWVETnJDdFdnSTZpSUY2MGRMeElGeDgxaWZTSmVEeU5DMTVXdVlnZVhWWHNkUXhFOERpR0ZvTkZUVW53NExuQi1zUC1LWDdtRERvVUo2bHpFU2REMGJCRzZzYlh3SEs5YnBDcXI1TTd3?oc=5",
-   "date": "2026-12-09T11:10:00+00:00",
-   "secteur": "sport"
   },
   {
    "titre": "Ballon d’Or africain : Pape Gueye rappelle déjà pourquoi il était dans le Top 5",
@@ -881,7 +1505,7 @@
   },
   {
    "titre": "Des risques de déstabilisation de la filière avicole : le Cercle des investisseurs sénégalais tire la sonnette d’alarme",
-   "source": "APS.sn",
+   "source": "APS - Agence de Presse Sénégalaise",
    "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSGNiSXJqY01tOFJGck5wV0tNeFJqZG5KR2FwQVVaMjB4X3NibkFROFB2M3k0aVJ2cTR4bFF1aUQ3cDRKcFA5QmZPd25hemFqa0g1X3dMYnVxMUJkX2RBSHBvR1R2clhfbnRGcXVGR3VDVEZNbDZMOUxEMlVRQTRPTWZENVBXcXppV1VnZTNkYzRHWC0wd2d3NWJ3WnBvZnM3YkNRblpfcHZFNW5pRjNuQVlJbHZ2VmFMWXctNQ?oc=5",
    "date": "2026-12-09T10:56:00+00:00",
    "secteur": "invest"
@@ -906,622 +1530,25 @@
    "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcXNRNTIwYzVib09nR3EyMThTQm1aekpuMGNiQnl2clVJTFVwVERBekJxMTdwOF9Lb2JIMzJYNGV4RVhKMnA1RWR5OWdDU2VBaFJWQ0drdDNRRUxjUU1jQ2dWNm9XZklJdm9MbGZkbUJkZFJpY200OUlVcEs5V3IyNHczam8tYm1aRWUtNU5uNU1selVjUzJna3N0YzF6SVNmOV90TG5Ya1NlNC1qa0N6em54NlF6STJ5bE5rVmczMzJvc18xZnYyLXllM3hRMktY?oc=5",
    "date": "2026-12-09T10:53:25+00:00",
    "secteur": "agri"
-  },
-  {
-   "titre": "Cinéma sénégalais, l’État réaffirme son engagement",
-   "source": "SenePlus",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLXZuVFBnOVRhbldVbnpYbWpvVWxSSWV5bnRBVGpXemdYWl9rOHV4dnRaR0R5a2dtNjJJcFBsNHpLOHA5VklMX0s2NjJEZUhuWDRSV3lBdS10RkhkMjVnMWdfUndMd0dIYmNka3I2TnB5U0s0YzlXLVRERndadWNJR2loYS00TXN6?oc=5",
-   "date": "2026-12-09T10:51:43+00:00",
-   "secteur": "politique"
-  },
-  {
-   "titre": "Siteu et Sa Thiès risquent jusqu’à cinq ans de suspension après leur combat, selon SourceA",
-   "source": "Senego.com",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSGk2YklKWDlOVFh1TjRIQmFkakUyNnNwZjJwODZCaGZmNDdyZVFUbmJyRnhQbW8xYm53c3F5ZjJyTXlwblU3OFBlZEJYcWNzRHY4X0ttTFFrNzVtTTI1bEU4TEVZSUxsVHhya3UwN0d4Q2RuZDRSUVJBN1kxNDRWTGFDZEJDaHlmb3ZiZVpWeWJuaFZ4ckZfMW0zMFVXdXRjaW5NNDRMbUxaUlo3QkNLZ21wcTRITWxyMWw2eQ?oc=5",
-   "date": "2026-12-09T10:44:13+00:00",
-   "secteur": "sport"
-  },
-  {
-   "titre": "Du PIB au quotidien concret des ménages : les chiffres du rôle vital des transferts de la diaspora",
-   "source": "Seneweb",
-   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeHM1eHVob1EyY2hiX0NtUF9scXVzd29GY3Q0N1dHUmh0aHhSbEt4eEFBZVo5dHRyc1VLOWNMUHFiMGw1Ni1BdjIwQlBvZDVZajE0TU9nTnRjZWtHS05iUm9ia1plVDdndThIdFlrNUtadU5GQWN0UUZqZWplNTU1WUdFWENUdE1HN0ItMlVKYk8zYVl0VWl1OHRqT2lBNy05d2Q0dFVTOUItd1d5ejRTRy1Ia1lGMzVaYTFIUGw0Nzg4bmlod0VEUjNTdVB5V0hsU001dXJNLVA1aHFKT28zdUZ3cWlNYUtiSXc?oc=5",
-   "date": "2026-12-09T10:40:25+00:00",
-   "secteur": "finance"
-  },
-  {
-   "titre": "From GDP to the concrete daily lives of households: figures on the vital role of diaspora remittances",
-   "source": "Seneweb",
-   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbDMwM0ZfY0FCZVNhdVREVXFKLWl0WC1UWUV2ZjVFcVFmbVdMVTJMajVLUjY5MGUwSkFEYllxMlN1WG90Q19RYXhFU29VXy0zdENVT2owaUx4R184ODVkb0NZVGlMX0VETjVnYVVVVWh3Z09lZWRJTVZIV0d3UkU3SU8yWk9ScjAxSFhyajY3UnV3LVJRMWpYQkNWcmxqRzNZWlZtaDVlQTJlZ1pWbzB6YmZ2a0dCT0I4dlo5d3lVRFlENkVvNFlNWHJYQ01tSDhUU1N2b2M4MEROdGRmRGR2UUw3VkNIeU56ZFE?oc=5",
-   "date": "2026-12-09T10:40:25+00:00",
-   "secteur": "finance"
-  },
-  {
-   "titre": "Revue Presse : Le Sénégal cherche l’eau, l’argent coule-t-il du pétrole ?",
-   "source": "Senego.com",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNjA2YXNINGVNY19JVnI4S1lzVW9SSHpGSXZPSFhUZ1V3WEVFVG5iWjNCLWFESkx4VEpCLVdDV3ZWNWFrbVlsNk8yS0txQ1pMWFZqLXdOT0dFYTVJZ3FLMlQ2Nk9VZlYxSFFNN2QyZ0ItdmQxTDhRLXR0TUlTcnI4SE1oR0pCdEd2dnROYzFKeTNfT1lpMTg0d0Jnc0RWZ3c?oc=5",
-   "date": "2026-12-09T10:34:28+00:00",
-   "secteur": "energie"
-  },
-  {
-   "titre": "Pétrole, gaz et or du Sénégal, les milliards dont le rapport ITIE peine à retracer le parcours",
-   "source": "DAKARACTU.COM",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUnlubGJsU2xsU1VGM2hoMUZTbUFLLUtEaEE3Ny1sRWRQM2psdE1fbTVNcEtINC1LaDV1Ym1EYUVsSFdnRzJBNDZHcTV2VXJhNnBVMDdnaGg4UElhRW5fazA3Uy1pSlNDdkQ2YUQwSF9HUnZWZVBlUVJ5SHlELVJ3TV9ySUdYeTFlRHZwamZlck9MNks0dUJXWXZ1Wmh2OU93YXNCMEs3aE5YYmNQT2RCMXp2dlB4Z1lBVlU2WTU3SzBqVy1tZmZ6S2dIcw?oc=5",
-   "date": "2026-12-09T10:34:00+00:00",
-   "secteur": "energie"
-  },
-  {
-   "titre": "Sénégal : 39 faux billets de dollars remis à un ami",
-   "source": "Journal Du Sénégal",
-   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbXFxR3BBS1BqY2Y2Q0V0WlpqblZhVnJSUzdNRDlUMGtidTcyekRoQm9RNHdvV0UwNWVqMWxpblpsX3Exb0psSFhCV3NvU2hNOHFEMnV5X1htaEwyS3ZlaEZQZ0w5R1YycjNfdGlsc0lONWJFX0wzRjMwTGFKWndvRWt3?oc=5",
-   "date": "2026-12-09T09:59:11+00:00",
-   "secteur": "agri"
-  },
-  {
-   "titre": "Sénégal : les milliards du rapport ITIE, la fronde syndicale et Pape Gueye font la Une",
-   "source": "Afrik",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNDl3Mjg4REUyazNHdDFlXzZkeW1GMm9Rak1IV01JS0N1M3V6dWF5RmlFa1JkazlramxlVERxaUJfWEY3aDRKRmhadUVWTW40cU5HNmU1SGdVQzlqekpYNG9idVRWSmlZNUpVMEkxcHlWanRlNFZzcXFLdUtwXzF1Q2ljS2ZwcDNFT1ZHVDk2WTAzcnRnd05RLUNCM0NxRzJkWlNtN19BNG8?oc=5",
-   "date": "2026-12-09T09:59:05+00:00",
-   "secteur": "energie"
-  },
-  {
-   "titre": "Espagne : Dénoncés par des Sénégalais comme eux, plusieurs de nos compatriotes arrêtés à Majorque",
-   "source": "SeneNews",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTWI1eW5oWkZraWhqRTZHYVMtTTFVSTRFNFNSclhoX1N2RTFqOFJVMmlLdktoWFJVcHdxYUVCYVl4VVFzbm8tZ0RVY21vZUdLT0xvWVJybGl3VzdiY1N3WHJNVDdyUlZEZHJwQnBCWEtINnVhTDEyRjdoTTJoNTFMenJjenF2c2lwOUd5RFFsUkYwTDloajgzVnRyMFAwMlZuTlROYTNDRGJtU2hQc1NpcnhZbGpOdmZPM3oxMXA1OFpXcGtwRkdoTkt6WERhazUyTEVKbHJuNkJLdw?oc=5",
-   "date": "2026-12-09T09:56:38+00:00",
-   "secteur": "finance"
-  },
-  {
-   "titre": "Pétrole, gaz et mines : le Sénégal enregistre 893 milliards de FCFA de paiements extractifs",
-   "source": "Xalima",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQakxBZ2xNR3J1NDJhNWxpOGd0bHBkaGVGMFlGQkREamlLM3FFeUdWY0tNeWJDbzJsLVZjTjVWRkFDMHg1WTNzeUhsenBNQWFEV1VWcWRYMFN3V1VYcV9sUE52Z2V1OWVjX0RtbjEyRFNkN041NFlUWldqU3FVOGJvRU5WZEpvdTFZa1RjV1pObVVDejRLeTZjVVdCeldpT290NXQ5YkxNdDFkWE1ENFhON0pMblFSdWk3bUNmZ3F3?oc=5",
-   "date": "2026-12-09T09:55:02+00:00",
-   "secteur": "energie"
-  },
-  {
-   "titre": "Sénégal : 6,5 % de croissance, mais zéro impôt sur les sociétés pétrolières",
-   "source": "Senego.com",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUnF3ZERQNHlBSEtpV1RJQzUteE82c3ZETzlWSzJDX2RCaUJuTVRVR1dMZzF6Y05aeXoya0RUdVM3cHNCR1N1S1Vib0VUSUVNYm12OGdBbGpuem1CSDluUnBWODRlT0V2bWR5Z2hxRzUzUG56aE5SUTljRlpKTkVMLU5VOTR0N2FkSHdjRHBEXzlHb3RyUmQxNDNnaC1Qb2VkTlZj?oc=5",
-   "date": "2026-12-09T09:55:02+00:00",
-   "secteur": "energie"
-  },
-  {
-   "titre": "Bourses étrangères 2026/2027 : les étudiants sénégalais ont jusqu’au 11 décembre pour postuler",
-   "source": "Lepetitjournal.com",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWXJzYW5KQjBUQXBnRzBaYVlBZWNnSVg3Y3RnZEw3bDllZURvdEFETW5tQ3NUWUpSSkFIMkQzMXJnZHRoMVVSdnhYUjNZdFl5Q3NIX3VVckh1Q2hNNEpsdmE5dzktR1N0YXg5cTFXNnRuR3A2LWxTMjY2QlVSeUZpbHF4SktEcUdORmpqZUE0MUE3Y2NKVDdrcFVhdWlIb1Q1VVRjWG9sczU2Ujh4cF81czR6SFVIbVRrNkVRaGVsRHlZTHVYMEZRLVdn?oc=5",
-   "date": "2026-12-09T09:45:42+00:00",
-   "secteur": "politique"
-  },
-  {
-   "titre": "Orange Guinée lance un appel d’offres pour recruter des garages à Conakry et à l’intérieur du pays",
-   "source": "Guinee7.com",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOLWVUcW1MWEc0RzJray01bmlQWHBNV0VJSjRSM2VORmRvSmNWdlQwYzJpZEFISnppc2hicWR0LV9fS2ctVmotd0hEWXF3cGFqcVg0Q2tSVU1NZlpZLXdoYjdvV0ptNGFDTlNIYWk2dWFfZjkwbml0TTJncGlvQTJmbjViOUtTdVpFTFkxNXVCV0QtNzhsOURoQ3dJVHJieVA3M05wWV9mY0JEdjQzTnVxZ1MzYWVUQVFpWnFVV09ocEJjWGJLZGRramctY1c?oc=5",
-   "date": "2026-12-09T09:45:20+00:00",
-   "secteur": "tech"
-  },
-  {
-   "titre": "​Rapport ITIE Sénégal 2025 : 6,5 % de croissance portée par le pétrole et l'or, mais zéro impôt sur les sociétés pétrolières",
-   "source": "Pressafrik",
-   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeW9idGNSaFBNLS1icElNOXZXYVhSdS05eWpFanYwalNTWXdIQlNPcXA4N29NQXVjTEN3aVVRU2ZFZjlWZF9yNW9PU2VBREFtR1U0aXVWbzlSdE5hZ29RbWJ5WWV1VGJILVN1b0JKTTlwbng0bUNIY1FOZE56UVF0cVdiNmdwdXNBbmE5MVJKZlM3a1l1ZU1WNDR6RVM1cGNvMWdHMmlGV3hoR3RDeTFEUzlfRjdWNHJKM09wUUpXR3RkY09xNGlzWHl6SzA2eXdqR0JzV3dxRnlTSEZCcEFrUEpzcEttT0lUZWc?oc=5",
-   "date": "2026-12-09T09:42:00+00:00",
-   "secteur": "energie"
-  },
-  {
-   "titre": "Recettes pétrolières : le rapport ITIE relève un écart de 30,5 milliards à documenter",
-   "source": "Ndarinfo",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMThrbjl1RXV2VUNIeE8yWkpMRl8wRzBmM2FaTDI3SEN2ODZHU0FjUWFFRExabkViVV8yUERRNXg4eDA3aERVYmdtQ2JkY2JHMi1vUm9VSk9nUlZ3d3BNYVNDUXpqV054N2ttTWlja2FOZmJTNkFVdkRkX2xjempFQ0RUNU5ETGE5NGxVMGdnM2tEMU1nMmUwNEJvWmNoV3NUb3pIWXlfQndTanJHbEd4UmE1Y1M0bmlVdFhB?oc=5",
-   "date": "2026-12-09T09:41:00+00:00",
-   "secteur": "politique"
-  },
-  {
-   "titre": "Recettes pétrolières : 21 milliards hors budget, un écart de 30,5 milliards à documenter",
-   "source": "Senego.com",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNkg5My0yLUZ2cHZIVm1TeU1SaWowOVRJX1VNZ2djaUIxd1VrLU9PNUQ4MWVNZlctQkI0aHpvaUlSSUwxSlRLYzlaU1FSd3hvVl93ay1iRzRfWGNjMmYyMEtRZlRMYm5pY0MzVjRFbGh4Q3VJZElMdzhjcjdhT0liejMtTTNtSElrcngxd3J4U1NfRjBPei1ySU9BbDV6bmN5WVd5U1Vhb3VnQTU4QzVTaTFCYTdlTWs?oc=5",
-   "date": "2026-12-09T09:36:02+00:00",
-   "secteur": "energie"
-  },
-  {
-   "titre": "L’origine et la qualité des produits agricoles de la Casamance au menu d’un colloque",
-   "source": "APS.sn",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT1U3ZjJhREZOLTBxZ2dBVXhtaEFJTkllTGtnYTZ2TmVONHQxbVVfX1U1UmpOVjZ1bEJTRWc5aGdRdk1NN1RmUlZQd2otcUVtbE5KMlZLS3VnR0lIMDZUckFxcXdjbGUzMnR5TWYyV3huTnRCTVJjLUc3VWhpX21aLWJpVlFPeUpoU1h5Q25KNFJ0SVM5ZFpVWksxUk5ENUU?oc=5",
-   "date": "2026-12-09T09:32:00+00:00",
-   "secteur": "agri"
-  },
-  {
-   "titre": "Les zones d’ombre de l’or noir et du métal jaune : le rapport ITIE 2025 met en lumière de troublantes failles dans la traçabilité des richesses extractives du Sénégal",
-   "source": "Dakarposte.com",
-   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTzkzajI5SHR0WmVZSzVaQllTd2RGZkZGaEV3Y2NYYzJrcFJ1WHVPc1dVT25UVjd5Y3pyZ094Z2ZIajdBaVJEUU8wLUtXVEdFeWlQRjR5OXNmVE9VNmRwb2d2ekNmaXVmTHVablIyNnZIbElyQm8yQ053NjFydGlSNXVWSnlzaEZzenQ3QS10ZjQ0YzFjdEdzMTlMWTNBZEp0dU5LQjkzd3FDUGJWSzMtekM1Rk11ZUFObG9XTGJGRk9rQkdHVUFJM3ZTY3VKeDItdXBKR0lhLXp6c01sVzV4aTd1aUQ1aFhjZHc?oc=5",
-   "date": "2026-12-09T09:31:00+00:00",
-   "secteur": "energie"
-  },
-  {
-   "titre": "ITIE : 21,04 milliards affectés au Fonstab et au FIG sans trace budgétaire claire",
-   "source": "Senego.com",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ3BOWXAzZW9NVEpBTWp1ZmMwSmJfbV90Uk9yODNubFRfY3ROLUVRS203QzRCTHFsZ2p0Q1J1QUlwVURwcWQxWG96NTRYNnlUNkh4azVLaExKMllRNllHX1B3djJjUlFuX01IZ0FrUWpyM0MxRzNBMmFTZzB3Rnl0WFNKWG1jNjMtRmNObXdZS2l6Q2EtQXdoWmlIMTZwY2lTQWxOZWNYMzhTdnJRb05j?oc=5",
-   "date": "2026-12-09T09:21:24+00:00",
-   "secteur": "energie"
-  },
-  {
-   "titre": "Les Nouveaux Boss S2 : direction le Maroc pour l’épisode 2 !",
-   "source": "LeSiteinfo.com",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaWN1QUpEUE9wNVkwSmdhYkV2VjdhUWNkaGtzcVZJVW5IbHNBOUYzeS1XS2RySHNlU2FIWkdGc3VQX3ZtUkNJMndnSmZKckYxT193U0dNeGx1ZXFDQnEtaUR6cVdLLUgwbUJYQ0dxZnRJaFpBRW01OVRpMlFsMS1vWVhNcU9CeVNQSHJZTU40cnJwZG9zS1ItaXB1SDhDUnFpZHfSAacBQVVfeXFMTU1ua3FENjAyY0h5SXlEc1k5NTVVbU40RXdRUGpsZjk3cjZNX3ZWTk83QzlZOXRqdWpJZGpGb0NucldYUnhrR09MOHNZT1FLRUlNYjJNb0RJdEx0MnhRaHo0TWZIX25UYVZZUzM3RjFCNUJ5ZlE2WjlEQ2NCSE9wbXRoUThNaUdWQ29nc3NGc0NTeTg3WEl3UVJxTG1MYWtENmhzWE1HQk0?oc=5",
-   "date": "2026-12-09T09:20:00+00:00",
-   "secteur": "invest"
-  },
-  {
-   "titre": "Fédération Sénégalaise de Lutte : La tenue du combat Sa Thiès - Siteu finalement menacée ?",
-   "source": "SeneNews",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcWtsLXZxUzNDenJ0YV9RZThtV1VjYTVtRjlkSjJTVzROVjF3YlI2MEhIaGJpOURROTgtWUxHbFZYUW9aanJLWGVRanNQYm5icFFwT1lGODBiQjlVOXI4S3Vzc0pjWDdWZ3V1bUUxbUhoWXl3Z3hrdHFtUktWcmh6bXIza25FZldWWllNb0pac0FCalcwYkp5VGJCajRIRF95dmFnUEhhTHVhdEpDMTNJR1IxaEg2MlFJS1YyLVhhOXhaWlNqTUNLUXg1Ty1kOFVjX2o1SWswVXNUOWk2TlRWS0U3RQ?oc=5",
-   "date": "2026-12-09T09:00:31+00:00",
-   "secteur": "sport"
-  },
-  {
-   "titre": "Abu Dhabi : Bassirou Diomaye Faye reçoit le vice-président de la Banque mondiale",
-   "source": "Leral.net",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOEhaTWlQWG44QWJtRE1CTzR1VXEzMjZsdG5Sdkh5R1NTeFp0T2MwU1RPNnRsenRJTm0zNDFvX2llbjJuRlZyc09jT3RXUUdpTlZ0OVcwQ1Rra3BJelYtcUowVUxUYXVZWW1sVDVpMV9OdF94aW1JdzNxckluQXNuYUw1czhBYmxhVm9CM3puczhNa1JVRWZ5TG5CUXBtMlR2SWYzVjVuME9TVERxbkdpVW1zVQ?oc=5",
-   "date": "2026-12-09T09:00:00+00:00",
-   "secteur": "finance"
-  },
-  {
-   "titre": "Filière cajou : le Sénégal comble un vide statistique de plus de dix ans",
-   "source": "Leral.net",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTFprR1lRN0ZvUzR5R25ma2VKa2Q0aWdEc2tzdzUxUzFYTDJiVDhjRFhpc0ZmaURmSjJFZEVJaEVZLTNNN1JfaThVRzB0MUt0UjJadFQzVlduZmxUM2U0V2JOYUJYSUU2MEZPU0ZDWVM2WXVrdGdJckhZUGRkMktvU0VxVXl0R1RYUEJBV29nbUJNbFY5eVRRNFExQmNBYkR5Mzg5WlZsUGQ?oc=5",
-   "date": "2026-12-09T09:00:00+00:00",
-   "secteur": "agri"
-  },
-  {
-   "titre": "Ziguinchor : les délégués de la Sonacos demandent un report des exportations d'arachide",
-   "source": "Leral.net",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTlltRFVpdHE0bklhR0NoWTlFSW1XT1VRZWZGNnVBWjZqTEk1VUJQM1pxNHZWS3drenI5cmtxQ3VMMWt0SVlTS3RlTV9SOXBYNUdicktrWDRGdVdDWGlkNVVXZmpmS0t2bWlsM2tHTWloZlBrOF9GQUprM0VXOGgxRGJxNElTelk2WEtsU0htdlJ0RXU5d2hXRU1sS3E3SE1oQktiaE5Fa3JObU50YnMxQTl6OVZXYUo5VGJDUw?oc=5",
-   "date": "2026-12-09T09:00:00+00:00",
-   "secteur": "agri"
-  },
-  {
-   "titre": "DAFCON 2026 : les Lions Sourds face au Mali pour une place en demi-finales",
-   "source": "wiwsport",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbXFrMGdtSGlBUW9mSGlUUFh2Qmh1Y0hjbkpobUczWlI5dTZlM0pNM000SHlNajFUdHo0LVZpOU5yZGtvb0dQblpEY1BteWpnbVNZQUZ3OGJ5VTJvYUg5T1dKV3VkVURPNkh1RmNlWloyNmJwMzRCSGEwYW5GME44eHBzdHFyajR0NkNNQmgzQl9mUmNVbk1iODBkTkJqdm8yYzh0UzlZblQ?oc=5",
-   "date": "2026-12-09T08:57:00+00:00",
-   "secteur": "sport"
-  },
-  {
-   "titre": "Des milliards de F CFA non tracés : bizarreries autour du pétrole, du gaz et de l’or sénégalais",
-   "source": "Seneweb",
-   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMlIwWVd5TlgyRVRaVVdQTmNZZmRiX1hETkpDQkxTcjM3UUFJa0FjQkFRa1JmMzFZWTRGckpGaDY0alNzb1ZZX1dpZHNwODhaNmZ6VUtJUW5idi1GZ3hsRnIyd3UxUDdlNFFxaGlXZkJFZjZrT0RuM2ZlOTlkNUpZbHR3SHpxSU0wRmNRbmIxdFZWQjNkdU1JazNxNXUtUzJ5MXlQd2VDcDJFNmJWRlNFeVRxUTh0SWY0RmJHSG9EdUR2WFpiTVdDYVNmZXhhU29rZEpodWswQ2tHZ1dYUVRVTmFR?oc=5",
-   "date": "2026-12-09T08:42:58+00:00",
-   "secteur": "energie"
-  },
-  {
-   "titre": "Billions of untraceable CFA francs: oddities surrounding Senegalese oil, gas and gold",
-   "source": "Seneweb",
-   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVFhNaUNKVFFTN3c0a1ZiWGVZRUtLN19KYUdIcjJyZ0gwRUgzWXB2RDVqcTM4WURsMGViYWYxXzJfNTBTTk5iX2NucXpFYkZQUEo3LVpCMWNjbjBKLThGbmRSNW1xYnRSMkY3eEFWTVEtckZxLWpNOHFnWE94a2xwSkhER3ZJSVpCaTRfbFlKV3NlUXhtOXZON21FMG42cFI4eE9pZy1RRTFkeHdUbm9YbjZOYVhTamtIR3RIVzNKWTZZVnpMRFdTbG1KWVkzLUtONGVyVXJuTWM0RUZkVml2a3lB?oc=5",
-   "date": "2026-12-09T08:42:58+00:00",
-   "secteur": "energie"
-  },
-  {
-   "titre": "Grève des Impôts et Domaines : le Sénégal risque de perdre 8 milliards par jour…",
-   "source": "SANSLIMITESN.COM",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVWF4UVRPRzdjMFVlb2FnbHJadjRDOXY1SU8yWHMyTXZNd3p2MmFYLUJkOXVienZHVGdZa0F3d25oT0h4cUpSNFcyV1FGVVNYbHdEQU5yMmhIMEFnMVJmSXkyWnc1R2N4cGF3bmw5UmtzRVdhTVRyR3NMZHlNZjhUb3h5OC1WY1hPNE54Ym9RN0NQTnlXcGc3UE1sc2xsYzBVclJBNHhn?oc=5",
-   "date": "2026-12-09T08:37:54+00:00",
-   "secteur": "politique"
-  },
-  {
-   "titre": "Mame Coumba Diop réaffirme le soutien de l’État au développement du cinéma sénégalais",
-   "source": "APS.sn",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYzNTS21FWnFvZnBiMkpJX0dpMzVHVXh4QTZONkRrMVBIbDN2RVFqSldNM2NIQVFvdFNaU1prSm1MVUN3Z1RSUlgzbW9lTVlzT1lvQUFXc0xPMDJTeWR6azhOVzgtRnFWU3JsTjdaVld0VVBfYWhqVU80TEN0YjFMaFNrMzFMQVhDSW9aTEZXQUIwb0g3TVpQV3g0bUE0VERIM2c?oc=5",
-   "date": "2026-12-09T08:36:00+00:00",
-   "secteur": "politique"
-  },
-  {
-   "titre": "8 milliards FCFA par jour : La grève des Impôts et Domaines fait trembler les finances publiques",
-   "source": "Senego.com",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaXBrbk92aUZVcjMwZFRZWEpvU29kdURlaTJmejFMWGIyMHNLeWpTRTNDTjZqUGJaS19kSDBkc3JXZ0huSlVJbm1mUXpNRGJscFdGN2piZEtrUjBkdVJnck94WTJLdVBxYkxZaWRYeFBLYUluTjkyWDB4WUlqTkhteDBRMzFfNXpETzI0eWRsaFBZN0JIVF9Ob3p1bUhTR2xJRGVyMzdnaE9yNktYSWIyOERncXVPZDh3WjRULU4wWWhBNmky?oc=5",
-   "date": "2026-12-09T08:10:58+00:00",
-   "secteur": "politique"
-  },
-  {
-   "titre": "Actualité du Sénégal : l’essentiel de ce mercredi 9 décembre 2026",
-   "source": "SeneNews",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRk5aVEU4aU9Xck5zNGhLRDQ4akI4ak42YlZQemF0MzNJLWVLOHozbzd5YkVIUTNPLVFMbVBXdmFUaFB3RkdfeEdQaGdTVno3N2VwclNpX1FWZWJPSEFhZzRZbHVHcXNMNmtRVHlaQUFRMkhMSnZ5NWxXRW1LR3JNOC05ZWhnTlBVQkJ6bUVEMlNrZw?oc=5",
-   "date": "2026-12-09T08:00:10+00:00",
-   "secteur": "sport"
-  },
-  {
-   "titre": "Arène sénégalaise : disparition de Ndiaga Dione, alias Hyppo Ngary, la lutte sénégalaise perd l’une de ses voix les plus familières",
-   "source": "LACTUACHO.COM",
-   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONU1BcmYya1RPb1Z4ZC1ONG95UllqcURhbWR0RXRTMkxsUDMzRm5QNzZtdEhzcTZfQ1BrRklrSVAwaHlJMUJqNG5Sa0JKX3IyX1liMXluMTVaY1FVeU9LekppbVc0aTJnc3ZWVDUtcTE5SUVmUXhleGFYNE9zTGhjVUJmWkFzc0VTcDRJRVBjenNoMGlQTlotSXphRXNsSnJwSTJ2NFlHdFFNdjRTUEZWVW9rTHBZdmJ2VVAtb2dwSENfMmhLR1VyZlpiUlVjMkRWLXIzXzkyMHBmb2ljNk9hRk9WOFFuQ0h5?oc=5",
-   "date": "2026-12-09T07:56:05+00:00",
-   "secteur": "sport"
-  },
-  {
-   "titre": "Sénégal : Les démarches de visa pèsent lourdement sur le budget des familles",
-   "source": "Medi1 News",
-   "lien": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yZWpoS1d1NWtoRFQ2U3U0REhjZ3FVdldWTWZoaVhxZGdrUDgtcWpzUmFlRGRxbHBqUk5XTHlXd0N2MmZxRXRjbmxKc3dWZ1dJRXZUX1l1bFlVYi03?oc=5",
-   "date": "2026-12-09T07:37:00+00:00",
-   "secteur": "politique"
-  },
-  {
-   "titre": "Sénégal : après une saisie de 300 kg à Mbodiène, 227 kg de chanvre indien interceptés à Nianing",
-   "source": "Mali Actu",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaEFOd3k2R0NaRFBMQUpFbjZPMW1WUXZRdWpZMExyUFN5R0E4ZXFRMUQ0U3RPUExYWllydElOYUxyOGNjLVBTVWxPNFBLeFNYdm5TU0hjX1VXZEFrU2tRMzlJTFgxMTJXSTRFQ3dEemtWaEVNTkJPdUlwWTUzOEJHWDhMSkE1bUpSMElVeG9aeWhNVGtoVHNXZkJUVlVVMjQ4QWVia21XcDVHQWhtNHRCWkhTbWXSAbwBQVVfeXFMTlBzSzg1S1RfU3lXMGRkeTJzUlRVWFE0LTJIcmhma3VSSFNYb1RsV0RfdndBeGlRbEV6M0xYNTZTMGplMm9NWmtCdnJpRWlBWFpEZG5lckQ1aF9fQjR5aHdCUnpSZElyelRxbURTRHJ6ZDhsMUZQeGpDaHRkSjhWcFo5TUV6U3JBX25wbUE2Y0JnRmZhTy1GV0lqUC1UdGJ4MGMzZFVfM0pVMGYtLXdoM2dOVjQ5cHJ1WlpFZXU?oc=5",
-   "date": "2026-12-09T06:57:28+00:00",
-   "secteur": "agri"
-  },
-  {
-   "titre": "La Matinale Senego : Ahloul Khidmah mobilise, Mountakha aide, Diomaye négocie",
-   "source": "Senego.com",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcV9MMUlMR2drOWQ4a1BRdDhJRktqQ1pJS3VRd0UyT3dZY2RPRm5WVnBXanF0YW1xNjg2Q0NPZ2p4M1o4S3NFcFZBell0SUhmRHhLZk9FcUhqRGpLT2xKZ1dKeVVPTVBKOWtZRFc0Zmx2bHVCTEN2Uk5TTTE3ZW0ycE5kTVlOZ2Rvbllnbmk4UVhyc3V4bFZRZWRtVkVnenR4dm5Ha01PR0s?oc=5",
-   "date": "2026-12-09T06:03:23+00:00",
-   "secteur": "finance"
-  },
-  {
-   "titre": "Le ministre Cheikh Niang reçoit le directeur général de JTA International Investment Holding",
-   "source": "Leral.net",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTDhKWUMtalpaTVgyT1dJVlZhd2NFX25EY0VkekpETjU1ZjhiVzU2NUZsc1RfNEQ2NGFjRFo3NXhoRmdsbEFyX3UtY2dhZ3JmY01sZjJiQXZEd0pKSV9Ua0hnckxTeDU1bU4yVG43ZDdPYklhMkxMcEhxdHFHTUtXZ3F1YjBYcmF5R2RzT2FodkZQOC1iT05lZFlNTFdPdGphTTlaSUJvSDhZalNOU0lwb2U3X3ZMQ2JsSDRvWXdBMGZiS1IxZUE?oc=5",
-   "date": "2026-12-09T06:00:00+00:00",
-   "secteur": "invest"
-  },
-  {
-   "titre": "Le Sénégal signe un accord de siège avec l'ONG Alfityanu Humanitaire International",
-   "source": "Leral.net",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTm83X2xJQXBObDNtdEpTLTJVaEtrU2UwSFFNT0d1ZG90S3dCblEyal9aU0lEdTU2VkM3TG9ENkROOFpFRm8yTzNubmtiNEtQdWhQMFg1QWUxakpJX2o3c3RHOHBLd2xzTGxPMUxBaU1wd0ZVLVdjUGNQaVRCM0ZueXQtRHpFTlp4dHA0Qjd5ZW5Fa3F2aGlmSnh2cjBCTW5oQjZiaFc4YW1uUVA5Qm9YMkVleGl1N19y?oc=5",
-   "date": "2026-12-09T06:00:00+00:00",
-   "secteur": "invest"
-  },
-  {
-   "titre": "Tribunal de Commerce Hors Classe de Dakar – audience : Banque pour le Commerce parmi les 138 dossiers",
-   "source": "Leral.net",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOWJVUnU3Wjc0S3loTVp4WmdjRHNJT0hzei0ySHEzLXl0MnpEREhFVC1IanJZT1BjZXVhcUJNWmpBODhqZW9YR2JRY0k2eWhhanA2OVJ0X0pSa2hzTHA5dFQzRXJQNmRHdkIxcFI2OG1zbm0wTUFiTm83NHgxd2xtaDZONk5IeFpDYlBheWtNZ1p6WmtQQ2RsaDZseHBNd3dKTHVpYUFTZld4MzJqSS1WNVVfcUp0VkJxSXFuX19nbHpMbm4zeURzZU40QnI?oc=5",
-   "date": "2026-12-09T05:31:00+00:00",
-   "secteur": "finance"
-  },
-  {
-   "titre": "Équipe du Sénégal : matchs, résultats et effectif des Lions de la Teranga",
-   "source": "Afrik-Foot",
-   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZUWJnUldMRmlsNlRPNWFYVTN4bGJQWUdDcFpDZzhfSUg5Yy1WaDFDdXQ0MHpaNV9kcTZKZTJ6NkZFQzFvVjI0NTVLQVFnYjRuWjlN?oc=5",
-   "date": "2026-12-09T05:10:50+00:00",
-   "secteur": "energie"
-  },
-  {
-   "titre": "UMOA-Titres : Abidjan et Dakar captent 62 % des levées en 2026",
-   "source": "Africtelegraph",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ3c0RzQ3QjdFd0tYNTI1bGhfMkdNMTBDeWd4dk94MTAyWjF6eHFEV0k2SGowU05UTUt2bmVuZXBPSG9UQ3pHeGNFbWh4eURpNkZNWFgzSkhMZlJ0TlYxYUdYVW1XREhZaWJFdkN6bTBEdVB6ak8teG9rOUhnVmlLS3VNWDlfeW5LMDB5N0RoWVRiQzk0ZXc?oc=5",
-   "date": "2026-12-09T05:04:32+00:00",
-   "secteur": "finance",
-   "ia": true
-  },
-  {
-   "titre": "Télécoms : Sonatel annonce la prise de 35 % de Comium Gambie, la vente attend encore le feu vert de Banjul",
-   "source": "Africa News Agency",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSnZwaDA0ZEVEQ1hIMEJFUVdlSnVKcm1OMG9hOVVYcXZfMVByYnJ0aXU0bUlRbW5rQmg5NFdjQkg2bnRfQmd0cTRXYWNfbllPeFgyTGFMeVhVekpWd1NJcXRKSTZWdm1XQWw3SzgwSno2V0l3c25HQ2pxX19GQnc2czM4Z2w3V3BQSzRpWlk1dVc2MFA2bjRGdjl4REhFMmoyMkZFYTFPOUwzTG1MWGtITHdFSDJJLWZ4OU1XVU5hVDdEUURvRHpveFhnb2F4Zw?oc=5",
-   "date": "2026-12-09T04:03:46+00:00",
-   "secteur": "tech",
-   "ia": true
-  },
-  {
-   "titre": "Sénégal, les entreprises extractives déclarent plus de 10,8 milliards FCFA de dépenses sociales",
-   "source": "SenePlus",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUEktN21kNXFxM0p6ZWdJX3ZlWXk0X09XRlh2dno0MW1PVHdBV3lMSGxYUzZHc0I2RFozX3hxOFQzRmFBR2lQVVo1LWVfSjhCcjZxaktSNEFDU0FWR3Z4SFZPLTFRVHprTTRWR2RlRDBHWW1MRUFQdXZWOTV1ZzRvcE9xMkZ3SHpBLUQybWxjdjlJTUtTUDJISVNNUndFX191ZW52Q25vU2FBTXZJWGtuZ1NzRF9nUXla?oc=5",
-   "date": "2026-12-08T23:54:52+00:00",
-   "secteur": "energie",
-   "ia": true
-  },
-  {
-   "titre": "Abu Dhabi : Diomaye reçoit le vice-président de la Banque mondiale",
-   "source": "Xibaaru",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUW13Z2V1NUZ3TDZxbV9MdUZoRlROQmNkTGVsRG9pZVlaMExOaGtCcXVxSWlPU0tNT2pCaXJIdVlWNGlMZ0NUSGJFQm9vV3Q3eUdaSG9sWTNyNlF4SVB1bVpiQ3FrVFpER1BDV09ka1hwcWp0UGJYS1hSdThyRDZLVHVsQUkxUWVwcTBqTXJXZXBOZw?oc=5",
-   "date": "2026-12-08T23:49:40+00:00",
-   "secteur": "politique",
-   "ia": true
-  },
-  {
-   "titre": "Sénégal : Sangomar a exporté 2,95 millions de barils de pétrole en novembre",
-   "source": "BENIN WEB TV",
-   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaVFRazhqd1ZOWXFMX1NkRVpwUzBQM3dpT3lhNEVHRzJNaFkxempwMVlvRTg3WXprV0VJdURPeFRpNkpFbk5raTNWb0h6aFNjSjk5Sl9rMUptSktiV1JaQmVPb3llbi1ldl9WUVcxYndtN00xVnBqZTdhUlpPektPMA?oc=5",
-   "date": "2026-12-08T23:38:10+00:00",
-   "secteur": "energie",
-   "ia": true
-  },
-  {
-   "titre": "Thiès : trois personnes visées après l’effondrement meurtrier d’un immeuble construit sans autorisation complète",
-   "source": "Leral.net",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdGRlVGFNSnZGeV9IYl9HcEl6MHkyNmFOUVJIZzNCLWxsRnpQSWthUzF5Zl84em5Ub2dKQVFYZ250RzFBQkN5R3ZDUGtWRWJZVllUYXJYS2toTjlqS2l2Vl9tcWFPREN5Wnh2TDVKc3VCWjlWaUhheFpWb3B0VUVzVUdwQ3JqR3Rfb3kwVnRMelkzcmI0MTJ0QkJReURja2hkT2FXWDFSYi1jTmFhNEo1Y0h1SnZHLTVnbWZ4S3RnWVB6SEdjZDdxaGdEaGJZOVAzYnlzUDRnNzUyaWNwRWc?oc=5",
-   "date": "2026-12-08T23:07:00+00:00",
-   "secteur": "infra",
-   "ia": true
-  },
-  {
-   "titre": "Abu Dhabi : Diomaye Faye reçoit le PDG de Planet One autour du projet d’exploitation du fer de la Falémé",
-   "source": "Senego.com",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSUgwSTl3TmV1Q0lUNWNzY0E3aHJZenNMM1hCVTljTXY4MUlqazB2VG1QSndIN3M0SW1SZEhaTllvMVBMdUNZaGhHUml3dnRFZXhjX0JEelhhRVBPQXhDR0xYdk9MeWd2b2Y2WUU4QUJoajJiZ19teHZjOUpVdE5OeG45VkU0QkExZS0wOVJyUHhWQ1dndDFLbGZrejBQU3FLUGZwS0hTdlZlQVhmeTJ6LXhiX0pMaFlMYVVMcFltSEVFNzBVMFZ2S0FXMU9UUQ?oc=5",
-   "date": "2026-12-08T22:03:36+00:00",
-   "secteur": "invest"
-  },
-  {
-   "titre": "Nos partenaires en Afrique de l'Ouest",
-   "source": "dw.com",
-   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5pZHNhYWswOWkzQkhWejZCRWt5SWFCQnA2aFAxVVVUSGx5bzhkNGlER2M1WHJLeTJaT3ZtVkRRbGgyamVyaWtocnhJSF9VcFdtVGZGdTBpTWlXT1ZxbzF1VE9QMDdIVUFLWFNvU2hCcnN3SXIybTBxZ9IBeEFVX3lxTE1kSWl6NU41TEJqSzZDVXV3ZzAwV0ljek9ETGE0SzV1UHdPUjFkQVFLa0wwZ3M2dFM5eTF2eldXY3FLdllYX3RfMVBja2c0b0NqVHBHUWtlQklaR0NtZm9rTEZhc213OUNjMEdsYlhnTGlBOEoxdzBnRA?oc=5",
-   "date": "2026-12-08T22:03:15+00:00",
-   "secteur": "infra"
-  },
-  {
-   "titre": "Abu Dhabi : Bassirou Diomaye Faye reçoit le PDG du Groupe Planet One autour du projet d'exploitation du fer de la Falémé",
-   "source": "Pressafrik",
-   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZFk5R2o0Z1VQa1BxRjR4MnRvMkU4b0lSb0hQQWthbFZvakZsN2JsWkhjc0Nub1BEWHJuYTN2ZE5YbXB6eV9KZ3hnb3pXTmxrdlJIaUZHQm9hNG5QMXd4N1pEZzctODNlWDRTLUtLV042Um1nd2s3Yy1JeVVYQUR5LU50dVRvb3d2Uk1zQVpUREJQUUxkZDkwTzJZcHQ2YjFoQ2gxYS1XX0VzMjg5dUhBUXkyWTJXelhGWE9qLWlvTWU0d1hISnIxSnNSS2UzcUgza3o2UzI2S3JxNUdnTzdpRkFFS3h3dnF6X3cycnNOSQ?oc=5",
-   "date": "2026-12-08T21:37:00+00:00",
-   "secteur": "energie",
-   "ia": true
-  },
-  {
-   "titre": "Commercialisation des récoltes d’arachide : des visites du directeur général de la SONACOS dans trois régions",
-   "source": "APS.sn",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQX09lOERRQS1RSlRvNm9jaVZkY0RiN1RSWjVWVnlmdE1wS255YkptdVpqUmkybndCVzUxc2tEV2pIbWl1amVJSjIzdTNGSFhKaGRSVjk3LWhSa180MndGVFJQVDV2T0lySzd4eGRYRzhsVHFqaTBFOXU1TmhKbUlEMFBjMDluUjJpc082dTQ5LWNHQk1DS2R6cVV1QkpRcWIxUEJNT3BzWW9Odm5uSUpWSjNkTkE0YzdwZEQ3QnVFZw?oc=5",
-   "date": "2026-12-08T21:24:00+00:00",
-   "secteur": "agri",
-   "ia": true
-  },
-  {
-   "titre": "Pr Amsatou Sow Sidibé et le Premier ministre Alhaminou Lo échangent sur le Prix national des Droits de l’Homme",
-   "source": "APS.sn",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQldTN2gxTFctREJkdVplTDFSS091Wm0tWTliazZ4VDl0QjBhZUFIMk9CZUlsVDduVnVFUmk3UW9JQUgwY01aeGlJU1liS05CZHhZdEYyc3A0T3lGMEdpbFVRdnBOSHpEQmF3cGQ0VU9hSDFYRGNqUHp3LS05UkViOVNmTE5fT0xtRjMtTnlMeGI1Mms0WE0yWDhRU0VzbVVoS2ptQ1RxeFJmRlRjdnFVc1Zkb2h6a1ZQblBLNlh4bVNaaGM?oc=5",
-   "date": "2026-12-08T20:55:00+00:00",
-   "secteur": "invest"
-  },
-  {
-   "titre": "Coopération Sénégal et Banque mondiale : Bassirou Diomaye Faye et Ousmane Diagana font le point à Abu Dhabi",
-   "source": "Pressafrik",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSjZNTjJLVEN6aHQ4MzRydC1zcnpVUGI4SF92elFUMERMSzN6eWcxT2ZORXNiN2lGZnNRa3ZmTkNvb2xVRnl5TGpVZ3R6ZnhaZWV3QXFFSUNoZm1vN0NwUUU5NF92SGlYUVJWY3l1c1RpMW9xTUp1YzN0SFNWM1ZKVm9kWnY4Smg2Mlh4NWRDWmJOTWo2M0RTcmZ4aUlMcE95c0QzZlgwbWxGOVVuVXBwcmJ1YVp0Yll3N0ZhYzJmM1JuLVQ3cTdyMnlDWlU1WVJlNE9hRE03QWJ0TUNaOFE?oc=5",
-   "date": "2026-12-08T20:31:00+00:00",
-   "secteur": "politique",
-   "ia": true
-  },
-  {
-   "titre": "Usine des Mamelles : la CAP de l’APR réclame la continuité de l’État",
-   "source": "Senego.com",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYnVPV0ctdVhvOTBKcmY1WDRDeFVQMkx3RV9wby1lcGNrQy1XZGxoaVFiWjBjNzgtNXlrc2hHT0JCdlNWY0syOUtOYkxOd3RoalBxdEFHVE1OTWZER01RNDcyOW0wQmxsOG5rOGJzRUFlS1lYZkh6U3FpcmpyU1IzX1gzVm1oQmdXSlZYeW96dnZsSUdKTG1JSzEyRUE?oc=5",
-   "date": "2026-12-08T20:15:02+00:00",
-   "secteur": "infra",
-   "ia": true
-  },
-  {
-   "titre": "Sénégal | Eau : Bassirou Diomaye Faye veut transformer les engagements d’Abu Dhabi en projets financés",
-   "source": "Afrimag",
-   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BRU1Vbk81MUQyeDRvWFNWTnptc2R1el91WVQxaHVIYmQzODhaaXI4d29yY2pJb3M3RmRCZDhBVUNJOHZVV09DaGNBVHgwb2VqUG9JbkNkdmtrRFNyX3R0VmhlNWxrc3NKb0Z3dA?oc=5",
-   "date": "2026-12-08T20:13:15+00:00",
-   "secteur": "infra",
-   "ia": true
-  },
-  {
-   "titre": "Usine de dessalement des Mamelles : l’APR revendique l’héritage de Macky Sall et interpelle le régime actuel",
-   "source": "Xibaaru",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTFU4all1ankzRHlsblhXZmMwcTJLaDRPNE5DUm5RTjItY3B2VEc1QjRnWEJ3MGlXNkVxdm5FTEVlS1AzM1pITVRlTmFpaGE4ektSOWJiSFNXdFdiWlJzaU9Qb0VzamdUd2FkMm1ZbDJ3RHdDX2hDU3RxSkVoT25qYm4zRm43ajRicjU4QURtNUZiSU53ck5HZWNpZXR6ODJvSTkzVnFtcmNqUDFHY3JMVldzaHl5OEJBN013VkVZX282UW9yWE13?oc=5",
-   "date": "2026-12-08T20:08:54+00:00",
-   "secteur": "infra",
-   "ia": true
-  },
-  {
-   "titre": "Inauguration de l'usine des Mamelles : La CAP de l’APR rappelle l'origine du projet et réclame la continuité de l'État",
-   "source": "DAKARACTU.COM",
-   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOY2dhQ1ZBdWRKUG9rSGFLVUtGV3Bydk5sZmp4UWprYmY2MHFlSERDb21DQTN4Mk9IOHRTS0ExcW0zc01fSzhmT2pUMjB3ODZOTGstQXRFQ09lV2UtM2gzUFdDWkVWNzBiQlA2UGNrWEcyVWdXV2M5NkhrWFRRdjNRN1k3ZzNGQXJ2N01yYUt5dXBFTURxb2ZEZ0hxOVlEci1RS011bDRvX2RiMjl3NFVzOHp0NHB1R0RraWlvaXBneW9ucVBmTm5wZHF6RzAzd1JTdC1mcXZSU05RZ2k2RFNUZTlSQ2NqR21xWXRB?oc=5",
-   "date": "2026-12-08T19:48:00+00:00",
-   "secteur": "infra",
-   "ia": true
-  },
-  {
-   "titre": "Bassirou Diomaye Faye reçoit le vice-président de la Banque mondiale à Abu Dhabi",
-   "source": "APS.sn",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMkhfTkZNcFdoT3JzbXpIekRoTGVDVDd6OHkxRGhYdUM1OE5oSWJ1NU84T3hxNHVSbVlDTHp4VmNqU2VveFpGbEJ5dGpWZ25nYnJDeEdsNnpUYmR0N04xUl9BTEN0MHdFanlSWXh0RjZKOWZnWl9keWhyN2RBUFlXTWswaVBRUy1tdFFFWG1kQldKWkJMWms0SF91dTM?oc=5",
-   "date": "2026-12-08T19:32:00+00:00",
-   "secteur": "politique",
-   "ia": true
-  },
-  {
-   "titre": "La fortification du mil et du sorgho, une nouvelle piste contre les carences en micronutriments (nutritionniste)",
-   "source": "APS.sn",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbkNTLXc5MFE2R0lBWnlvVkJjWThxdVoyWnhwSVJTTXFnb3pfVzBiOHd6T053MmpkdHBzWlNJMW5mM0pPR3l1UU5JbEhXZUNtclRNWkZzMmZnSm52ZUNKcTBUd3ozbjZxX2RTQnNhdXJuSkl5a281QWpyWHVfWS1oQlBBMEVWTHdab2hacGdfV1lpbUp0a0ZodlhqLXpPUFJVTm02NXJQUVQzUnBoTENCNUgtVmdscmEwMjZmU3haeE0tLTQ?oc=5",
-   "date": "2026-12-08T19:07:00+00:00",
-   "secteur": "agri",
-   "ia": true
-  },
-  {
-   "titre": "Anacarde au Sénégal : 71 500 exploitations familiales estimées en 2026",
-   "source": "Senego.com",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVTRlS1RlUEJiVnJrYkpZcERTZEhpRm1CZm9KclVHbHFvUnZ4NnZIY2U4S2liX0lZWV9KRzhyNzNfMFZObUNTaUk5b1kwSHBwN3RGTEEzeWhySl9UOFdsUU1PWW9Wcm0zbjFUN3V3MDNRUkZkMnl6SkFuemswMGVzYUFzOWtuVzQ4OVJQb3JndHdLZFhHSGUySE5EQXVRZkMxWHc?oc=5",
-   "date": "2026-12-08T18:53:00+00:00",
-   "secteur": "agri",
-   "ia": true
-  },
-  {
-   "titre": "UMOA-Titres : 11 400 milliards de FCFA levés depuis janvier, la Côte d’Ivoire et le Sénégal en concentrent 62",
-   "source": "Financial Afrik",
-   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWlpXY3lSWmJ2UUNKMWdSeDIwYU1NaGZMS3lHMnBCWFY5bDVWZExXcVFNczVwSlQ0dmNhV3JIQ09qZXZoeERwdUlCc3lnR0JoUElCaUNxZjNNRWYwMDF6YzBJcHE2S0hJU1ZwZkhRN0NHalozREd6YWd3ekxYRmZ5Qko5TmxYNVNoSjJPZEJaU3lCcGlqdXFwZWhjNmJvVkgxX3dLR28tZWYzMzBNbXp2Sm9ROTJmRWFLYVV0Q1p3RDktbjdwODBYNXh6ZExKaW0zOW5LVUJsanpQZmtDTzJwVUF3?oc=5",
-   "date": "2026-12-08T18:45:46+00:00",
-   "secteur": "finance",
-   "ia": true
-  },
-  {
-   "titre": "Le poids de la dette atteint jusqu'aux tontines",
-   "source": "SenePlus",
-   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQakZEdmU3STBYaS10Q2Q0MXpRMkJ1R1ZXOEg0djNlQUJoMXpCa1kxZ0tPM3N3bzZNRUQ2YjI5bnVaZWMtUVNEbHhLZHp4ZkZTcmlaR1FxMTZEMnllOFpMdHFaNjhPMXBLZ0pYOVZBdnRLUHJvS3BHT3h3Y1c5UTN0QXpQbFJHdw?oc=5",
-   "date": "2026-12-08T18:38:46+00:00",
-   "secteur": "finance",
-   "ia": true
-  },
-  {
-   "titre": "Pêche au Sénégal : l’ISRA monte au créneau et défend le CRODT face aux accusations de faux rapport scientifique",
-   "source": "VivAfrik",
-   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPSnNHQkY5bEVGU1U3WnJYdm9YNFJJUkRkTXBlcFROMzloWUZwVjViTzVtamNXa1pDV3dLTHBLVTJ2M2ZtdmlUUTFsbjRSd1FkN0hUMVg0SmNleENld1VYMFE5LVBHa2dtaTY5ZUhveEZfdnV2bVBUWEtibFNkUmJsNkJKNGtUMThpV0FJM2c0bGlpT2lyVTVfREpYb2UyY1VHclJuWmctcW1rOWlqUFN4VlFkamY2enp2UFk0YjNKd2V6ZUR0eE1nbkNpMTNhQmZOemI2WXg1Y09scmkwbUt0VW5rZHBndFlBdVVWdQ?oc=5",
-   "date": "2026-12-08T18:23:24+00:00",
-   "secteur": "agri",
-   "ia": true
-  },
-  {
-   "titre": "Après l'inauguration de l'usine des Mamelles, la CAP dénonce l'occultation de la paternité des projets du PSE",
-   "source": "Seneweb",
-   "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQdWZVR0E1OUwxdlBXNHY0UDl6YjR3aHpWdnFNV1dzUE5zT0phaTIyRl9uN1dSQkdTRUwxcmVhNnBWQnNuWWU3UUFMUVhvd2lJMzZ1elFVUE5YdWhPUWJ5SWNrOFVzRDExelM3OHkyMHk2bEhoVkNTR0hEeW1raTVsbFRMa19mY3I1dDRDYWRmQTQ4VUg1ZkNiaXo5ZHBPZmtTbkRNcWsxT1VINUViaHFDb0ZOOWtKcEZJTlJ4QWdQckFpR2lDaU9xdkZaOHFrYlVlWjY3ZGJKVkhXYkotZWJKYmFiOFNvdnZ6eWJRXzJ2MTBFeXh0aV84?oc=5",
-   "date": "2026-12-08T17:12:54+00:00",
-   "secteur": "invest"
-  },
-  {
-   "titre": "Titres fonciers, hypothèques et guichet unique : les enjeux économiques de la nouvelle administration des terres au Sénégal",
-   "source": "Seneweb",
-   "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOd1ZtV183cjBGSnh6cVgza3dNaUE2VnJua1NiSkgzUVZya2k3a3RCcTljVzg1b09WaGs1MW8xbEFzWXNiTklybTRZLWt6eG9ZWGdRbTZDQ0R1UDI3OFNLdDMwTTFSM2RBeExzMVE0bVFFMkhQeWI0UmlySnlMdkJGNy0yb0tGd3lTc3ZkOWFNNm0zbHVvU24yYkRYc0Yya2JJWnk4dDYxOGJjcHJTUnY5dGJuanZ3V2l4TlBWcTBhUmlwY0JpWDdQVG5YdjdwTXo3R2Z0YmlYS3ZOU3BCd1huX1NhR0RNY1Fjc2tRRGIwYklGTUFvRTRzSVd1eEdSTmxfZUxFRlhqUUd4QQ?oc=5",
-   "date": "2026-12-08T17:02:24+00:00",
-   "secteur": "infra",
-   "ia": true
-  },
-  {
-   "titre": "Mondial U17 : le Sénégal s’impose face au Mali et se hisse en demi-finales",
-   "source": "Dakar92",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV0w2VGhMLUc2Y3RlNkkzOEMxQVdqRXhlTnBaSXpxeXRzenlPV0QwU1RZQkp5UFUyVllZMGs1T1R6NE5ydERSTmNPRlFVZmtlMXB2aWU1VnNKeGZQREJzU0QwN0txa0NLSVNSMVotNk5LUkFTNFVMTl9LcDBvaWxmS2E1OWV5M1FLWXBjSHVrVUtnZVhrdHVF?oc=5",
-   "date": "2026-12-08T16:57:49+00:00",
-   "secteur": "tech"
-  },
-  {
-   "titre": "Développer des technologies maritimes intelligentes en s'appuyant sur un écosystème océanique sain.",
-   "source": "Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOFNmYno4NkZVakZEYlZackNyeUVpdy05QnhRdWx2MmIxbUE0Q0czakxsaEd5QllsaXR3Wm5FMm8wbFgxNTNZMGNrZlQxRDI4c1N3VHBBTVU0WXpKeG03eEVPODJXMFNMS3gxZ3J0czczXy1RZE1GUnJDcFdHaExWYzZEUGFjT09zbWFmNE0zcTFSR2h1dUkzNXdmeXhSZHJ2c19JcEd3?oc=5",
-   "date": "2026-12-08T16:57:33+00:00",
-   "secteur": "agri"
-  },
-  {
-   "titre": "SÉNÉGAL–ONU : UN PARTENARIAT RENFORCÉ POUR UNE DIPLOMATIE DE DIALOGUE ET L’ACCÈS UNIVERSEL À L’EAU",
-   "source": "RADIO TELEVISION SENEGALAISE",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVERGZ3RjTlJXSzZULThCNm02WlBlYU80RHkyeWNxMEFSQm9QNlFua0dyblFPZGFoaHk5Tm9nLVR2ZV9MdzRoQXpYXzVJbzFrRjhkYkt2S1FmSlNzTG5vTlBXOGJlWU5vb0pzM2VWZlIteFItSDlYQk9TU2FRTHhQaDZqYU1YV3prNk1EVEFNZHp5ekEwc1dHZDlaNlRNR2xOdmN0U1JsbzBjbUhmSC04MUxZYmV1SlNGTGE1cXhoTDFZWWRxZm40b3RyaHFuSm0zTTNRUDF3?oc=5",
-   "date": "2026-12-08T16:42:30+00:00",
-   "secteur": "politique",
-   "ia": true
-  },
-  {
-   "titre": "Connect-AMO : l'ICAMO numérise les échanges de l'AMO",
-   "source": "Socialnetlink",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZnpXUGNiRGlVcmd4eGNiVE9CRk84RHI0cGQzTUp5em55b1RxeUJzekdoUHVHazlKT1BlS1VqNmRTU0RCU3V2VjB2aGtUUE1zc1hxQ2RTSHBQLVVnLURuX0Y4Ym1LTnJCUXdrVzFEU1lJWUozVUdFd0FPNlZTNkRWQmFHc2sydjNqdjJmTzVrSzRvclU?oc=5",
-   "date": "2026-12-08T15:52:09+00:00",
-   "secteur": "tech",
-   "ia": true
-  },
-  {
-   "titre": "BRVM : Solibra soutient un marché en quête d'élan",
-   "source": "Sika Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZHhDLWRmU0FjZldHZ0pfM1BMSTY1VHVUWVA4Q0JXWmFoY3QwbWJyNjVPc2tOYW0wYlBObzlMU0RyT2ZmZGNXTzVpcVREbi1nVE5zNUlHNTR3eXNvbVFFd0RsWDdJZVdIdTF2VC1Wa3hwdnB2RlN0TU9ueUxmNG1HbUswZS1JUlRwcHFfY21hSjJnWTg?oc=5",
-   "date": "2026-12-08T15:39:03+00:00",
-   "secteur": "finance",
-   "ia": true
-  },
-  {
-   "titre": "Télécommunications : Sonatel renforce sa présence en Gambie",
-   "source": "Xalima",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNT3ZBdDEyRko4aWdUQWI0cFNyVV9Ed3dQZHdtQ2NKUmxGMEdTdDFJMmNoaDBWcGRXQzgyU3BwUkxudjZjWEg1WXBlTmdlUkUtRWxjMFJwMEd0VWRoUmRGYmpJNnNmRTBTMGJwVlluek5xX3RtaFdlQTJycnRZRTVnMFdyRXdJRVpVcXk0VDMwWnMyM2lt?oc=5",
-   "date": "2026-12-08T15:27:30+00:00",
-   "secteur": "tech",
-   "ia": true
-  },
-  {
-   "titre": "Télécoms : Sonatel acquiert 35 % de Comium Gambia et vise une prise de contrôle intégrale",
-   "source": "Financial Afrik",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWVd6MXQtUFZ5aXVEQ25BaDFsSC0wVkh4ekI0bHlicXU3ay1JbUFablZiRS1RLWwxYm1jTDFEQXlGNnlJZ1N3bkZrakF5ZmFCczBNcDBpMk5DTUNaR1U2RTRsemg3a2xwVGpEcnRsaVNBUkxlYzl3OXVhNXk2ZFE5eVZhbmxaSmh1YVlKb0NYX1l5OExWWnJldlBoZUVZY0RiUUk5YXIwckdFVWx5Q19aMWFmbTBGcUcwQmFGdms5TERJSzlSYWZZ?oc=5",
-   "date": "2026-12-08T15:04:05+00:00",
-   "secteur": "tech",
-   "ia": true
-  },
-  {
-   "titre": "Télécoms : Sonatel cible le marché gambien à travers l'opérateur local Comium",
-   "source": "AGENCE ECOFIN",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQN0Z0ZFlIWUJ2cE5OcXFsUlFlUHBFMmNWNWQ0RDNiRC1UVEFGbHF5SlAtWHdDQS1JemhBRWRhZEo1Z1JBNE84VDc5blpvbUNZR0RzQURaRFYxbmdmV2hqZjBSLWJiODRNSVRpdUJPcU5XT1k0WExQUzNVaTVEU1ZkUGNPLTQyTTFOV2NZZG9qS0lqYXpHcWt1N3pOQ2Utc09Yb0JpUWRteF9mVF9PVVpWVmR1NHdjWVptQV9QRVNqRnpSUzVEMElZZ21qTUZJMUtDcmc?oc=5",
-   "date": "2026-12-08T15:00:00+00:00",
-   "secteur": "tech",
-   "ia": true
-  },
-  {
-   "titre": "Budget bloqué, dissolution de l’Assemblée et FMI : Serigne Ndiaye décrypte les enjeux institutionnels et économiques du Sénégal",
-   "source": "SANSLIMITESN.COM",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRi00N2ZYZHptX0JPOXdOTDJ1YzdDZjlEREZMWVIzcDhZb1RVNXg2dVJpZ0VReTQzdTU2YWJPVDRkM2RuT1Y4N3h2WkRFdW9OekRxX01sUmFZVDZRTVVfRHpMRDdoOTUzWFhHdnF4U091OTZXZXJCdTNNd1N3N2k4TDVmWGtoeG5tUWV5Z1VDZHQ0SHpsLWUyTl90X0xXNGNLZm1fMXBqa20zUmtURzdQMEwxaUZpMHB4dFl0VElXOG9zRDRidFU4MXNXSm9IdXVqdlRwdEl0ZWEtd2J1UW5iYk1aZw?oc=5",
-   "date": "2026-12-08T14:42:49+00:00",
-   "secteur": "politique",
-   "ia": true
-  },
-  {
-   "titre": "Industries extractives : les paiements effectués par les entreprises s’élèvent à 893,44 milliards de francs CFA en 2025, selon le CN-ITIE",
-   "source": "APS.sn",
-   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbnBPRGNGazJVNlNpZFdaNEdyVmMweHA2dmd1LVNDS1U3YVJPLVhaRkZaLTE4WmFnTnR3SGZtS3hoODAxbWpFdjVkWW53RzhFaWRwMkUtYS14d05mTVo2LUtPSGozTWllTzVBSEx5ZmpaajlVLThXTmhJMER3eU4zQ1U4aFNHUFk0elk1YURoREFaNkxCOWJJbWFnVmtzV2gyNkFhakVUZDNvSi1ubXJabFpMOGRWWno4Ny1aMWRIaXljNlJUQUgzUW9ZbDZfUVF2eUhhdjF4eUdYSjJkQm91WFVR?oc=5",
-   "date": "2026-12-08T14:42:00+00:00",
-   "secteur": "energie",
-   "ia": true
-  },
-  {
-   "titre": "“Agir ici et maintenant” ou subir la révolte",
-   "source": "Enqueteplus",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQY0V2dXRvTGZhZGh6LUQ4eGZfcUsyVTJiemZQeFBfbElSbWs4T19Od0tFdEZ5aUlZQlJpQUpGVmJyT2RkSU55RzZKZHlpQnNUY1N3WXBDT3YzQzlEWkxCVU1HSXhldi1LejFfTVBBZ0tpNUNBcFBiTVc4VjZHVmVrY1JQX2lZYjE3eTVTa1I2YkkzZDltUWMtMGtsSS1tXzZmNXhWcEFSY1c5NWN5aVR0NTlUb1JoUnl4b1p1aFI4bEJZNkRUOHpXV1dsX2dTYlpCSzMtel83cUlTSFJOVVQtbWxYLVo?oc=5",
-   "date": "2026-12-08T14:28:00+00:00",
-   "secteur": "politique",
-   "ia": true
-  },
-  {
-   "titre": "Trafic aérien au Sénégal : près de 2,3 millions de passagers à l'AIBD en neuf mois – Au Sénégal, le cœur du Sénégal",
-   "source": "au-senegal.com",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRkdXTllUM0NhQXFXNEpVZFZ3Q3U2QkNJWFhHR3RlMHl3R0FHY2RPbS12TElydW1SYXNtczVCcGVOV3V2RmlZTEw4ZnFEZXNXdGJxSVdkd0NQSEZUMC1NZFNoNjdBT0ZIVTdfU2E1dnFnQ01McG1NNkdfa2lwMHpJTDhyVy1rVDlWaThYbWpOUUxKTV9xZndadVVKYkxjNHlBLW92T0VRd1dKQWFrVHN5VWIydDFDQ2I5dEE?oc=5",
-   "date": "2026-12-08T14:22:53+00:00",
-   "secteur": "infra",
-   "ia": true
-  },
-  {
-   "titre": "Diamniadio : AMCO fabrique des compteurs électriques, crée des emplois et mise sur le savoir-faire sénégalais",
-   "source": "Senego.com",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV05kX2twUHBzYjRySUpnaW5SNEhrM25DZXMxYVBHcUx1Y2pCSGdQUFBHaWRZRHc1SjlOT0F3X0RwTW0yZ1poY3dlbHMyNnNkMmd3cTVoNFdHZlJIVHZJUTlOUGE5bGRNcmJEbTVSSTN0Zkk0S1RNOG1kNjdIY1hvcVZ5a1pnMDNOcUh1M2pKdzd0N20yQjYxcUhJVEhyUDNEcG0wSDdWdW5vOVlOa0JJN2hPTXQ3SGxCZ2N4MEl2SnNDcDVxbkdaTHhYcWFDYllvVUZsNA?oc=5",
-   "date": "2026-12-08T14:15:54+00:00",
-   "secteur": "invest",
-   "ia": true
-  },
-  {
-   "titre": "Sonatel entre à hauteur de 35 % dans le capital de Comium en Gambie",
-   "source": "Africtelegraph",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORVVXOHppWXFFUVVwdHAwOTA5ZWtlcFFPQlhoaFVFX2ViakFjbUV0TWZoMzY4Z0xvM08zbzF2OGRJSE1POE0xb19GWkVxZk1KUG9pcGhrOTYyWGFsSVNxenJfZEdIenhaTTIxMVdienhvX213UFNieWxIeWRNMTRNX0JSaHpkeU5oYXB4WlBjNm1tSjRtQWNHSjB0ZDBXX3c?oc=5",
-   "date": "2026-12-08T14:09:32+00:00",
-   "secteur": "tech",
-   "ia": true
-  },
-  {
-   "titre": "Zambie : vers un règlement du contentieux bancaire de 40 millions de dollars entre BONI et la Banque centrale",
-   "source": "Financial Afrik",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNTZqenZMVFJ0dHJyWl9uMmpKaWIzZnFiXzV5U19FWkVHTERnWUl0T0lNdjVzLWVVdy1xQ2NFSG4yYWtxLVdnNVVpbjc3U0RMUWVDWWU3NVlmbjVqR3RmeVh5NjBJMDQ2ODZsd3p1WVJXdTZOYVJIUU5vSjdDLUF2R25KeEdUd0N0T2pRYkl4X0ZBQVItTXBnTW01amw1d1VyOUtqT0lfOVozNWRqRE9CVzUwM3J6N2hPQVJMSG9ZY2RMZ0xMZTBOVk10WjB2RGkxWk5xRHo4UTNVbi1XeVlTUS15SkQ?oc=5",
-   "date": "2026-12-08T13:38:35+00:00",
-   "secteur": "finance",
-   "ia": true
-  },
-  {
-   "titre": "Diamniadio : Amco mise sur le savoir-faire sénégalais pour conquérir le marché ouest-africain",
-   "source": "Leral.net",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaldEOTc1UGRMcVZhMUpkeU9wZ051eDROa2ljUl9Ld21pTUtUQlBfSTZ1cG9xQWloZTRMOHVTSXpwQ1ZjZndnU3N5OHlqNDRCRkJudVVWRWphQjhtay16RHN0Z1ViQUQ0SEFsMHVzSHdMUHhXMDNDWmUxeGxIcVFQMWhLZmdlY1gwNmdXdm5OSU5tSGpyX3ZRWnNqdW1oTVJKRU8zazZva0wxVF85ak15ZUc1WTBVM0djZzRWZTNKWS15c1VY?oc=5",
-   "date": "2026-12-08T13:34:00+00:00",
-   "secteur": "invest",
-   "ia": true
-  },
-  {
-   "titre": "Grève aux Impôts et Domaines : plus de 32 milliards FCFA de pertes potentielles par semaine",
-   "source": "Senegal Direct",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYlBRem9IbFc3Sy1nU1FvdzhmZ0JQOHAzNUJzQW53RmU3cFk4ZjduZ3prNnlfRG9oS3Y1RUd3Tjh1cmczRnpaWkRKdnNrTUNIWUhSYWJsOE92QXdlOUN3NWVneTBweE9qUURjLWhKczEwaUxxNmo3blNvc2dxMExjZXJPOWpDUV9qNVZ1XzllUFR1bmE1SFRiT0RvOVlzME5ZQXVkU1RzN1B3SzlYY1ZGSjVuempQamM?oc=5",
-   "date": "2026-12-08T13:33:32+00:00",
-   "secteur": "politique",
-   "ia": true
   }
  ],
  "rejetes": [
   "a lucad le droit des affaires confronte aux defis du numerique",
-  "a ouakam diomaye faye adresse un salut appuye a abass fall",
   "a thies wally daan bat las pikine 21 au stade lat dior",
   "achraf hakimi investit dans des marques au maroc",
   "actualite du senegal lessentiel de ce vendredi 4 decembre 2026",
   "afrique diagna ndiaye artisan des joj de dakar 2026",
+  "ahmadou alhaminou lo appelle a une parfaite preparation de la commission mixte de cooperat",
   "ainsi se deroule la coupe du monde des moins de 17 ans lespagne se joue la finale contre l",
   "al seyni ndiaye sur la finale senegal maroc ce sera un match particulier donc on veut des ",
   "alioune tine critique le mythe de leldorado europeen vendu aux jeunes",
   "apix deux corps en decomposition decouverts sur la plage",
   "apres la bagarre avec sa thies siteu convoque par la federation de lutte",
-  "apres lofficialisation thiatou yoff fait volte face sur son combat face a mbaye gouye gui",
   "apres modou lo et balla gaye 2 que vaut lempereur siteu face au roi sa thies",
   "armor fc et le stade brestois une relation particuliere qui a de lavenir",
   "asse apres le nul a saint etienne nancy lance un serieux avertissement",
   "aston villa vs psg luis enrique sur ibrahim mbaye il a le potentiel pour jouer au plus hau",
   "au senegal un quartier de pecheurs entre deuil et colere apres le naufrage de migrants",
-  "aziz ndiaye sort du silence apres la bagarre entre sa thies et siteu",
   "bagarre au face a face avec siteu sa thies convoque par la federation senegalaise de lutte",
   "bagarre entre siteu et sa thies la premiere decision prise par la federation de lutte",
   "bagarre siteu sa thies ce que l on sait du face a face interrompu a un mois du combat roya",
@@ -1533,60 +1560,55 @@
   "ballon d or africain polemique autour d un vote pour achraf hakimi apres un dementi de you",
   "ballon dor africain 2026 apres le selectionneur de la libye hossam hassan affirme egalemen",
   "ballon dor africain 2026 le classement complet hakimi a ecrase la concurrence",
-  "ballon dor africain 2026 le top 5 du classement",
-  "ballon dor africain 2026 les votes enfin devoiles",
   "ballon dor africain 2026 quand la caf publiera t elle le classement et les details du vote",
   "ballon dor africain drogba envoie un message fort a mane",
   "ballon dor africain vieira vote sarr pas mane et hakimi lemporte",
+  "barcelone exclut pratiquement un transfert d erling haaland pour des raisons financieres",
   "bargny au senegal une ville meurtrie par l emigration clandestine",
+  "bayern munich bara sapoko ndiaye sur le depart",
   "beach soccer 7 5 face au maroc le senegal regne encore a saly",
-  "bou siteu ama dia du 25 decembre larene fete la lutte senegalaise",
   "caf awards 2026 scandalise le senegal reclame officiellement des comptes a la caf",
   "caf awards 2026 votes chauvins senegal zappe le maroc a t il manque de classe",
   "caf awards l erreur du votant senegalais",
   "caf awards les votes du ballon dor africain devoiles avec beaucoup de surprises",
   "can 2027 senegal pulls ahead after mozambiques defeat",
-  "can beach soccer 2026 4 equipes 2 tickets pour le mondial et une finale a aller chercher",
   "can beach soccer 2026 la caf reduit la capacite daccueil pour la finale senegal maroc",
   "can beach soccer 2026 le mozambique remporte le derby lusophone contre l angola 3 1 et emp",
   "can beach soccer 2026 le senegal sacre face au maroc 7 5 motsepe siffle",
   "can beach soccer 2026 patrice motsepe hue par le public senegalais a saly",
-  "can beach soccer 2026 suivez en direct la finale senegal maroc",
   "can beach soccer c est termine pour la demi finale entre le senegal et l angola",
-  "can le senegal inflige une nouvelle desillusion au maroc",
+  "ce que les partenaires et amis du senegal doivent savoir et pourquoi president faye doit d",
   "classement en direct",
   "cooperation militaire le senegal et le maroc trouvent un terrain dentente",
   "coupe du monde 2026 les resultats et le calendrier du 12 juin",
   "coupe du monde u17 heroique a 10 contre 11 le senegal renverse le mali et file en demi fin",
+  "coupe du monde u17 le senegal echoue si pres du but",
+  "coupe du monde u17 lespagne elimine le senegal aux tirs au but",
+  "de la rue aux joj lincroyable destin de mamadou sow gymnaste senegalais",
   "demantelement dun reseau de faux visas pour leurope au senegal une femme deferee devant le",
   "depuis lors ils attendent ce que dakar 2026 dit a varsovie",
+  "diop 2 si gris bordeaux opte pour la lutte je vais le battre a plate couture et sil opte p",
+  "diplomatie et rendez vous nationaux le programme charge de diomaye faye en decembre",
   "drames migratoires le cri dalarme du grand serigne de dakar nous ne pouvons pas nous habit",
   "encouragee par la profondeur de nos echanges carnet de route dune mission de la bad en mau",
-  "exclusivite senenews de la vente de drogue en pleine air a tivaouane peul a la decouverte ",
+  "express football coupe du monde u17 le senegal perd son demi finale face a lespagne apres ",
   "face a face sous tension siteu et sa thies attendus devant la federation de lutte",
-  "fo sir meuz uude official video",
-  "football apres le quasi carton plein du maroc sur les recompenses de la caf le senegal den",
   "football des irregularites dans les votes pour le ballon dor africain le selectionneur de ",
   "gris bordeaux 46 ans boy diop 2 ou la derniere chance",
   "gris bordeaux cest un gris bordeaux decide a lemporter que vous avez en face de vous diop ",
-  "guinee equatoriale le gouvernement privilegie lemission de bons du tresor assimilables bta",
+  "gris bordeaux je me suis prepare a lutter pendant vingt minutes je suis de loin meilleur q",
   "insa a blois un engagement constant pour le senegal",
   "irregularites de procedures incoherences sportives manquements au protocole le senegal mon",
-  "joj dakar 2026 ameth diop decroche le bronze",
+  "joj dakar 2026 le fbi felicite le senegal pour la reussite du dispositif securitaire",
   "justice penale le gabon envisage le recours au bracelet electronique",
-  "kedougou deux corps sans vie de militaires repeches dans la faleme dirpa",
   "l equipe vietnamienne des moins de 17 ans egalement dans le meme groupe a manque de manier",
   "la federation senegalaise de lutte a pris sa decision pour sa thies",
   "la federation senegalaise de lutte prend sa decision pour siteu",
   "lajax amsterdam prepare un gros coup pour lavenir de tolu arokodare",
-  "lamb combat royal face a face de feu ce dimanche entre siteu et sa thies",
-  "lamb decouvrez les images du shooting de gris bordeaux",
   "lamb live suivez le face a face royal siteu vs sa thies",
   "lamb necrologie hyppo ngary nest plus larene senegalaise perd sa voix",
   "lamb sa thies et siteu convoques ce mercredi par la commission de discipline de la fsl",
-  "larmee du senegal nie toute implication dans la fuite de documents concernant la cooperati",
   "le canada impose une surtaxe de 50 sur des conserves etrangeres mais fait une exception po",
-  "le champion du mma cyril gane defie modou lo dans un combat de lutte",
   "le chaos jusqu au bout les coulisses de maroc senegal la finale la plus folle de la can",
   "le detail des votes pour le ballon d or africain est tombe achraf hakimi sur un boulevard",
   "le dg arrete comment confluix marketing service a fait plus de 3 000 victimes",
@@ -1596,11 +1618,16 @@
   "le senegal porte les espoirs de lafrique au mondial u17",
   "le senegal temoin d une francafrique en pleine mutation",
   "lequipe du senegal au terrain annexe du stade ibn batouta pour sa seance de veille de matc",
+  "les bajenu gox mobilisees contre les tabous",
   "les blues du fleuve sachevent a podor sur un concert de cinq heures",
   "les lions du senegal sont au stade duel face a legypte sna tv",
   "les medias invites a integrer davantage le genre et linclusion",
-  "ligue des champions emery envisage de donner plus de temps de jeu a ibrahim mbaye face au ",
+  "ligue 1 walid regragui va devenir lentraineur de boulaye dia au stade rennais",
+  "ligue conference avec un but d ibrahima cisse la gantoise renverse thun et valide sa quali",
+  "ligue europa l union saint gilloise frustre lyon de moussa niakhate grace a un but de mass",
+  "ligue europa la real sociedad revient de loin et renverse torreense",
   "lionceaux en demi finale lespoir dun mondial au senegal",
+  "liverpool avance dans le dossier lamine camara",
   "lutte contre la tuberculose les journalistes outilles pour briser les tabous et promouvoir",
   "lutte gris bordeaux face a boy diop 2 le combat de la derniere chance pour le 3e tigre de ",
   "lutte senegalaise apres son altercation avec sa thies siteu convoque par la federation",
@@ -1608,49 +1635,50 @@
   "lutte senegalaise gris bordeaux face a un tournant decisif contre boy diop 2",
   "lutte senegalaise sa thies et siteu declenchent une bagarre en plein face a face",
   "lutte senegalaise siteu annonce un combat explosif face a sa thies",
-  "lutte senegalaise siteu annonce un duel explosif contre sa thies",
   "maroc senegal la can 2025 une victoire sportive au gout de defaite politico culturelle",
   "match mali senegal chaine et heure du quart de finale de la coupe du monde u17",
   "mauritanie les senegalais de nouadhibou mobilises pour aider les rescapes de la pirogue pa",
-  "mbaye gouye gui vs thiatou yoff ficele albourakh decroche un nouveau choc",
+  "menu de noel a ocean et savane lodge camp",
   "mercato asse un gros transfert se profile a saint etienne",
+  "mercato le bayern munich a la recherche dune solution pour bara sapoko ndiaye",
   "mercato om bruno genesio annonce le verdict pour amine gouiri",
   "mercato om deux prolongations surprises a marseille",
-  "mercato psg lucas chevalier recoit une incroyable offre pour janvier",
+  "mercato om lorenzi tente de signer un ancien de monaco",
   "mercatp om ruben blanco veut revenir a marseille",
-  "migration irreguliere appel commun de la raddho lsdh et amnesty senegal a une reponse coor",
   "mondial u17 cest termine pour le 8e de finale entre le senegal et la grece",
   "mondial u17 grece vs senegal voici comment regarder le match en direct a 14h gmt",
   "mondial u17 heroiques a dix contre onze le senegal elimine le mali et file en demi finale ",
   "mondial u17 heroiques les lionceaux eliminent le mali aux tirs au but 6 5 apres un nul spe",
-  "mondial u17 la force mentale des lionceaux leur solidarite et le discours du coach ont fai",
   "mondial u17 le senegal atteint les quarts de finale pour la premiere fois de son histoire",
-  "mondial u17 le senegal defie lespagne en demi finale jeudi",
-  "mondial u17 le senegal defiera lespagne en demi finale",
   "mondial u17 le senegal elimine le mali au bout du suspense et file en demi finale",
   "mondial u17 le senegal renverse le mali et file en demi finale",
   "mondial u17 le senegal revient a 2 2 face au mali grace a un double de sega fall mbodji",
+  "mondial u17 le senegal sarrete en demi finale face a lespagne",
   "mondial u17 les demi finalistes connus",
+  "mondial u17 les lionceaux du senegal stoppes aux portes de la finale par lespagne",
   "mondial u17 les lionceaux eliminent la grece 1 0 et soffrent un premier quart de finale fa",
   "mondial u17 les lionceaux heroiques mane a al nassr en suspens alseyni ndiaye vers une ret",
+  "mondial u17 quatrieme carton rouge pour les lionceaux ibrahima dione expulse face a l espa",
   "mondial u17 sega fall mbodji le phenomene senegalais qui inquiete deja lespagne",
+  "mondial u17 un mur nomme baba camara un carton rouge et des tirs au but cruels pour le sen",
+  "nayef aguerd se confie sur son avenir a marseille",
   "ndouloumadji une formation sur les droits des enseignants",
   "necrologie hyppo ngary la voix emblematique de larene senegalaise nest plus",
   "ol un nouveau partenariat signe avec un club de ligue 3",
-  "om le projet a trets stagne un nouveau terrain explore",
+  "om comment longoria a fait capoter larrive dandy delort",
+  "om nayef aguerd donne les raisons de son depart manque",
   "om nice racisme au velodrome patrick vallauri se defend",
-  "om nice une video polemique met le feu aux poudres au velodrome",
   "om ogc nice les auteurs des propos racistes vires officiel",
+  "om richard inquiet sanction imminente de la dncg",
   "partie de kafountine une pirogue avec plus de 120 personnes reste sans nouvelles depuis di",
   "patrick vieira vote ismaila sarr pour le ballon d or africain 2026 devant hakimi",
-  "paul sedar ndiaye forme les managers africains avec des reperes africains",
   "peche sportive 5 a 6 bateaux mobilises la federation evoque la dissolution de clubs",
   "quart de finale du mondial u17 le mali domine a la pause un senegal reduit a dix 2 0",
   "quart de finale mondial u17 voici comment regarder mali vs senegal en direct a 15h gmt",
+  "qui fixe les regles du jeu migratoire entre lafrique et leurope",
   "radios medicales chantiers et mines alerte sur des equipements defaillants qui exposent le",
   "refus de visa france senegal quel recours dans les 30 jours et que prevoit laccord franco ",
   "rejoignez la banque mondiale pour votre carriere professionnelle 07 decembre 2026",
-  "republique de madagascar bad",
   "retraite a 1 500 par mois la tunisie le maroc et le senegal des alternatives africaines a ",
   "revue de presse afrique a la une comment empecher les tragedies migratoires au senegal",
   "revue de presse senegal les unes du 4 decembre 2026",
@@ -1658,44 +1686,37 @@
   "rwanda la banque centrale ordonne a la filiale mobile money de mtn de cesser des frais sup",
   "sa thies siteu face a face et combat royal du 3 janvier",
   "sa thies siteu la fsl suspend les face a face apres la bagarre",
+  "saint louis chirurgie pediatrique les specialistes en conclave",
   "saint louis douze jeunes reporters formes au journalisme mobile et aux donnees",
-  "scandale autour du ballon dor africain le selectionneur de la libye affirme ne pas avoir v",
+  "sega fall mbodji cette elimination fait tres mal on va se focaliser sur la troisieme place",
   "seme podji un investissement italien de pres de 4 milliards fcfa annonce dans laviculture",
   "senegal 310 people rescued at sea off saint louis",
   "senegal 310 personnes secourues au large de saint louis 1 660 depuis le 24 novembre",
   "senegal 310 personnes secourues en mer au large de saint louis",
-  "senegal bakel renforce ses pare feu contre les incendies",
   "senegal bargny plongee dans le deuil apres le naufrage dune pirogue de migrants",
+  "senegal cote divoire mali cameroun rd congo en direct calendrier et scores all football",
   "senegal derriere 834 000 patients enregistres la question du suivi medical",
   "senegal dissolution de l assemblee ce que prevoit la constitution et ou en est diomaye fay",
-  "senegal du naufrage des pirogues au naufrage de lesperance par papis traore",
-  "senegal emigration clandestine pourquoi ces odyssees suicidaires vers leurope via lespagne",
   "senegal italie vers un renforcement du partenariat militaire et securitaire",
-  "senegal la marine nationale annonce avoir secouru 1 350 migrants en mer",
   "senegal maroc chaine et heure pour regarder la finale de la can de beach soccer",
   "senegal one dead in yoff during protests over missing canoe",
   "siteu je condamne toute violence en dehors de larene meme quand la tension monte entre riv",
-  "siteu promet lenfer a sa thies dina melni mbaxalou kher",
-  "siteu promet un combat sanglant contre sa thies a larene nationale",
   "stade de mbour essamaye fc",
   "taekwondo mansour lo decroche lor a la wt presidents cup africa",
   "timbres poste les joj pour relancer la philatelie au senegal",
-  "tivaouane 29 800 serviettes hygieniques offertes aux eleves pour lutter contre labsenteism",
-  "transfert ces nouvelles pistes inattendues pour el hadji malick diouf",
-  "transfert lom en negociations avec sergio camello",
   "tribunal de commerce hors classe de dakar audience de repa",
   "une bagarre entre siteu et sa thies met fin a leur face a face avant le combat royal",
-  "vente om le koweit prepare son arrivee a marseille",
   "video bagarre entre siteu et sa thies le face a face royal interrompu",
   "votes ballon dor africain 2026 lalgerie a ignore hakimi 11 pays ne lont pas mis en tete",
   "votes caf awards 2026 le senegal sest plombe tout seul",
   "vovinam viet vo dao le senegal decroche la deuxieme place africaine avec 30 medailles",
-  "vovinam viet vo dao le senegal termine vice champion dafrique avec 30 medailles",
-  "youssef en nesyri refroidit les ardeurs du cska moscou"
+  "wydad vers un retour de guy mbenza",
+  "yeumbeul quatre individus arretes dans une affaire de faux billets de banque",
+  "yeumbeul quatre individus interpelles pour detention et mise en circulation de faux billet"
  ],
- "dernier_classement": "2026-12-10T09:41:29.672893+00:00",
+ "dernier_classement": "2026-12-11T03:32:34.438232+00:00",
  "compteur_ia": {
-  "jour": "2026-12-10",
-  "appels": 4
+  "jour": "2026-12-11",
+  "appels": 5
  }
 }
