@@ -232,7 +232,8 @@ def essentiel(liste, noms_secteurs, precedent):
 # gardé dans articles.json pour ne pas redemander aux passages suivants.
 # ---------------------------------------------------------------------------
 DEFINITIONS = {
-    "energie": "pétrole, gaz, mines (or, phosphates, zircon), électricité, énergies renouvelables",
+    "energie": "pétrole, gaz, raffinage, carburants, électricité (Senelec), centrales, énergies renouvelables (solaire, éolien)",
+    "mines": "exploitation minière : or, phosphates, zircon, fer, lithium, sociétés minières, permis et code minier, exportations de minerais",
     "finance": "banques, bourse (BRVM), dette publique, FMI, assurance, microfinance, monnaie, marchés financiers",
     "agri": "agriculture, arachide, riz, horticulture, pêche, élevage, agro-industrie, sécurité alimentaire",
     "infra": "ports, routes, autoroutes, chemins de fer (TER), transports, aéroports, BTP, logement, urbanisme",
@@ -275,7 +276,7 @@ d'un club étranger sans joueur ni acteur sénégalais.
 
 Choisis la catégorie qui décrit le sujet principal du titre. En cas de doute entre deux
 secteurs économiques, prends le plus précis (par exemple, un investissement dans une mine
-va dans "energie", une nouvelle taxe sur les télécoms va dans "politique").
+va dans "mines", une nouvelle taxe sur les télécoms va dans "politique").
 
 Réponds uniquement en JSON, avec une entrée pour chaque numéro :
 {{"resultats": [{{"id": <numéro>, "categorie": "<identifiant>"}}]}}"""

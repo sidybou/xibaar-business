@@ -38,12 +38,22 @@
   "secteurs": [
     {
       "id": "energie",
-      "nom": "Énergie et mines",
+      "nom": "Énergie",
       "couleur": "#C98A0B",
       "recherches": [
-        "Sénégal (pétrole OR gaz OR Sangomar OR GTA OR hydrocarbures)",
-        "Sénégal (mines OR phosphates OR or OR zircon)",
-        "Senelec OR \"électricité Sénégal\""
+        "Sénégal (pétrole OR gaz OR Sangomar OR GTA OR hydrocarbures OR Petrosen)",
+        "Senelec OR \"électricité Sénégal\"",
+        "Sénégal (solaire OR éolien OR \"énergies renouvelables\" OR centrale électrique)"
+      ]
+    },
+    {
+      "id": "mines",
+      "nom": "Mines",
+      "couleur": "#5E6B7A",
+      "recherches": [
+        "Sénégal (mines OR minier OR \"exploitation minière\" OR \"code minier\")",
+        "Sénégal (or OR phosphates OR zircon OR fer OR lithium) (mine OR gisement OR production OR exportation)",
+        "Sabodala OR \"Industries chimiques du Sénégal\" OR \"Grande Côte Opérations\" OR Massawa"
       ]
     },
     {
