@@ -82,7 +82,7 @@ def lire_flux(contenu, secteur, articles):
 # L'essentiel en 2 minutes : rédigé par l'IA gratuite de Google (Gemini)
 # La clé est rangée dans les secrets du dépôt GitHub sous le nom GEMINI_API_KEY.
 # ---------------------------------------------------------------------------
-MODELES = ["gemini-3.5-flash-lite", "gemini-flash-latest", "gemini-2.5-flash"]  # essayés dans cet ordre
+MODELES = ["gemini-3.5-flash-lite", "gemini-flash-latest"]  # essayés dans cet ordre (2.5 Flash a été retiré par Google)
 ADRESSE_IA = "https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent"
 RENOUVELER_APRES = timedelta(hours=6)   # l'essentiel est régénéré au plus toutes les 6 heures (4 fois par jour)
 
@@ -258,8 +258,9 @@ du Sénégal. On te donne une liste numérotée de titres d'articles (avec leur 
 Pour chaque titre, choisis UNE catégorie parmi :
 {lignes}
 - "hors_sujet" : sans lien avec l'économie ou les affaires au Sénégal (faits divers,
-  accidents, politique partisane ou élections, justice, culture, religion, ou actualité d'un
-  autre pays sans lien direct avec le Sénégal).
+  accidents, naufrages, émigration clandestine, catastrophes et drames humains, même s'ils
+  touchent une ville de pêcheurs ou un secteur économique ; politique partisane ou élections,
+  justice, culture, religion, ou actualité d'un autre pays sans lien direct avec le Sénégal).
 
 Règle stricte pour "sport" : le titre doit à la fois
   (1) mentionner explicitement de l'argent ou une affaire (montant, contrat, sponsor, partenariat
