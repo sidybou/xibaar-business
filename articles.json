@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20T22:26:18.460198+00:00",
+ "maj": "2026-12-21T02:08:13.730181+00:00",
  "secteurs": [
   {
    "id": "energie",
@@ -71,6 +71,30 @@
   ]
  },
  "articles": [
+  {
+   "titre": "Déclaration de Dakar : les six axes du SIPEN 2026",
+   "source": "Socialnetlink",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZEk4cHRtd2VTY3hrcElOVXBIaDJDNGVfY2NzdzVQTnpCejFYNWotUGxBYjVMQTBtOWtjSkhUbGJKT24wcUJtWjlNcUpvV1pxcUx5VHdnUm9QZDVHbkJyMmtIbFVuNllWaXB0UG9NU0tsWkFLN044SjI4a2xTd2tIVmRXVFFfSHozNGtTQVpCang?oc=5",
+   "date": "2026-12-21T01:05:37+00:00",
+   "secteur": "tech",
+   "ia": true
+  },
+  {
+   "titre": "SIPEN 2026 : l'UEMOA prépare une stratégie de cybersécurité",
+   "source": "Socialnetlink",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVm45ZWpwMGVENWpyc3BySGl2bjhlQWJCVmxZaEVjczBZamY1VlR2bEdPVjhRVjdUMFlyUXVsQUZpN1NIS0ZpejJ5LU8zVzRscU5RdmNNX3FiN0pHc0ozR0dhZ2tjZUpIaDhuazdOZ05jVW9KeGFFZDNFdDUycnEyc0FYSXpvMlRyeWZYc3d3YXpZQkw5WlNTZzB3?oc=5",
+   "date": "2026-12-21T01:05:37+00:00",
+   "secteur": "tech",
+   "ia": true
+  },
+  {
+   "titre": "SIPEN 2026 : décrets sur les infrastructures critiques bientôt prêts",
+   "source": "Socialnetlink",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQanFuRzdLZnpSZFphWGlqRUJ0S0hsendxWWlzYWxlVTRDQVBodUZ5WmVhREhxYlJ1VXpxbE1GLTFwRVlVMFFpeFNtLWo1RVNRVXBpRmxwN2lKekRJeTlRVVd0aS1ZMVNUU3FPVmt3VDVpUXNHMTIwZVZsVmYwOXdvRm5MNmw2d0l0M3ZKRlNtQ0EzMExsd1lF?oc=5",
+   "date": "2026-12-21T00:30:32+00:00",
+   "secteur": "tech",
+   "ia": true
+  },
   {
    "titre": "Dette publique : le Sénégal emprunte 78,1 milliards de FCFA à des taux supérieurs à 8 %",
    "source": "Xalima",
@@ -264,6 +288,14 @@
    "ia": true
   },
   {
+   "titre": "Secteur informel, télétravail, stages : les solutions numériques d’Ibrahima Bâ",
+   "source": "Pressafrik",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTVNTR3R4ZTlvN1RhcXpxTXI3dDVnTElmN2ZzQVZIUDI0dkJ6OVVOeEc4a0gyN3pIZHdIQlJ6RU91Q001dHZNYUIwLUNQcERENTcxN0pPWGtELTFKTVBWamlnYU41Y0lZd1NPekdlSE1uZUNiTUZnZGMza3dJakpfUnIyVTFkLTZqSE9Ed1R2WkJDTlFORU55MVRJMng0amVxeTJNeEZBWVpZdF9hOUJKTEpSNjU?oc=5",
+   "date": "2026-12-20T14:21:00+00:00",
+   "secteur": "tech",
+   "ia": true
+  },
+  {
    "titre": "🇸🇳 Le Sénégal et la FAO s'unissent contre le vol de bétail avec un système national de traçabilité",
    "source": "Netcomsn",
    "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa3dxTGxkQjYzTjdXZi0zbUladTk4cFJibEJyWlpYN01lSkF1TFJFUUlrMUxWZTBqVE1tWk5oY21tY1ByTjBkekRweXVIMGMwMVlTaDVyNlp1QlJKa2VrSTAtOGpUaFA2QTI1UzJBcWtweVFlMjFvWU01UHdiekk3SlpfeWdxb3lKTlJPOHpB?oc=5",
@@ -320,6 +352,14 @@
    "ia": true
   },
   {
+   "titre": "“Impulse Keynesianism, planning Taylorism…”: A theoretical reinterpretation of Macky Sall’s record by the Network of Republican Academics",
+   "source": "Seneweb",
+   "lien": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxONzgtUmlsdGZpUk9qc1dIT2l0NDFhWHVGaUJaUDZZRzhnWXNKeG45cFZGcVI5VllfcUI1RnRUTHJaTzNuR1VwdmVWSFJMaVp4VW5BdEVnQ01uZ3ZuRWlMZU1fX1dNTGNLei1CMEM3MjFvY0NoZ25qZk9wOW8xVXA5Y0JnYWlxOEV1MUdtR1lUaHBXdXhPSUhFWFBjOUlfa0d2SUh4VXByRzlpVEZUMlRGX3R2a25JLXdReVBKaEJ6dzRlWTE3V3l0TGlwRExnQXhLeFZNX0VyNVQ0QzNPUU55Y0RiUHN2MENwQmdReXlaV0ZpcWlhRmlseGV0VVIzUHZoUWdlcTV3d0NJLUN4NjdEdUR5Y01nM2ZTOWFUTGp6S2JsWjVCTFdOaW1ZYw?oc=5",
+   "date": "2026-12-20T11:41:37+00:00",
+   "secteur": "politique",
+   "ia": true
+  },
+  {
    "titre": "Microfinance UEMOA : la Commission bancaire resserre l’étau sur les SFD",
    "source": "Africtelegraph",
    "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTldDRDM2RVc0YnRFQnBNaHhCSzNwZzUySS1mdG54aHBLRXg1TVZlLW11T0ZxNkl0WnJrTkk5ZGVwOFF5Yk1GUnBTNWE5THNVam50OFVnSUROS1ltbUxFZFhQUzRidUFXQXF1bEFaeE9RRGNDc1p3MGh0bFRPWUNDVVJ4YmZpMFNNVlN1YkdOellsS1c3T0s2di13ME1NTlZ3ZFFj?oc=5",
@@ -357,6 +397,14 @@
    "lien": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE80YUNOOThtWGwwbWNYa3g4SUZfclcyOTBYdTJtcjVEM0xIeV9XQkhhMVNjZXV1VXMzY1Fj?oc=5",
    "date": "2026-12-20T09:58:54+00:00",
    "secteur": "agri",
+   "ia": true
+  },
+  {
+   "titre": "Servair en tête des valeurs en hausse lors d'une nouvelle semaine difficile pour les titres de la BRVM",
+   "source": "Dabafinance",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRXpvaWtadjRRR3NJcFYxaVcydUx5eDFYSTU4bkl4MDdlZGJXR1ZNV1R4aW4xQURCQmIyaElTVkFVLUZveGtwYWxXNUp1cmJIS1ZnemUwTlNCWXlCLWJzM2hTLTJGRzNZT1c5THJldzRQOG5naWxPTXFtNzVOczl3ZlB6R24ta29aNlk0WGh6UThDTS1wSjlndnFfcTIzLUd5bXdnd0lITmhhRWp4b0Z4bEZWQU83RFhTTXU1blhB?oc=5",
+   "date": "2026-12-20T09:23:00+00:00",
+   "secteur": "finance",
    "ia": true
   },
   {
@@ -661,22 +709,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZFhtalZIbWxTOWNiVkZtSGZ2SFNHdDVKUndtbXlXZW4wdlM4VnRxT0ZXNzMxSUhFR3IwQnZKWnlqa20xRmJZVE9RMWFTeEgxdld2eURudDEyU0V4LTBReTM2NVYyN2owTWtua1BYQ3EyNVI5amw5VDI5eUV1ZlFJdXNhX3k2dFpNa2xmOEVxdUFHZC1HV1hrREVDTXRJdC0ySkNkUkx3aVdhV1lxUGhGYjV2U25rVnZKSzBhZ3pHc0wwdjBEcWRIaUlSSDc3TWFZZDEtX0RqRlVORlhI?oc=5",
    "date": "2026-12-19T16:23:58+00:00",
    "secteur": "agri",
-   "ia": true
-  },
-  {
-   "titre": "Baba Tall appelle à bâtir une capacité maritime nationale moins dépendante de l’étranger",
-   "source": "Senego.com",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUExrQ0kwczBMSk9PS3JmLTFHdjVpRTFWS1B1d1djRjIxQXhKVWhfWU9zc0swcFZzYmhldkxHZnhYTnpITEJ5Qk5rOGF3Xy1OcUVCX01zSzNxTV9JVGFac1VCYTZJRTUyN3gxdDlUWDREQVYzaTdBRkxZU3FTVHQ2MUkwOEJSeXVIUWt2VUpwbHMzRDN4QW1icTN4dU5qQUJnelY1cDVvYnVNNHFuY1JJSGIxQ0NiSk9RYlZZ?oc=5",
-   "date": "2026-12-19T16:05:00+00:00",
-   "secteur": "infra",
-   "ia": true
-  },
-  {
-   "titre": "Baba Tall, DG du COSAMA, appelle à bâtir une véritable capacité maritime nationale",
-   "source": "Dakar92",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ0hvLUhOMkszY3g1ZTREVy1HUDRibmZFQktrSmZVZ1ctdE8zVGJQTERKMFo2MDJ3MUNQblpvdkEyRVRqM0FHMndEZzVUUDJvSjU0bjdqc2prREh0ZzRKbUZYSzFHR2tha2thS1dtM2RxMkFXbVppc1BmNU54NVNYVFhDUExyYndPX1pORjkwQWI2WnYtWG5kcDFGLUVwVjhIelQ0?oc=5",
-   "date": "2026-12-19T15:55:56+00:00",
-   "secteur": "infra",
    "ia": true
   },
   {
@@ -1109,14 +1141,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUkpSWHkyQ2NVUnNvbkZYQ3BTRWE2OVlYeF9ITmV0ck5FSERHYUJWQkpkdEVoWGljUGZKNkpwUTZoeHpsTl9OcjFmTlRiWVdVbU1GbU5kZ3Qtbm1YVTgwbHpfZ0RJd0pvWS11YkVWTk9NVW11ZWxuajltOElLb21MN1p5ZllBTi11TGJOTFFWQXduUFVpXzRIMzZwMk5zLVJpUG53cy14eGVoVEZLaEpLa0RWUQ?oc=5",
    "date": "2026-12-18T23:09:33+00:00",
    "secteur": "agri",
-   "ia": true
-  },
-  {
-   "titre": "À Dakar, Mehdi Tazi porte la voix du patronat nord-africain sur la ZLECAf",
-   "source": "Le Desk",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdWg3dk5NcGtZMk1HZjNLc1FhRU5aaU9KTV94U090czVXWHY1MC1CWlNCbG5uNktuc01BRmktb3AwbEJncE4yUGl4MnI5V05uYzBob2JpMFJDQlk5RFd1dTAyQ0Q2NzB5Qk9OOHBGTWxzYzN1aVNXQlA4dml6QW5RYm9pYW4tdWEtUVVPbVBBSC16anR6U2M0Ujh0Y2hVMEhuMThv?oc=5",
-   "date": "2026-12-18T22:58:00+00:00",
-   "secteur": "invest",
    "ia": true
   },
   {
@@ -1600,21 +1624,6 @@
    "ia": true
   },
   {
-   "titre": "Révolution de l’IA : l’Afrique invitée à transformer ses retards en opportunités",
-   "source": "Socialnetlink",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRmhjUFU5VEVFU3pOT3FlY3dhMUptRUlYZ1JnbjVjY2FwTkgyZTZXZk1Nano5ZEl4TmJaWDY1OS1sU1RGSGtwQXlvUlFVbml1SnMxM0lSSjRYMGVVNUN1U0s1bmhQdlgtdmc2a3A5WF9SVjlnd2tEOWFFeU9iSVBjVmM2akxBZ2dJNk13UjBkVTBRM2hGRlhNM3dRQkg?oc=5",
-   "date": "2026-12-18T13:44:39+00:00",
-   "secteur": "tech",
-   "ia": true
-  },
-  {
-   "titre": "Diaspora sénégalaise : pourquoi envoyer de l’argent au pays ne signifie pas nécessairement vouloir y investir",
-   "source": "Xalima",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaGV2SzI4Vy1kZEU4OUxURGQ1ZFVZNktHSnoyTF9Fem40XzEwN3RVQWRYdk9aQmhOTVlkVlFKT2lTdWhsSm8xbzhTYVVsNzU2dkJvRHlNZEtfODlrYlkzblk3NUtBbjJLVWd1dklCNzZ2RzZxTEJ3Z2NhbFJvdFdRLUJuUER4SVA1NTVCMTBMRGJ5T1hWamhuNGdoRlFwdTJsQzd3NlMyaXp6X1ZienRrWGFrc2xiQmtZYXdJZ18yLWtPaG1jVV9uVHNHQW52X29MVlRGRm5n?oc=5",
-   "date": "2026-12-18T13:32:56+00:00",
-   "secteur": "invest"
-  },
-  {
    "titre": "Dette publique : les 27 226 milliards de FCFA qui pèsent sur l’avenir économique du Sénégal",
    "source": "Xalima",
    "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPU1NCR0hwRDNQYTZCbVZxTWhCbzdMb2Q1T2NIYW9qNnRxQi1neDI0bUNodkZGazlNaXkxS1ljTmFhWHJ1R2JHbmxwX0IzM1hkNGdQa2dRcHlQNjFqSkVtM3JycGI4NGwyeDNTbmhkNm1XS0Nzc3doZWYtTElDaTR2YmQ5cHhPUzhvTUVUWFZuLVl1RUtjY0NwU1hjS1d4VzN2OXlPc09BdDYyNnRwTlByOTVodElJelM5QkN1bV9B?oc=5",
@@ -1660,14 +1669,6 @@
    "date": "2026-12-18T12:23:00+00:00",
    "secteur": "energie",
    "ia": true
-  },
-  {
-   "titre": "🇸🇳 L'ONU prévoit un investissement de 1,8 milliard de FCFA pour le développement de la Casamance",
-   "source": "Netcomsn",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS0dCNUswU09ueXhYYk5ad0luZ1hNZTNtczdveHJEVllzdXpKZHZWdkNhTjJtWkpZZ0g2NEgtbWJnUllaVHVFYXprY2VTbFNHeXVzZVhBOHVhMTRSUkpLQnBVa0FMRllLU3hJeThiRmxPX3g1WUpCdkYzckFRNVE3NkJqaENReXMyTHJHb0VMX1JObGE3b21iYzI0aXQwUQ?oc=5",
-   "date": "2026-12-18T12:13:57+00:00",
-   "secteur": "invest",
-   "ia": true
   }
  ],
  "rejetes": [
@@ -1704,8 +1705,8 @@
   "can 2025 un nouveau revers pour le maroc devant le tas",
   "can 2027 langola devance legypte dans la course aux billets",
   "can 2028 apres le maroc et lalgerie le senegal ne se porterait pas candidat et viserait 20",
-  "can 2028 l ethiopie entre dans la course wbla 2026 cierra dillard et ndoumbe mbodj en quar",
   "centre de formation judiciaire 46 inspecteurs et educateurs specialises recoivent leurs di",
+  "cinq destinations ensoleillees a decouvrir cet hiver avec transavia",
   "colossus contre la revolte de ses voisins elon musk erige un mur antibruit de pres de 20 m",
   "concours national de physique 61 eleves et etudiants en competition pour la troisieme edit",
   "cooperation parlementaire une delegation namibienne en visite de travail a lassemblee nati",
@@ -1750,6 +1751,7 @@
   "lamine camara stats 2026 27 buts passes et notes",
   "lancien dg de la senelec pape mademba biteye entendu a la surete urbaine",
   "le maroc perd son bras de fer judiciaire contre larbitre ulrich haas au tas",
+  "le monde francophone explose 602 millions d habitants en 2026 l afrique detrone l europe e",
   "le nigeria au g20 de miami la geopolitique de linteret mutuel",
   "ligue 1 officiel walid regragui devient lentraineur du stade rennais de boulaye dia",
   "ligue 1 senegalaise calendrier complet horaires des coups denvoi et stades de la 10e journ",
@@ -1779,7 +1781,6 @@
   "mma ufc streaming mma 2h50 canal madagascar",
   "mondial de beach soccer 2027 le senegal et le maroc connaissent leur destination",
   "mouhamed diop rejoint al arabi sc un nouveau defi au qatar",
-  "mouhamed el bachir ngom statistiques buts et transferts",
   "ndayane disparition de 30 jeunes en mer 27 jours sans nouvelles",
   "ndayane une trentaine de jeunes partis en pirogue sans nouvelles depuis 27 jours",
   "nigeria les mining marshals deployes contre lexploitation miniere illegale",
@@ -1801,17 +1802,18 @@
   "reda belahyane le nouveau kante marocain qui enchante la lazio",
   "regragui et les jeunes du stade rennais le top 5 des joueurs qu il a transformes avec le m",
   "reportage afrique senegal une retrospective pour redecouvrir luvre de larchitecte cheikh n",
-  "retraite a 1 500 par mois la tunisie le maroc et le senegal des alternatives africaines a ",
   "revue de presse senegalaise du 18 decembre 2026 archives",
   "sa thies defie siteu je veux une grille autour de lenceinte pour lempecher de fuir",
   "sa thies le 03 janvier je vais recuperer le titre dempereur des arenes et le restituer a b",
   "sa thies refute les reproches de siteu et revient sur sa convocation",
   "sanctions contre lom bixente lizarazu soutient luefa",
   "sanctions contre lom dave appadoo applaudit luefa des deux mains",
+  "saudi pro league al diriyah corrige al khaleej et renoue avec la victoire idrissa gana gue",
   "senegal joj les impayes",
   "senegal linstitut francais de saint louis recrute pour trois postes",
   "senegal pape mademba biteye engage des poursuites judiciaires contre point actu",
   "senegal pape thiaw revele ne pas avoir ete felicite par la federation et ses joueurs",
+  "sifinw ka farikolonajba joj k dakar baarakla dw b k a jira k u m u ka saraw sr halisa",
   "site seveso en feu un quartier confine",
   "souleymane faye convoite par trois cadors de premier league",
   "stade brestois pathe mboup je veux me qualifier pour une competition europeenne avec le cl",
@@ -1825,12 +1827,13 @@
   "un senegalais plaide coupable de corruption de fonctionnaires au senegal et de detournemen",
   "une decision a ete prise on l accepte walid regragui enfin resigne sur la finale de la can",
   "une decouverte de 41 tonnes dor redonne des perspectives a endeavour au burkina faso",
+  "zarco en pleine preparation mystique ses supporters rassures par sa determination",
   "zarco face a bebe diene un combat decisif pour retrouver le chemin de la victoire",
   "zarko et bebe diene saffrontent ce 20 decembre a larene nationale de pikine"
  ],
- "dernier_classement": "2026-12-20T22:26:15.363034+00:00",
+ "dernier_classement": "2026-12-21T02:08:13.729952+00:00",
  "compteur_ia": {
-  "jour": "2026-12-20",
-  "appels": 8
+  "jour": "2026-12-21",
+  "appels": 1
  }
 }
