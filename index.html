@@ -95,6 +95,7 @@ a.btn.primary{color:var(--bg)}
 .brief li::marker{font-weight:600;color:var(--muted)}
 .brief li a{color:var(--sea);font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap}
 .brief .ia{margin:0;padding:0 20px 14px;font-size:12px;color:var(--muted)}
+.meta .ok{color:var(--sea);font-weight:600;flex-basis:100%}
 </style>
 </head>
 <body>
@@ -187,7 +188,7 @@ function itemHTML(a){
   const safeLink = /^https?:\/\//.test(a.lien) ? a.lien : "#";
   return `<li class="item ${read.has(a.lien)?"read":""}" data-link="${esc(a.lien)}">
     <button class="toggle" aria-expanded="false">
-      <div class="meta"><span class="dot" style="background:${esc(sec.couleur)}"></span>${esc(sec.nom)}<span>•</span>${esc(a.source)}<span>•</span>${ago(a.date)}</div>
+      <div class="meta"><span class="dot" style="background:${esc(sec.couleur)}"></span>${esc(sec.nom)}<span>•</span>${esc(a.source)}<span>•</span>${ago(a.date)}${a.confirme?`<span class="ok">✓ Confirmé par ${Number(a.confirme)} médias</span>`:""}</div>
       <p class="title">${esc(a.titre)}</p>
     </button>
     <div class="detail">

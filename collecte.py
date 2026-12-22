@@ -4,6 +4,7 @@ Ce programme lit sources.json, interroge Google Actualités pour chaque
 recherche, retire les doublons et écrit le résultat dans articles.json.
 Il n'utilise que des outils inclus dans Python : rien à installer.
 """
+import collections
 import json
 import os
 import re
@@ -226,6 +227,54 @@ def essentiel(liste, noms_secteurs, precedent):
 
 
 # ---------------------------------------------------------------------------
+# Fiabilité des sources (liste dans sources.json, rubrique « fiabilite »)
+# ---------------------------------------------------------------------------
+def _motifs(noms):
+    return [" " + cle(n) + " " for n in noms if cle(n)]
+
+
+def niveau_source(source, fiables, populaires):
+    s = " " + cle(source) + " "
+    if any(m in s for m in fiables):
+        return "fiable"
+    if any(m in s for m in populaires):
+        return "populaire"
+    return "inconnu"
+
+
+MOTS_VIDES = set("""avec dans pour sans selon sous vers chez entre leurs leur notre votre cette ces
+celui celle ceux elles ils nous vous mais donc plus moins tres tout tous toute toutes apres avant
+depuis pendant contre sont etre avoir fait faire sera seront etait encore deja comme aussi alors
+senegal senegalais senegalaise senegalaises dakar""".split())
+
+
+def mots_cles(titre):
+    return {m for m in cle(titre).split() if len(m) >= 4 and m not in MOTS_VIDES}
+
+
+def marquer_confirmations(liste):
+    """Badge « confirmé » : même nouvelle reprise par au moins 2 médias différents, dont au moins un fiable."""
+    infos = [(a, mots_cles(a["titre"]), datetime.fromisoformat(a["date"])) for a in liste]
+    for a, mots, date in infos:
+        a.pop("confirme", None)
+        if len(mots) < 3:
+            continue
+        sources = {a["source"]}
+        fiable = a.get("niveau") == "fiable"
+        for b, mots_b, date_b in infos:
+            if b is a or b["source"] in sources or len(mots_b) < 3:
+                continue
+            if abs(date - date_b) > timedelta(hours=72):
+                continue
+            commun = len(mots & mots_b)
+            if commun >= 3 and commun / min(len(mots), len(mots_b)) >= 0.6:
+                sources.add(b["source"])
+                fiable = fiable or b.get("niveau") == "fiable"
+        if len(sources) >= 2 and fiable:
+            a["confirme"] = len(sources)
+
+
+# ---------------------------------------------------------------------------
 # Vérification des catégories par l'IA
 # Chaque nouvel article est vérifié une seule fois : l'IA confirme ou corrige son
 # secteur, ou l'écarte s'il ne parle pas d'économie sénégalaise. Le résultat est
@@ -279,8 +328,14 @@ Choisis la catégorie qui décrit le sujet principal du titre. En cas de doute e
 secteurs économiques, prends le plus précis (par exemple, un investissement dans une mine
 va dans "mines", une nouvelle taxe sur les télécoms va dans "politique").
 
+Indique aussi, pour chaque titre, s'il est douteux ("douteux": true) : rumeur ou information non
+confirmée (« selon nos informations », « des sources indiquent », « serait », « aurait »), titre
+sensationnel ou racoleur (« choc », « révélations », « incroyable », « scandale », « ce que vous
+ignorez »), accusation grave sans source officielle, ou affirmation invraisemblable. Un titre factuel
+et sobre n'est pas douteux, même s'il annonce une mauvaise nouvelle.
+
 Réponds uniquement en JSON, avec une entrée pour chaque numéro :
-{{"resultats": [{{"id": <numéro>, "categorie": "<identifiant>"}}]}}"""
+{{"resultats": [{{"id": <numéro>, "categorie": "<identifiant>", "douteux": true|false}}]}}"""
 
 
 def verifier_categories(articles, noms, deja_classes, rejetes, dernier):
@@ -292,6 +347,7 @@ def verifier_categories(articles, noms, deja_classes, rejetes, dernier):
         elif k in deja_classes:
             articles[k]["secteur"] = deja_classes[k]
             articles[k]["ia"] = True
+            articles[k]["verif"] = 2
 
     # 2. Faire vérifier les nouveaux parmi ceux qui seront affichés (les MAX plus récents) :
     #    inutile de dépenser des appels pour des articles trop anciens pour apparaître.
@@ -308,7 +364,7 @@ def verifier_categories(articles, noms, deja_classes, rejetes, dernier):
         print(f"Catégories : {len(a_verifier)} en attente, prochaine vérification dans moins de 3 h.")
         return dernier
     consigne = consigne_classement(noms)
-    corriges = ecartes = verifies = 0
+    corriges = ecartes = douteux = verifies = 0
     for n in range(0, len(a_verifier), PAR_LOT):
         lot = a_verifier[n:n + PAR_LOT]
         texte = "\n".join(f'{i}. {articles[k]["titre"]} ({articles[k]["source"]})' for i, k in enumerate(lot, 1))
@@ -327,6 +383,11 @@ def verifier_categories(articles, noms, deja_classes, rejetes, dernier):
             if not 1 <= i <= len(lot):
                 continue
             k = lot[i - 1]
+            if r.get("douteux") is True and articles[k].get("niveau") != "fiable":
+                rejetes.add(k)
+                del articles[k]
+                douteux += 1
+                continue
             if categorie == "hors_sujet":
                 rejetes.add(k)
                 del articles[k]
@@ -336,8 +397,9 @@ def verifier_categories(articles, noms, deja_classes, rejetes, dernier):
                     corriges += 1
                 articles[k]["secteur"] = categorie
                 articles[k]["ia"] = True
+                articles[k]["verif"] = 2   # vérifié avec le détecteur de titres douteux
         time.sleep(4)  # reste sous la limite de demandes par minute de l'offre gratuite
-    print(f"Catégories : {verifies} articles vérifiés, {corriges} reclassés, {ecartes} écartés.")
+    print(f"Catégories : {verifies} articles vérifiés, {corriges} reclassés, {ecartes} écartés, {douteux} douteux retirés.")
     # Même en cas d'échec, on attend 3 h avant de réessayer : cela protège le quota.
     return datetime.now(timezone.utc).isoformat()
 
@@ -367,13 +429,32 @@ def main():
     precedent = ancien.get("essentiel")
     noms = {s["id"]: s["nom"] for s in config["secteurs"]}
 
-    deja_classes = {cle(a["titre"]): a["secteur"] for a in ancien.get("articles", []) if a.get("ia")}
+    # Fiabilité : on écarte d'emblée les médias inconnus (cela économise aussi le quota de l'IA)
+    f = config.get("fiabilite", {})
+    fiables, populaires = _motifs(f.get("fiables", [])), _motifs(f.get("populaires", []))
+    inconnus = collections.Counter()
+    for k in list(articles):
+        niveau = niveau_source(articles[k]["source"], fiables, populaires)
+        if niveau == "inconnu":
+            inconnus[articles[k]["source"]] += 1
+            del articles[k]
+        else:
+            articles[k]["niveau"] = niveau
+    if inconnus:
+        print(f"Sources : {sum(inconnus.values())} articles de médias non reconnus masqués :",
+              ", ".join(f"{s} ({n})" for s, n in inconnus.most_common(15)))
+
+    # Déjà vérifiés : on garde la décision, sauf pour les médias populaires vérifiés avant
+    # l'arrivée du détecteur de titres douteux (ils sont revérifiés une fois).
+    deja_classes = {cle(a["titre"]): a["secteur"] for a in ancien.get("articles", [])
+                    if a.get("ia") and (a.get("verif") == 2 or a.get("niveau") == "fiable")}
     rejetes = set(ancien.get("rejetes", []))
     cles_vues = set(articles)
     COMPTEUR.update(ancien.get("compteur_ia") or {})
     dernier = verifier_categories(articles, noms, deja_classes, rejetes, ancien.get("dernier_classement", ""))
 
     liste = sorted(articles.values(), key=lambda a: a["date"], reverse=True)[:MAX]
+    marquer_confirmations(liste)
 
     resume = essentiel(liste, noms, precedent)
     sortie = {
