@@ -162,7 +162,15 @@ def demander_ia(texte, consigne=None):
             raise LimiteAtteinte(f"plafond de {APPELS_PAR_JOUR} appels par jour atteint")
         COMPTEUR["appels"] += 1
         try:
-            resultat = appel_ia(modele, consigne, texte, cle_api)
+            try:
+                resultat = appel_ia(modele, consigne, texte, cle_api)
+            except Exception as e:
+                if "HTTP 503" not in str(e) or COMPTEUR["appels"] >= APPELS_PAR_JOUR:
+                    raise
+                print(f"IA : {modele} surchargé, nouvel essai dans 30 s.")
+                time.sleep(30)
+                COMPTEUR["appels"] += 1
+                resultat = appel_ia(modele, consigne, texte, cle_api)
             print(f"IA : réponse obtenue avec {modele}.")
             return resultat
         except Exception as e:
@@ -345,14 +353,16 @@ def verifier_categories(articles, noms, deja_classes, rejetes, dernier):
         if k in rejetes:
             del articles[k]
         elif k in deja_classes:
-            articles[k]["secteur"] = deja_classes[k]
-            articles[k]["ia"] = True
-            articles[k]["verif"] = 2
+            articles[k]["secteur"], articles[k]["verif"] = deja_classes[k]
+            articles[k]["ia"] = True   # reste affiché pendant qu'il attend, le cas échéant, le contrôle « douteux »
 
     # 2. Faire vérifier les nouveaux parmi ceux qui seront affichés (les MAX plus récents) :
     #    inutile de dépenser des appels pour des articles trop anciens pour apparaître.
     affiches = sorted(articles, key=lambda k: articles[k]["date"], reverse=True)[:MAX]
-    a_verifier = [k for k in affiches if not articles[k].get("ia")][:PAR_LOT * LOTS_PAR_PASSAGE]
+    # d'abord les nouveaux, ensuite les anciens qui n'ont pas encore eu le contrôle « douteux »
+    a_verifier = ([k for k in affiches if not articles[k].get("ia")] +
+                  [k for k in affiches if articles[k].get("ia") and articles[k].get("verif") != 2])
+    a_verifier = a_verifier[:PAR_LOT * LOTS_PAR_PASSAGE]
     if not a_verifier:
         print("Catégories : rien de nouveau à vérifier.")
         return dernier
@@ -442,12 +452,12 @@ def main():
             articles[k]["niveau"] = niveau
     if inconnus:
         print(f"Sources : {sum(inconnus.values())} articles de médias non reconnus masqués :",
-              ", ".join(f"{s} ({n})" for s, n in inconnus.most_common(15)))
+              ", ".join(f"{s} ({n})" for s, n in inconnus.most_common()))
 
     # Déjà vérifiés : on garde la décision, sauf pour les médias populaires vérifiés avant
     # l'arrivée du détecteur de titres douteux (ils sont revérifiés une fois).
-    deja_classes = {cle(a["titre"]): a["secteur"] for a in ancien.get("articles", [])
-                    if a.get("ia") and (a.get("verif") == 2 or a.get("niveau") == "fiable")}
+    deja_classes = {cle(a["titre"]): (a["secteur"], a.get("verif", 1))
+                    for a in ancien.get("articles", []) if a.get("ia")}
     rejetes = set(ancien.get("rejetes", []))
     cles_vues = set(articles)
     COMPTEUR.update(ancien.get("compteur_ia") or {})
