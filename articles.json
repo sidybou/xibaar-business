@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24T22:57:43.569297+00:00",
+ "maj": "2026-12-25T03:09:54.724039+00:00",
  "secteurs": [
   {
    "id": "energie",
@@ -48,35 +48,65 @@
   }
  ],
  "essentiel": {
-  "date": "2026-12-24T17:46:35.569048+00:00",
+  "date": "2026-12-25T03:09:52.858112+00:00",
   "points": [
    {
-    "fait": "Le Sénégal a obtenu un financement de 2 milliards de dollars de la part du FMI.",
-    "pourquoi": "Ces appuis financiers majeurs sont essentiels pour soutenir le budget de l'État et renforcer la stabilité macroéconomique du pays.",
+    "fait": "Le Sénégal bénéficie d'un appui financier de 2 milliards de dollars de la part du FMI.",
+    "pourquoi": "Ces financements majeurs contribuent directement au redressement et à la stabilisation de l'économie nationale.",
     "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TdmNuallPbEJ0WGNHb2ljaWZlOUxRbVpEYjV0a3htRkk2aURCOWhFeVVNWk44Si12czRQTmdzUTZjdDgzM3RrVVZVSjZqM3lqVGNYVnBiN0Zsd3JSSWx3bzVhN2plckRGVnRQUGhrSGVHUmJ6aVZYS3FB?oc=5",
     "source": "Africa24 TV"
    },
    {
-    "fait": "Le rapport ITIE 2025 indique que les industries extractives ont généré 893 milliards de FCFA de paiements.",
-    "pourquoi": "Ce secteur clé représente une source de revenus déterminante pour les finances publiques et l'économie nationale.",
-    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV2FZUWF3MmFLN2MwdEZGY3RfNzYxTTJHNTZfU29FTlZ0VGFuLTBhUlBMZTRiQWlySmo2X2VwNGhzd3BUb1I0MnA3S2FZcEpLMlhhNFFaVkVFTFQ5Z2ZDRE9fSHc2MXVkLUlrNUtlbHlhRm5UMG8zeVI4SVBwdk92N0JqbG1XclJKc1FMclFIZDV4MDVTZE5ZOVJHb24ybkFVMWw2UDEzTDN1bWpjSHc?oc=5",
-    "source": "Xibaaru"
+    "fait": "Petrosen alerte sur une fausse plateforme d'investissement nommée « Petrosen AI » et saisit la justice.",
+    "pourquoi": "Cette action protège les investisseurs et le secteur énergétique contre la fraude et les arnaques financières en ligne.",
+    "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOazF5Mms1NlQwVTNZOTAweklvbm1VRW1qWTcydi1SVUxQRzZRRDdsYW9hLVlIYmo2RHM0M2xjVTI1NTVBY0JtaGFKajdzRk1JXzRXR1dUWUkzT2xCQWg0OWtTb3RJV05VS0F2aVBUS3JtTE55YW0xSDZoZHEtZmItZmJWeUEyTktqM2JmMTBnSS1EOEZValR2UGk0TTBhS3JFb0pSLWZqSnBlMzZuWnVnYVptY0YxeldMaUtyUVFDWDVOdEw5TEE?oc=5",
+    "source": "Lepetitjournal.com"
    },
    {
-    "fait": "La Corée du Sud va créer un centre de transformation par l’intelligence artificielle au Sénégal.",
-    "pourquoi": "Ce projet technologique renforce le secteur numérique et soutient la modernisation de l'économie sénégalaise.",
-    "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRDVSM3JRRmdUUURJMm5rRW1jRTdheDN6VXRpdnFnb2xqa3FsaHZCWXhuS1c4OGhFOXgzazVqeHZocHdIWjVQWlVhMlpocV9VdGNyM1FEOGFjVkFReUV5Ym9tM0tNalNyX3RNOVB1MkNWa19vY0tvMnBzT0ktNmNmcFRnbUNaSHdJ?oc=5",
-    "source": "Netcomsn"
+    "fait": "Le rapport ITIE 2025 révèle que les industries extractives ont généré 893 milliards de FCFA de paiements.",
+    "pourquoi": "Ces chiffres mesurent la contribution financière cruciale du secteur minier et énergétique aux ressources de l'État.",
+    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV2FZUWF3MmFLN2MwdEZGY3RfNzYxTTJHNTZfU29FTlZ0VGFuLTBhUlBMZTRiQWlySmo2X2VwNGhzd3BUb1I0MnA3S2FZcEpLMlhhNFFaVkVFTFQ5Z2ZDRE9fSHc2MXVkLUlrNUtlbHlhRm5UMG8zeVI4SVBwdk92N0JqbG1XclJKc1FMclFIZDV4MDVTZE5ZOVJHb24ybkFVMWw2UDEzTDN1bWpjSHc?oc=5",
+    "source": "Xibaaru"
    }
   ]
  },
  "articles": [
+  {
+   "titre": "Kaffrine : pose de la première pierre d’un mini-terrain de football FIFA Arena",
+   "source": "APS - Agence de Presse Sénégalaise",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOTFsamhnVjF5Y1pzVENUZkZkcTNhbmFlOTZNQWZqRVZKbUgwZE9aY05kNDBZUk4xbXZ6STRGa1RvMnMzYmZZYnFETHlwMGc0TW9TNFd1UUZEM1ZUUEQ5NlhwTXpMWUFtMV9fMnpzNWZwbC1nTmp4R0VOVUV3NVpIT21IYS1NWjZxNnFNZzVtSHgweFV1Mnc?oc=5",
+   "date": "2026-12-24T23:02:00+00:00",
+   "secteur": "sport",
+   "niveau": "fiable",
+   "ia": true,
+   "verif": 2
+  },
+  {
+   "titre": "Alerte à la fraude : Petrosen dénonce la fausse plateforme « Petrosen AI » et saisit la justice",
+   "source": "Lepetitjournal.com",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOazF5Mms1NlQwVTNZOTAweklvbm1VRW1qWTcydi1SVUxQRzZRRDdsYW9hLVlIYmo2RHM0M2xjVTI1NTVBY0JtaGFKajdzRk1JXzRXR1dUWUkzT2xCQWg0OWtTb3RJV05VS0F2aVBUS3JtTE55YW0xSDZoZHEtZmItZmJWeUEyTktqM2JmMTBnSS1EOEZValR2UGk0TTBhS3JFb0pSLWZqSnBlMzZuWnVnYVptY0YxeldMaUtyUVFDWDVOdEw5TEE?oc=5",
+   "date": "2026-12-24T22:17:30+00:00",
+   "secteur": "energie",
+   "niveau": "populaire",
+   "verif": 2,
+   "ia": true
+  },
   {
    "titre": "Beach Soccer : La Ligue de Dakar met le paquet pour les clubs avec 10 millions FCFA de prize money !",
    "source": "wiwsport",
    "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT19GZ1h0dzhpeWlYX1kwbWRYMm10ZngwVmNtMHd2RzExUVZ2MTRtd3VJV0lvazRuRWFaZXZVRW11Rk5tcEROaHZlcy12QkZncmFyRmZibTdoOWNhZWJqX1h3YW5jc1d4a3d5Ujg4QUViQnhEQ2RTWmRkUC1lYmhUbVhWV21FQmpRcWRGOGxPUk5Yc3NsU2Z1VWFuV1hEWXFTa2FDbU9LRzk0Yk1rUVBxejlwY1VrT3dfaWhmUGhOcjRDMmFhdmloaw?oc=5",
    "date": "2026-12-24T21:17:00+00:00",
    "secteur": "sport",
+   "niveau": "populaire",
+   "verif": 2,
+   "ia": true
+  },
+  {
+   "titre": "Entretien avec Dakaractu / Accord avec FMI, impact sur le MINCOM, congrès de KIIRAAY : Serigne Guèye Diop sans langue de bois…",
+   "source": "DAKARACTU.COM",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZmJYRjQ2T19tcHFsYW55RW16TTRlc1lnUDBFUHI1RDVfcXp5TnNfdEc3Z0FUT2VOSU9xVEp4VnkwVTItWmlYVzI1bXdMUDVWempMWmcyOU9jOVluZUFBa2YzZlBKRGd5ZUoyZWxuejVyQmR4TkdqMjZ2SjFRS21OLU5aR3RZcWZQVnBiWUxnZTZsVm9EbTBKeTFmNWJQVkxGWS1GbUxPeDFid01nME9PQzJMb1BPdzl5YUVnY1JrZ1cybkk3S1hSUkE0SUFDdFB6RXlIeW1wWkwxWXhnNnpvblZpT2hGc2Jw?oc=5",
+   "date": "2026-12-24T20:35:00+00:00",
+   "secteur": "politique",
    "niveau": "populaire",
    "ia": true,
    "verif": 2
@@ -88,8 +118,8 @@
    "date": "2026-12-24T20:12:24+00:00",
    "secteur": "finance",
    "niveau": "populaire",
-   "ia": true,
-   "verif": 2
+   "verif": 2,
+   "ia": true
   },
   {
    "titre": "Louga : près de 200 millions de FCFA d’équipements agricoles annoncés pour le Daara de Koki",
@@ -98,18 +128,8 @@
    "date": "2026-12-24T20:04:00+00:00",
    "secteur": "agri",
    "niveau": "fiable",
-   "ia": true,
-   "verif": 2
-  },
-  {
-   "titre": "Taïba Niassène : 228 unités de décorticage d’arachide recensées, 900 tonnes de graines traitées par jour",
-   "source": "APS - Agence de Presse Sénégalaise",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQ2hIMUg3QnhFMlNJSEx0MlZMM3p6NkVtejhFX0JfRjNTZDlGSzlGM1JRTUJNXzFSeG1BZ0VlVjZtdGtuSGVyaFFsbmRoeGgtMWlWU2d2dWRsclgzWEhiTWZuYXJVVkU0ZFlZU0w0TGU3bDVkVVR1eUxHcmRqR01uc0VDTkdMQWkyVWZ2NHVScnlySnlGYlhqb0pmeUZGLXpPQjBSQ3dobmlrdGR3a1BxdnpwbG9pOWM?oc=5",
-   "date": "2026-12-24T19:49:00+00:00",
-   "secteur": "agri",
-   "niveau": "fiable",
-   "ia": true,
-   "verif": 2
+   "verif": 2,
+   "ia": true
   },
   {
    "titre": "Souveraineté alimentaire : le Sénégal révise sa stratégie rizicole pour 2026-2030",
@@ -118,18 +138,8 @@
    "date": "2026-12-24T18:28:00+00:00",
    "secteur": "agri",
    "niveau": "fiable",
-   "ia": true,
-   "verif": 2
-  },
-  {
-   "titre": "Alerte à la fraude : Petrosen dénonce la fausse plateforme « Petrosen AI » et saisit la justice",
-   "source": "Lepetitjournal.com",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOazF5Mms1NlQwVTNZOTAweklvbm1VRW1qWTcydi1SVUxQRzZRRDdsYW9hLVlIYmo2RHM0M2xjVTI1NTVBY0JtaGFKajdzRk1JXzRXR1dUWUkzT2xCQWg0OWtTb3RJV05VS0F2aVBUS3JtTE55YW0xSDZoZHEtZmItZmJWeUEyTktqM2JmMTBnSS1EOEZValR2UGk0TTBhS3JFb0pSLWZqSnBlMzZuWnVnYVptY0YxeldMaUtyUVFDWDVOdEw5TEE?oc=5",
-   "date": "2026-12-24T17:48:47+00:00",
-   "secteur": "energie",
-   "niveau": "populaire",
-   "ia": true,
-   "verif": 2
+   "verif": 2,
+   "ia": true
   },
   {
    "titre": "🌍 L’IFC, groupe de la Banque mondiale, recrute un(e) responsable pays pour le Sénégal à Dakar, candidatures jusqu’au 15 janvier",
@@ -138,8 +148,8 @@
    "date": "2026-12-24T16:31:10+00:00",
    "secteur": "invest",
    "niveau": "populaire",
-   "ia": true,
-   "verif": 2
+   "verif": 2,
+   "ia": true
   },
   {
    "titre": "Afrique : 2 milliards USD du FMI pour le Sénégal",
@@ -198,8 +208,8 @@
    "date": "2026-12-24T15:09:43+00:00",
    "secteur": "politique",
    "niveau": "fiable",
-   "ia": true,
-   "verif": 2
+   "verif": 2,
+   "ia": true
   },
   {
    "titre": "CIE Côte d'Ivoire (CIEC) — BRVM",
@@ -252,6 +262,26 @@
    "ia": true
   },
   {
+   "titre": "🇸🇳 Le Sénégal vote un projet de loi ambitieux pour l'autonomisation économique des femmes",
+   "source": "Netcomsn",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbGVzZzk1ZGpMeVZoR3JlUmczR0dtSFBKUXB6SGQ0RVFXRlcwc3JBaGJqNUVCVWRhZC1vTGtqakJQZUtBRGJuMkVzTXRFY2Z1RUhFMWprLXRIZWU5UUpKWUN5cVR1YUJxQmp6VUxjcWx6Z0dLejdwQ3NUbS1UVFZWVmtNRFNsRnNqSkZfWmtHb1M3Ykl5X0lrRVF4WkE?oc=5",
+   "date": "2026-12-24T14:07:31+00:00",
+   "secteur": "politique",
+   "niveau": "populaire",
+   "ia": true,
+   "verif": 2
+  },
+  {
+   "titre": "La diaspora sénégalaise réclame des garanties pour investir (audio)",
+   "source": "DW.com",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN0hHNFBvQzIwYzRoN1lMRklBdDNXaWhwWXlZTFFCZGFBdjNndTdZZEdBQ3k4azhjeTdIZzFtbEdiUHR1MUpkXzdMMGxWU1VEQk55UmIwalhrWkpZN2ZsTk1hWnFwTzR6bVBiYmNWU0VWbno2emxBRXBmVElVbFY0TDk4ekRpUWFzbTdteF9QSnd4emRhYTlRdHlWTHFXZmFvWGdFb0FpOC0yd2hhcHVCV1hWU2VDTDc0?oc=5",
+   "date": "2026-12-24T13:48:32+00:00",
+   "secteur": "invest",
+   "niveau": "fiable",
+   "ia": true,
+   "verif": 2
+  },
+  {
    "titre": "Sénégal: une bouffée d'oxygène mais des dépenses encadrées après l'accord avec le FMI",
    "source": "tv5monde",
    "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMVRIWm53UzdLVkVWTnoxc3NZN1dzN2dxVURMSjJwTldSQnZBN3FyQW5xX1hVTmFCSEpKcjVSSVh5RUR2QjdIVXh4QWpCZExhYkVRZWtfUUhWZ0VoTUxfcW1FWG1BN0NpcHVXMHBmaUUxb1dNY0lBaWlybGtxTjFTY3VIRW5KOUg4ajZ2MDRCRVZST0tvTTB4ZW9IcHRCZjF5NlZRVXJIbkxkOFdmVjhjVVgxRjhkcDRrNDZZdE1nYnVwcUVTVU1IZzBtYw?oc=5",
@@ -260,16 +290,6 @@
    "niveau": "fiable",
    "verif": 2,
    "ia": true
-  },
-  {
-   "titre": "🇸🇳 Le Sénégal mobilise plus de 1 700 milliards de FCFA en 72 heures auprès de ses partenaires financiers",
-   "source": "Netcomsn",
-   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc2lwV05EM2JmcjQyeXBTc2p6ZGJvbVIzTy1aZFBVWUNvc0tPZUZOZ2JvWGpMeHI1cXdRendlVGJxZFNVYlFpblc1bVE1eGFrZGhkbExGYkNReW1ZUFZZczRzM0VzNGdGaG1FRXRSNmpEN3ZYS2pYa3d4ZkJpcGh6Ng?oc=5",
-   "date": "2026-12-24T13:17:31+00:00",
-   "secteur": "finance",
-   "niveau": "populaire",
-   "ia": true,
-   "verif": 2
   },
   {
    "titre": "BAD : Sidi Ould Tah veut réformer avec zéro perte d’emplois",
@@ -430,8 +450,8 @@
    "date": "2026-12-24T07:48:59+00:00",
    "secteur": "mines",
    "niveau": "populaire",
-   "ia": true,
-   "verif": 2
+   "verif": 2,
+   "ia": true
   },
   {
    "titre": "Accord avec le FMI et budget 2027 : Moussa Diaw décrit une rivalité de pouvoir",
@@ -460,8 +480,8 @@
    "date": "2026-12-24T05:37:05+00:00",
    "secteur": "finance",
    "niveau": "fiable",
-   "ia": true,
-   "verif": 2
+   "verif": 2,
+   "ia": true
   },
   {
    "titre": "Sénégal: l'accord avec le FMI rassure Abidjan, mais les défis économiques restent nombreux",
@@ -474,24 +494,14 @@
    "ia": true
   },
   {
-   "titre": "El Hadji Mbacké Fall, Invictus Capital et l’année 2026",
-   "source": "Socialnetlink",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWVlLbGUzQk1fUnYxZkY2cWlfZXZJX3paWkJWX01ySW9JanoyTEdfTkt2WVdDdDQ0WWFCTlh0bG9QYkxGUXBQRy1EV3pQWXdFVlRJOE1ER0J0Z0gxamFYdXdiMkpCVHVxZXo0bmw3T3NUbVBud2FoN3NwS2toSXBpLXBTbkphNC1TZE9xRF9YbG5MNVVrYnVV?oc=5",
-   "date": "2026-12-24T03:38:34+00:00",
-   "secteur": "invest",
-   "niveau": "populaire",
-   "ia": true,
-   "verif": 2
-  },
-  {
    "titre": "À l’ONU, l’Afrique pousse pour une convention fiscale contraignante, vote prévu en septembre 2027",
    "source": "Senego.com",
    "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeGVVeFREeTJpbXBmaVJCMXVxNXNhelQzbkhwSDVwbHF5RFVwVWpVSkx2UjhOMEVWdnd0dUlzUERWNjBxSTlUMXlqc3N5eER5Qll5dTRqWTlZVjdsUUlGTEdycUpMdDNLd0FNTTU2RnN0LTEtM0JhTFRuOGtIRExfUUNwZS1wVGZkVE84TXpQcWREVDU5TVBmdWU3R2xhMjU3eEd0TWdVUUZ0SkVTbEJQU2MycjdGYlhURGh0OWhaODk1Mzg?oc=5",
    "date": "2026-12-24T01:10:23+00:00",
    "secteur": "politique",
    "niveau": "populaire",
-   "ia": true,
-   "verif": 2
+   "verif": 2,
+   "ia": true
   },
   {
    "titre": "Bourses africaines le 23 décembre : Dar es Salaam et Lusaka en tête",
@@ -610,8 +620,8 @@
    "date": "2026-12-23T20:11:08+00:00",
    "secteur": "finance",
    "niveau": "populaire",
-   "ia": true,
    "verif": 2,
+   "ia": true,
    "confirme": 6
   },
   {
@@ -621,8 +631,8 @@
    "date": "2026-12-23T19:26:14+00:00",
    "secteur": "finance",
    "niveau": "populaire",
-   "ia": true,
    "verif": 2,
+   "ia": true,
    "confirme": 2
   },
   {
@@ -663,8 +673,8 @@
    "date": "2026-12-23T18:43:28+00:00",
    "secteur": "mines",
    "niveau": "populaire",
-   "ia": true,
-   "verif": 2
+   "verif": 2,
+   "ia": true
   },
   {
    "titre": "Code de procédure pénale : Le Pastef renvoie le texte en commission, ce qui va changer",
@@ -673,8 +683,8 @@
    "date": "2026-12-23T18:34:36+00:00",
    "secteur": "politique",
    "niveau": "populaire",
-   "ia": true,
-   "verif": 2
+   "verif": 2,
+   "ia": true
   },
   {
    "titre": "Kédougou : SGO célèbre la journée ‘’Un enfant, un arbre’’ à Faloumbou",
@@ -693,8 +703,8 @@
    "date": "2026-12-23T18:09:16+00:00",
    "secteur": "mines",
    "niveau": "fiable",
-   "ia": true,
-   "verif": 2
+   "verif": 2,
+   "ia": true
   },
   {
    "titre": "Accord avec le FMI et crise politique : au Sénégal, Pastef vent debout contre Bassirou Diomaye Faye",
@@ -713,8 +723,8 @@
    "date": "2026-12-23T17:32:45+00:00",
    "secteur": "mines",
    "niveau": "fiable",
-   "ia": true,
-   "verif": 2
+   "verif": 2,
+   "ia": true
   },
   {
    "titre": "LA BAD ACCORDE 300 MILLIONS D’EUROS AU SÉNÉGAL POUR SOUTENIR L’ÉNERGIE ET L’AGRICULTURE",
@@ -723,8 +733,8 @@
    "date": "2026-12-23T17:24:38+00:00",
    "secteur": "finance",
    "niveau": "fiable",
-   "ia": true,
    "verif": 2,
+   "ia": true,
    "confirme": 2
   },
   {
@@ -754,8 +764,8 @@
    "date": "2026-12-23T16:59:58+00:00",
    "secteur": "finance",
    "niveau": "populaire",
-   "ia": true,
-   "verif": 2
+   "verif": 2,
+   "ia": true
   },
   {
    "titre": "Énergie et agriculture : le Sénégal obtient 300 millions d’euros de la BAD",
@@ -794,8 +804,8 @@
    "date": "2026-12-23T15:11:53+00:00",
    "secteur": "finance",
    "niveau": "fiable",
-   "ia": true,
-   "verif": 2
+   "verif": 2,
+   "ia": true
   },
   {
    "titre": "Monsieur Sonko, vous avez aussi hérité de Sangomar (Par Papis Traoré)",
@@ -866,16 +876,6 @@
    "date": "2026-12-23T13:29:00+00:00",
    "secteur": "mines",
    "niveau": "populaire",
-   "ia": true,
-   "verif": 2
-  },
-  {
-   "titre": "La BRVM et la Bourse du Rwanda (RSE) signent un protocole d'accord pour développer la finance durable et rapprocher leurs marchés",
-   "source": "Koaci",
-   "lien": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOZG9DbkZtOFczdTc3NGxjQV9KQzlYQ1JOVnpTQ2FMRTJ1YnNlR092QTdUX3NXcFFad25DUmhJcTF0MnZ5T2tsNzhFenQwOHhmNllacGtNbE5FbGk4bkFtLVNEU1c4OVB4NkloVWQ4VWUyaEZaN0U4Qm8tZTZJbGxNXzJISXRpNlg3eUJ0Nnc4QlpMYS1IcFFwaEVtSlJGXzd3TUlqcS1YZTMweWRZNC04MEZnMTZ5Y25aUjZRWnNuYzQyem1CenFGSFg0NGRJd1J2SFZ3eDE2bl9ZM1pyMTlPSC1aSXhsRzVoZ09hNlNZdGl0RkNsRWh1LXVIWTE4ZjJYMndZQnpBSFZFU0R0aF9WQzdoUFVnZHVxal9UYWpNTGpWNzBfcldQYUUya2FZUExVbWstRHFB?oc=5",
-   "date": "2026-12-23T13:26:46+00:00",
-   "secteur": "finance",
-   "niveau": "populaire",
    "verif": 2,
    "ia": true
   },
@@ -896,8 +896,8 @@
    "date": "2026-12-23T13:02:14+00:00",
    "secteur": "mines",
    "niveau": "populaire",
-   "ia": true,
-   "verif": 2
+   "verif": 2,
+   "ia": true
   },
   {
    "titre": "Senegal: CDC to manage mine rehabilitation guarantees",
@@ -906,8 +906,8 @@
    "date": "2026-12-23T13:01:15+00:00",
    "secteur": "mines",
    "niveau": "populaire",
-   "ia": true,
-   "verif": 2
+   "verif": 2,
+   "ia": true
   },
   {
    "titre": "Dette, le Sénégal face à des négociations plus rudes que prévu",
@@ -996,8 +996,8 @@
    "date": "2026-12-23T11:56:33+00:00",
    "secteur": "mines",
    "niveau": "fiable",
-   "ia": true,
-   "verif": 2
+   "verif": 2,
+   "ia": true
   },
   {
    "titre": "Malawi : le pari des mines artisanales pour transformer l'or en billets verts",
@@ -1006,8 +1006,8 @@
    "date": "2026-12-23T11:31:26+00:00",
    "secteur": "mines",
    "niveau": "fiable",
-   "ia": true,
-   "verif": 2
+   "verif": 2,
+   "ia": true
   },
   {
    "titre": "Le PNUD et Sonatel signent un protocole d’accord pour l’innovation, les jeunes et les femmes",
@@ -1036,8 +1036,8 @@
    "date": "2026-12-23T11:24:00+00:00",
    "secteur": "mines",
    "niveau": "populaire",
-   "ia": true,
-   "verif": 2
+   "verif": 2,
+   "ia": true
   },
   {
    "titre": "Croissance : la BCEAO rabote ses prévisions togolaises pour 2026 et 2027",
@@ -1117,8 +1117,8 @@
    "date": "2026-12-23T09:30:46+00:00",
    "secteur": "energie",
    "niveau": "populaire",
-   "ia": true,
-   "verif": 2
+   "verif": 2,
+   "ia": true
   },
   {
    "titre": "Senegal: IMF approves $2 billion programme",
@@ -1127,8 +1127,8 @@
    "date": "2026-12-23T09:15:57+00:00",
    "secteur": "finance",
    "niveau": "populaire",
-   "ia": true,
-   "verif": 2
+   "verif": 2,
+   "ia": true
   },
   {
    "titre": "Sénégal: Prêt du FMI - Ousmane Sonko et le Pastef sont sur la réserve",
@@ -1168,8 +1168,8 @@
    "date": "2026-12-23T08:26:31+00:00",
    "secteur": "energie",
    "niveau": "populaire",
-   "ia": true,
-   "verif": 2
+   "verif": 2,
+   "ia": true
   },
   {
    "titre": "Sénégal : Après le FMI, la Banque mondiale entre dans la danse des milliards",
@@ -1178,8 +1178,8 @@
    "date": "2026-12-23T08:04:33+00:00",
    "secteur": "finance",
    "niveau": "populaire",
-   "ia": true,
    "verif": 2,
+   "ia": true,
    "confirme": 6
   },
   {
@@ -1189,8 +1189,8 @@
    "date": "2026-12-23T08:00:00+00:00",
    "secteur": "tech",
    "niveau": "populaire",
-   "ia": true,
-   "verif": 2
+   "verif": 2,
+   "ia": true
   },
   {
    "titre": "Sénégal : Cheikh Diba dévoile les orientations économiques après la validation de l’accord avec le FMI",
@@ -1209,8 +1209,8 @@
    "date": "2026-12-23T07:46:52+00:00",
    "secteur": "finance",
    "niveau": "fiable",
-   "ia": true,
    "verif": 2,
+   "ia": true,
    "confirme": 11
   },
   {
@@ -1230,8 +1230,8 @@
    "date": "2026-12-23T07:44:00+00:00",
    "secteur": "energie",
    "niveau": "populaire",
-   "ia": true,
-   "verif": 2
+   "verif": 2,
+   "ia": true
   },
   {
    "titre": "Les remboursements du Sénégal au FMI pourraient culminer à 470,8 millions de dollars en 2035",
@@ -1250,8 +1250,8 @@
    "date": "2026-12-23T07:40:00+00:00",
    "secteur": "finance",
    "niveau": "populaire",
-   "ia": true,
    "verif": 2,
+   "ia": true,
    "confirme": 7
   },
   {
@@ -1332,8 +1332,8 @@
    "date": "2026-12-23T06:06:04+00:00",
    "secteur": "infra",
    "niveau": "populaire",
-   "ia": true,
-   "verif": 2
+   "verif": 2,
+   "ia": true
   },
   {
    "titre": "Sénégal : la Banque mondiale approuve 290 milliards FCFA",
@@ -1404,8 +1404,8 @@
    "date": "2026-12-23T02:50:37+00:00",
    "secteur": "finance",
    "niveau": "populaire",
-   "ia": true,
-   "verif": 2
+   "verif": 2,
+   "ia": true
   },
   {
    "titre": "Banque mondiale : 90 millions de dollars pour étendre les filets sociaux au Sénégal",
@@ -1414,8 +1414,8 @@
    "date": "2026-12-23T01:13:56+00:00",
    "secteur": "politique",
    "niveau": "populaire",
-   "ia": true,
    "verif": 2,
+   "ia": true,
    "confirme": 8
   },
   {
@@ -1436,8 +1436,8 @@
    "date": "2026-12-23T00:31:15+00:00",
    "secteur": "mines",
    "niveau": "populaire",
-   "ia": true,
-   "verif": 2
+   "verif": 2,
+   "ia": true
   },
   {
    "titre": "Sénégal, la Banque mondiale approuve un financement budgétaire de 400 millions de dollars",
@@ -1446,8 +1446,8 @@
    "date": "2026-12-23T00:29:19+00:00",
    "secteur": "finance",
    "niveau": "populaire",
-   "ia": true,
    "verif": 2,
+   "ia": true,
    "confirme": 10
   },
   {
@@ -1457,8 +1457,8 @@
    "date": "2026-12-23T00:09:00+00:00",
    "secteur": "finance",
    "niveau": "populaire",
-   "ia": true,
    "verif": 2,
+   "ia": true,
    "confirme": 11
   },
   {
@@ -1468,8 +1468,8 @@
    "date": "2026-12-23T00:03:44+00:00",
    "secteur": "tech",
    "niveau": "populaire",
-   "ia": true,
-   "verif": 2
+   "verif": 2,
+   "ia": true
   },
   {
    "titre": "Le FMI ouvre à l’Ukraine l’accès à près de 1,6 milliard de dollars",
@@ -1478,8 +1478,8 @@
    "date": "2026-12-22T23:50:00+00:00",
    "secteur": "finance",
    "niveau": "populaire",
-   "ia": true,
-   "verif": 2
+   "verif": 2,
+   "ia": true
   },
   {
    "titre": "La Banque mondiale approuve 400 millions de dollars pour le Sénégal",
@@ -1488,8 +1488,8 @@
    "date": "2026-12-22T23:48:00+00:00",
    "secteur": "finance",
    "niveau": "populaire",
-   "ia": true,
    "verif": 2,
+   "ia": true,
    "confirme": 12
   },
   {
@@ -1520,8 +1520,8 @@
    "date": "2026-12-22T22:38:39+00:00",
    "secteur": "finance",
    "niveau": "populaire",
-   "ia": true,
    "verif": 2,
+   "ia": true,
    "confirme": 11
   },
   {
@@ -1541,8 +1541,8 @@
    "date": "2026-12-22T22:30:00+00:00",
    "secteur": "finance",
    "niveau": "populaire",
-   "ia": true,
-   "verif": 2
+   "verif": 2,
+   "ia": true
   },
   {
    "titre": "FSF : 1,5 milliard FCFA annoncés pour soutenir les clubs et le football sénégalais",
@@ -1611,8 +1611,8 @@
    "date": "2026-12-22T21:27:21+00:00",
    "secteur": "finance",
    "niveau": "populaire",
-   "ia": true,
    "verif": 2,
+   "ia": true,
    "confirme": 11
   },
   {
@@ -1633,8 +1633,8 @@
    "date": "2026-12-22T20:53:21+00:00",
    "secteur": "finance",
    "niveau": "populaire",
-   "ia": true,
    "verif": 2,
+   "ia": true,
    "confirme": 3
   },
   {
@@ -1644,8 +1644,8 @@
    "date": "2026-12-22T20:51:16+00:00",
    "secteur": "finance",
    "niveau": "populaire",
-   "ia": true,
    "verif": 2,
+   "ia": true,
    "confirme": 7
   },
   {
@@ -1655,8 +1655,8 @@
    "date": "2026-12-22T20:22:13+00:00",
    "secteur": "finance",
    "niveau": "fiable",
-   "ia": true,
-   "verif": 2
+   "verif": 2,
+   "ia": true
   },
   {
    "titre": "Un projet améliore les conditions de vie des populations à Diourbel et Fatick (responsable)",
@@ -1686,8 +1686,8 @@
    "date": "2026-12-22T20:06:28+00:00",
    "secteur": "finance",
    "niveau": "populaire",
-   "ia": true,
-   "verif": 2
+   "verif": 2,
+   "ia": true
   },
   {
    "titre": "Dette cachée, loi de finances 2027 : Guy Marius Sagna charge le FMI",
@@ -1727,8 +1727,8 @@
    "date": "2026-12-22T19:35:00+00:00",
    "secteur": "finance",
    "niveau": "populaire",
-   "ia": true,
    "verif": 2,
+   "ia": true,
    "confirme": 6
   },
   {
@@ -1780,8 +1780,7 @@
    "secteur": "energie",
    "niveau": "populaire",
    "verif": 2,
-   "ia": true,
-   "confirme": 2
+   "ia": true
   },
   {
    "titre": "Sénégal -FMI : le oui est acquis, la confiance reste à gagner",
@@ -1905,16 +1904,6 @@
    "confirme": 2
   },
   {
-   "titre": "Guinée : Fleuve Sénégal, Doumbouya succède à Ghazouani à la présidence de l'OMVS",
-   "source": "Koaci",
-   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUHM0S00yRmFleUlUSWg1WTZ3RzNDbG5VUVJKMGlGVzVkNnlHN0N3d2E2ZHN3cDZ4UWp6cldfMmpseENlNllNa0ZkSlZ1enI2UVZRVWdLdkRhV3NRVnJUWkU2d3hVYzNsTWZVTF9jb2pwcjQzRDJpQ2prRmlmWnpicFlUZUkxeFVWOW1ocEpDUW9DT09wVnktbjdqbVdFVWlqejRxUXlKcmpvQUEyNm9vemkxZUNXOF9RUS1zQnFESW14Q2NkYk1hOVJOd0pTalZIWndIOHBTYXlFVW9IeUpn?oc=5",
-   "date": "2026-12-22T17:20:00+00:00",
-   "secteur": "politique",
-   "niveau": "populaire",
-   "ia": true,
-   "verif": 2
-  },
-  {
    "titre": "Khadim Bamba Fall : « Que pèse le décaissement du FMI, soit 227 milliards FCFA, dans le budget 2027 ? »",
    "source": "Senego.com",
    "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV2dkZVJ6ak5LOGw2OGI1XzNEUW16bnNjclFoQkNJblcxd0N3RkRGQXpORDlTQVdOSmhlSGlmR0wwNWdKVGozZ0ZEajI1bjJ0WlE3dnh6ZzdRRjZrMEhpR2VsZWY2cFY3RlZqOEJoczY5XzlVZEpsSHNfUUR6dS1uWjR0cE4tWU1aeWsxS2M5djh1T1VDZ0RQNHVZQ0Rsc3RTaEprZEVydVcyQWJxbWZ1a3dIVTZIaDZPR0RsS0NDSkRrN2M?oc=5",
@@ -1923,17 +1912,6 @@
    "niveau": "populaire",
    "verif": 2,
    "ia": true
-  },
-  {
-   "titre": "Énergie : l’État envisage une réforme “graduelle” de la subvention",
-   "source": "APS - Agence de Presse Sénégalaise",
-   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSFlLbE1NcDU0YndHdnlNZ0FYdnJXV0M2dDRTMG9mZ2tuYnFHam5LOXA0bmEzdUxBeXBNc1FrLWVzbDNvYklTU21HOHUyVzIzbWJ0bHhsRW1hSGlmSGhaR09oeUIybkNTMGNkTnZUNk5RbEs1eHpibi1DWmxieTRuNTg1VQ?oc=5",
-   "date": "2026-12-22T17:02:00+00:00",
-   "secteur": "energie",
-   "niveau": "fiable",
-   "verif": 2,
-   "ia": true,
-   "confirme": 2
   },
   {
    "titre": "Investir en Afrique : reprise et risques en 2027",
@@ -1963,8 +1941,8 @@
    "date": "2026-12-22T16:46:00+00:00",
    "secteur": "mines",
    "niveau": "fiable",
-   "ia": true,
-   "verif": 2
+   "verif": 2,
+   "ia": true
   },
   {
    "titre": "FMI, traitement de la dette et redressement des finances publiques : le Sénégal à l’heure des choix décisifs",
@@ -2003,8 +1981,8 @@
    "date": "2026-12-22T16:23:18+00:00",
    "secteur": "politique",
    "niveau": "populaire",
-   "ia": true,
-   "verif": 2
+   "verif": 2,
+   "ia": true
   },
   {
    "titre": "Programme avec le FMI : le gouvernement décidé à maintenir l’investissement public à 7,5 % du PIB, selon Cheikh Diba",
@@ -2066,6 +2044,8 @@
    "date": "2026-12-22T15:42:48+00:00",
    "secteur": "finance",
    "niveau": "fiable",
+   "ia": true,
+   "verif": 2,
    "confirme": 3
   },
   {
@@ -2107,6 +2087,22 @@
    "niveau": "populaire",
    "verif": 2,
    "ia": true
+  },
+  {
+   "titre": "Sénégal–FMI : le dossier",
+   "source": "Socialnetlink",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBIYmVFZDNiWTZXbC1IQURna3VRUlI5a3BRVWVWbHY3YTl3elU5WlkwaWZYdHBUaEZmM1BPNTVubWx4bXZaNDFvVkMzTU96TWM3UDZLNQ?oc=5",
+   "date": "2026-12-22T15:01:29+00:00",
+   "secteur": "finance",
+   "niveau": "populaire"
+  },
+  {
+   "titre": "Accord FMI : le Sénégal attend 700 milliards de FCFA de ses partenaires",
+   "source": "Socialnetlink",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSWF3WVFpR2ZMQ0E1VjVVdk9jU0tmTHV3ZGpUSUh2VEo1UW1ycEVSdEFpaTNRYVlwa3JDUUU2MTd4VGNrX2lkYkxHTWJhcEtiTGROWkVIX1Jtb0p6d2xuRUE1REJzZldmTXBWYWVNYWtBV0o1TGw0QWZkZlE1cWRiOGR6MS0wZUo2bWNXV21YanliRjBOT0JhaU1Ea3RsWkxfa1V3?oc=5",
+   "date": "2026-12-22T15:01:29+00:00",
+   "secteur": "finance",
+   "niveau": "populaire"
   }
  ],
  "rejetes": [
@@ -2126,6 +2122,7 @@
   "can 2025 la requete aupres du tribunal arbitral du sport tas lappel en absence du maroc",
   "can 2027 louganda debloque 14 7 millions de dollars pour accelerer ses preparatifs",
   "casa sports veut rapatrier ansou diadhiou le stade de mbour bloque son depart",
+  "centrafrique la banque mondiale veut ouvrir le marche des carburants",
   "cheikh oumar anne amadou ba les dessous dune rupture politique",
   "cheikh oumar talla corrige yankhoba dieme li ma waxoon apres les joj guenat na ci bamou se",
   "club brugge kv en desaccord avec son entraineur mamadou diakhon de nouveau ecarte du group",
@@ -2152,7 +2149,6 @@
   "gris 2 gris bordeaux etait a 150 lors de son combat contre diop 2 mais personne na compris",
   "haute cour de justice amadou mansour faye beneficie dun non lieu dans laffaire du riz",
   "hypertension arterielle au senegal 2 millions de personnes touchees 1 8 million sans tensi",
-  "ibrahima dione vampire a al sadd pour 1 8 milliard fcfa lasc hlm apporte un dementi formel",
   "il represente notre vie quotidienne au senegal des jeux de societe inspires du quotidien d",
   "iliman ndiaye stats 2026 27 buts passes et notes",
   "ilyas hidaoui 2 clubs tentent de doubler le barca pour le transfert de la pepite marocaine",
@@ -2206,24 +2202,25 @@
   "sommet de l aes la tentative de rapprochement de pays europeens critiquee",
   "son mariage capote la suisse lexpulse vers le senegal lhomosexuel risque gros",
   "spacex recupere les deux etages de starship en deux jours",
-  "sporting ibrahima ba enfin pret a enchainer apres plusieurs mois perturbes",
   "tchad la protection des enfants reste un defi majeur",
   "ter une personne exterieure au reseau heurtee par un train le 24 decembre 2026",
   "ter une personne heurtee par un train apres avoir traverse les voies",
+  "thies inaugure le monument de la teranga entre modernite patrimoine et humanisme",
   "tiwa savage met le senegal a lhonneur dans son nouveau clip african baddie",
   "tribunal correctionnel du nouveau dans le dossier de l ancien dg du port waly diouf bodian",
   "un recul pour la democratie au senegal letat de droit compte plus que les conditions du fm",
   "un senegalais plaide coupable de corruption de fonctionnaires au senegal et de detournemen",
   "une personne heurtee par un train du ter a dakar",
+  "violences a cherif lo le camp de moussa sarr contre attaque et saisit la justice",
   "waly diouf bodian reclame 100 millions fcfa a oumar mbaye pour diffamation",
   "zarco en pleine preparation mystique ses supporters rassures par sa determination",
   "zarco face a bebe diene un combat decisif pour retrouver le chemin de la victoire",
   "zarco pourrait quitter larene si son combat contre balla gaye 2 na pas lieu",
   "zarko et bebe diene saffrontent ce 20 decembre a larene nationale de pikine"
  ],
- "dernier_classement": "2026-12-24T22:57:43.535527+00:00",
+ "dernier_classement": "2026-12-25T03:09:52.824324+00:00",
  "compteur_ia": {
-  "jour": "2026-12-24",
-  "appels": 7
+  "jour": "2026-12-25",
+  "appels": 2
  }
 }
